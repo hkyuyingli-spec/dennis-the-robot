@@ -4,7 +4,7 @@
   "dishes": [
     {
       "id": "ginger_tea",
-      "status": "published",
+      "status": "draft",
       "name": {
         "id": "Teh Jahe",
         "en": "Ginger Tea",
@@ -13,39 +13,42 @@
       "type": "drink",
       "serves": 2,
       "minutes": 15,
-      "diet": [],
+      "diet": [
+        "vegetarian",
+        "no-pork",
+        "no-alcohol"
+      ],
       "allergens": [],
       "intro": {
-        "id": "Teh Jahe",
-        "en": "Ginger Tea",
-        "zh": "姜茶"
+        "en": "A bright, peppery ginger tea ready in fifteen minutes. Simple, fragrant and easy to adjust to your taste.",
+        "id": "Teh jahe yang segar dan sedikit pedas, siap dalam lima belas menit. Sederhana, harum, dan mudah disesuaikan dengan selera."
       },
       "ingredients": [
         {
-          "qty": null,
-          "unit": null,
+          "qty": 2.5,
+          "unit": "cm",
           "text": {
-            "id": "2,5 cm jahe segar, iris tipis",
-            "en": "2.5 cm fresh ginger, thinly sliced",
+            "id": "jahe segar, iris tipis",
+            "en": "fresh ginger, thinly sliced",
             "zh": "2.5厘米新鲜生姜，切薄片"
           },
           "herbId": "ginger"
         },
         {
-          "qty": null,
-          "unit": null,
+          "qty": 500,
+          "unit": "ml",
           "text": {
-            "id": "500 ml air",
-            "en": "500 ml water",
+            "id": "air",
+            "en": "water",
             "zh": "500毫升水"
           }
         },
         {
-          "qty": null,
-          "unit": null,
+          "qty": 1,
+          "unit": "tsp",
           "text": {
-            "id": "1 sdt madu (opsional)",
-            "en": "1 tsp honey (optional)",
+            "id": "madu (opsional)",
+            "en": "honey (optional)",
             "zh": "1茶匙蜂蜜（可选）"
           }
         }
@@ -67,23 +70,49 @@
           "zh": "倒入杯中，喜欢的话加入蜂蜜。"
         }
       ],
-      "tips": [],
-      "variations": [],
+      "tips": [
+        {
+          "en": "Bruise the ginger with the back of a knife before simmering for a stronger flavour.",
+          "id": "Memarkan jahe dengan bagian belakang pisau sebelum direbus agar rasanya lebih kuat."
+        },
+        {
+          "en": "Stir in the honey once the tea has stopped boiling so its aroma stays.",
+          "id": "Masukkan madu setelah teh tidak lagi mendidih agar aromanya tetap harum."
+        }
+      ],
+      "variations": [
+        {
+          "en": "Add a bruised lemongrass stalk and a knotted pandan leaf for a wedang jahe style.",
+          "id": "Tambahkan sebatang serai yang dimemarkan dan selembar daun pandan untuk gaya wedang jahe."
+        },
+        {
+          "en": "Squeeze in a little lime juice just before serving.",
+          "id": "Peras sedikit jeruk nipis sebelum disajikan."
+        },
+        {
+          "en": "Use palm sugar instead of honey, or chill and serve over ice.",
+          "id": "Ganti madu dengan gula merah, atau dinginkan dan sajikan dengan es."
+        }
+      ],
       "storage": {
-        "id": "Refrigerate promptly; use within 3 days.",
-        "en": "Refrigerate promptly; use within 3 days.",
-        "zh": "Refrigerate promptly; use within 3 days."
+        "en": "Cool, cover and refrigerate for up to 2 days. Reheat gently.",
+        "id": "Dinginkan, tutup, dan simpan di kulkas hingga 2 hari. Panaskan perlahan."
       },
       "sources": [
         "USDA FoodData Central",
         "MSK About Herbs ? Ginger"
       ],
       "checkedOn": "",
-      "image": "/images/ginger.jpg"
+      "image": "/images/ginger.jpg",
+      "cookingSafety": {
+        "en": "Do not give honey to babies under 1 year. If you take blood-thinning medicine such as warfarin, check with your doctor or pharmacist before drinking ginger tea regularly.",
+        "id": "Jangan beri madu kepada bayi di bawah 1 tahun. Jika Anda minum obat pengencer darah seperti warfarin, tanyakan kepada dokter atau apoteker sebelum rutin minum teh jahe."
+      },
+      "photoIdea": "Two glass cups of amber tea beside fresh ginger slices on a wooden board, steam rising."
     },
     {
       "id": "ginger_garlic_stir_fry",
-      "status": "published",
+      "status": "draft",
       "name": {
         "id": "Tumis Jahe dan Bawang Putih",
         "en": "Ginger Garlic Stir-Fry",
@@ -92,33 +121,38 @@
       "type": "main",
       "serves": 4,
       "minutes": 25,
-      "diet": [],
+      "diet": [
+        "vegetarian",
+        "no-pork",
+        "no-alcohol"
+      ],
       "allergens": [
-        "soy"
+        "soy",
+        "wheat"
       ],
       "intro": {
-        "id": "Tumis Jahe dan Bawang Putih",
-        "en": "Ginger Garlic Stir-Fry",
-        "zh": "姜蒜炒菜"
+        "en": "A quick, glossy wok dish of crisp broccoli and golden tofu, sharp with fresh ginger and garlic. On the table in 25 minutes.",
+        "id": "Tumisan cepat yang mengilap dengan brokoli renyah dan tahu keemasan, harum jahe dan bawang putih segar. Siap di meja dalam 25 menit."
       },
       "ingredients": [
         {
-          "qty": null,
-          "unit": null,
+          "qty": 400,
+          "unit": "g",
           "text": {
-            "id": "400 g tahu padat, potong dadu",
-            "en": "400 g firm tofu, cubed",
+            "id": "tahu padat, potong dadu",
+            "en": "firm tofu, cubed",
             "zh": "400克硬豆腐，切块"
           }
         },
         {
-          "qty": null,
-          "unit": null,
+          "qty": 2,
+          "unit": "cm",
           "text": {
-            "id": "2 cm jahe segar, cincang halus",
-            "en": "2 cm fresh ginger, finely chopped",
+            "id": "jahe segar, cincang halus",
+            "en": "fresh ginger, finely chopped",
             "zh": "2厘米新鲜生姜，切末"
-          }
+          },
+          "herbId": "ginger"
         },
         {
           "qty": null,
@@ -140,29 +174,29 @@
           }
         },
         {
-          "qty": null,
-          "unit": null,
+          "qty": 200,
+          "unit": "g",
           "text": {
-            "id": "200 g kuntum brokoli",
-            "en": "200 g broccoli florets",
+            "id": "kuntum brokoli",
+            "en": "broccoli florets",
             "zh": "200克西兰花小朵"
           }
         },
         {
-          "qty": null,
-          "unit": null,
+          "qty": 2,
+          "unit": "tbsp",
           "text": {
-            "id": "2 sdm kecap asin",
-            "en": "2 tbsp soy sauce",
+            "id": "kecap asin",
+            "en": "soy sauce",
             "zh": "2汤匙酱油"
           }
         },
         {
-          "qty": null,
-          "unit": null,
+          "qty": 1,
+          "unit": "tbsp",
           "text": {
-            "id": "1 sdm minyak goreng",
-            "en": "1 tbsp cooking oil",
+            "id": "minyak goreng",
+            "en": "cooking oil",
             "zh": "1汤匙食用油"
           }
         }
@@ -189,22 +223,44 @@
           "zh": "搭配米饭食用。"
         }
       ],
-      "tips": [],
-      "variations": [],
+      "tips": [
+        {
+          "en": "Cut everything before you light the stove; stir-frying moves fast.",
+          "id": "Potong semua bahan sebelum menyalakan kompor; menumis berlangsung cepat."
+        },
+        {
+          "en": "Pat the tofu dry so it browns instead of steaming.",
+          "id": "Tepuk tahu hingga kering agar kecokelatan dan tidak menjadi lembek."
+        }
+      ],
+      "variations": [
+        {
+          "en": "Swap the broccoli for green beans or pak choy.",
+          "id": "Ganti brokoli dengan buncis atau pakcoy."
+        },
+        {
+          "en": "Add sliced fresh chilli or a pinch of chilli flakes.",
+          "id": "Tambahkan irisan cabai segar atau sedikit cabai bubuk."
+        },
+        {
+          "en": "Use sliced chicken instead of tofu; cook until no pink remains and the centre reaches 74°C.",
+          "id": "Ganti tahu dengan irisan ayam; masak hingga tidak ada bagian merah muda dan bagian tengah mencapai 74°C."
+        }
+      ],
       "storage": {
-        "id": "Refrigerate promptly; use within 3 days.",
-        "en": "Refrigerate promptly; use within 3 days.",
-        "zh": "Refrigerate promptly; use within 3 days."
+        "en": "Cool quickly and refrigerate for up to 2 days. Reheat until steaming hot.",
+        "id": "Dinginkan dengan cepat dan simpan di kulkas hingga 2 hari. Panaskan hingga benar-benar panas."
       },
       "sources": [
         "USDA FoodData Central",
         "Food-grade culinary reference"
       ],
-      "checkedOn": ""
+      "checkedOn": "",
+      "photoIdea": "Glossy stir-fry in a dark wok, bright green broccoli and golden tofu, garlic and ginger visible."
     },
     {
       "id": "turmeric_rice",
-      "status": "published",
+      "status": "draft",
       "name": {
         "id": "Nasi Kunyit",
         "en": "Turmeric Rice",
@@ -213,38 +269,41 @@
       "type": "rice",
       "serves": 4,
       "minutes": 35,
-      "diet": [],
+      "diet": [
+        "vegetarian",
+        "no-pork",
+        "no-alcohol"
+      ],
       "allergens": [],
       "intro": {
-        "id": "Nasi Kunyit",
-        "en": "Turmeric Rice",
-        "zh": "姜黄饭"
+        "en": "Golden, lightly fragrant rice scented with turmeric and pandan. A simple everyday side, and an easy first step towards nasi kuning.",
+        "id": "Nasi berwarna kuning cerah dengan aroma kunyit dan pandan. Lauk dasar yang mudah, sekaligus langkah awal menuju nasi kuning."
       },
       "ingredients": [
         {
-          "qty": null,
-          "unit": null,
+          "qty": 300,
+          "unit": "g",
           "text": {
-            "id": "300 g beras melati, cuci",
-            "en": "300 g jasmine rice, rinsed",
+            "id": "beras melati, cuci",
+            "en": "jasmine rice, rinsed",
             "zh": "300克茉莉香米，洗净"
           }
         },
         {
-          "qty": null,
-          "unit": null,
+          "qty": 400,
+          "unit": "ml",
           "text": {
-            "id": "400 ml air",
-            "en": "400 ml water",
+            "id": "air",
+            "en": "water",
             "zh": "400毫升水"
           }
         },
         {
-          "qty": null,
-          "unit": null,
+          "qty": 1,
+          "unit": "tsp",
           "text": {
-            "id": "1 sdt kunyit bubuk",
-            "en": "1 tsp ground turmeric",
+            "id": "kunyit bubuk",
+            "en": "ground turmeric",
             "zh": "1茶匙姜黄粉"
           },
           "herbId": "turmeric"
@@ -256,14 +315,15 @@
             "id": "1 lembar daun pandan, simpulkan",
             "en": "1 pandan leaf, knotted",
             "zh": "1片香兰叶，打结"
-          }
+          },
+          "herbId": "pandan"
         },
         {
-          "qty": null,
-          "unit": null,
+          "qty": 0.5,
+          "unit": "tsp",
           "text": {
-            "id": "1/2 sdt garam",
-            "en": "1/2 tsp salt",
+            "id": "garam",
+            "en": "salt",
             "zh": "1/2茶匙盐"
           }
         }
@@ -285,22 +345,40 @@
           "zh": "转小火盖盖煮15分钟；离火焖10分钟，再把米饭拨松后食用。"
         }
       ],
-      "tips": [],
-      "variations": [],
+      "tips": [
+        {
+          "en": "Rinse the rice until the water runs nearly clear for separate, fluffy grains.",
+          "id": "Cuci beras hingga air hampir bening agar nasi pulen dan butirnya terpisah."
+        },
+        {
+          "en": "Turmeric stains: use a wooden spoon and rinse the pot soon after cooking.",
+          "id": "Kunyit mudah meninggalkan noda: gunakan sendok kayu dan segera bilas panci setelah memasak."
+        }
+      ],
+      "variations": [
+        {
+          "en": "Replace a third of the water with coconut milk and add a bruised lemongrass stalk for a nasi kuning style.",
+          "id": "Ganti sepertiga air dengan santan dan tambahkan sebatang serai yang dimemarkan untuk gaya nasi kuning."
+        },
+        {
+          "en": "Serve with fried shallots, sliced cucumber and a fried egg.",
+          "id": "Sajikan dengan bawang goreng, irisan timun, dan telur goreng."
+        }
+      ],
       "storage": {
-        "id": "Refrigerate promptly; use within 3 days.",
-        "en": "Refrigerate promptly; use within 3 days.",
-        "zh": "Refrigerate promptly; use within 3 days."
+        "en": "Cool quickly, refrigerate within 1 hour and eat within 1 day. Reheat until steaming hot.",
+        "id": "Dinginkan dengan cepat, simpan di kulkas dalam 1 jam, dan habiskan dalam 1 hari. Panaskan hingga benar-benar panas."
       },
       "sources": [
         "USDA FoodData Central",
         "Food-grade culinary reference"
       ],
-      "checkedOn": ""
+      "checkedOn": "",
+      "photoIdea": "A mound of golden rice on a banana leaf, pandan leaf beside it, fried shallots on top."
     },
     {
       "id": "cinnamon_apple_tea",
-      "status": "published",
+      "status": "draft",
       "name": {
         "id": "Teh Apel Kayu Manis",
         "en": "Cinnamon Apple Tea",
@@ -309,12 +387,15 @@
       "type": "drink",
       "serves": 2,
       "minutes": 20,
-      "diet": [],
+      "diet": [
+        "vegetarian",
+        "no-pork",
+        "no-alcohol"
+      ],
       "allergens": [],
       "intro": {
-        "id": "Teh Apel Kayu Manis",
-        "en": "Cinnamon Apple Tea",
-        "zh": "肉桂苹果茶"
+        "en": "A mellow tea of sliced apple and cinnamon: gently sweet and fragrant, with no sugar needed.",
+        "id": "Teh buah yang lembut dari irisan apel dan kayu manis: manis alami dan harum, tanpa perlu tambahan gula."
       },
       "ingredients": [
         {
@@ -337,11 +418,11 @@
           "herbId": "cinnamon"
         },
         {
-          "qty": null,
-          "unit": null,
+          "qty": 600,
+          "unit": "ml",
           "text": {
-            "id": "600 ml air",
-            "en": "600 ml water",
+            "id": "air",
+            "en": "water",
             "zh": "600毫升水"
           }
         }
@@ -363,22 +444,40 @@
           "zh": "过滤到马克杯中，趁热饮用。"
         }
       ],
-      "tips": [],
-      "variations": [],
+      "tips": [
+        {
+          "en": "Use a sweet, firm apple so the slices keep their shape.",
+          "id": "Gunakan apel yang manis dan padat agar irisannya tidak hancur."
+        },
+        {
+          "en": "Leave the peel on for colour and flavour.",
+          "id": "Biarkan kulit apel agar warna dan rasanya lebih kaya."
+        }
+      ],
+      "variations": [
+        {
+          "en": "Add two cloves or a slice of ginger.",
+          "id": "Tambahkan dua butir cengkih atau seiris jahe."
+        },
+        {
+          "en": "Chill and serve over ice with a squeeze of lemon.",
+          "id": "Dinginkan dan sajikan dengan es serta perasan lemon."
+        }
+      ],
       "storage": {
-        "id": "Refrigerate promptly; use within 3 days.",
-        "en": "Refrigerate promptly; use within 3 days.",
-        "zh": "Refrigerate promptly; use within 3 days."
+        "en": "Cool, cover and refrigerate for up to 2 days. Serve chilled or reheat gently.",
+        "id": "Dinginkan, tutup, dan simpan di kulkas hingga 2 hari. Sajikan dingin atau panaskan perlahan."
       },
       "sources": [
         "USDA FoodData Central",
         "MSK About Herbs ? Cinnamon"
       ],
-      "checkedOn": ""
+      "checkedOn": "",
+      "photoIdea": "Mugs of amber tea with apple slices and a cinnamon stick, soft window light."
     },
     {
       "id": "mint_tea",
-      "status": "published",
+      "status": "draft",
       "name": {
         "id": "Teh Mint",
         "en": "Mint Tea",
@@ -387,39 +486,42 @@
       "type": "drink",
       "serves": 2,
       "minutes": 10,
-      "diet": [],
+      "diet": [
+        "vegetarian",
+        "no-pork",
+        "no-alcohol"
+      ],
       "allergens": [],
       "intro": {
-        "id": "Teh Mint",
-        "en": "Mint Tea",
-        "zh": "薄荷茶"
+        "en": "A fresh, clean-tasting mint tea ready in ten minutes. Lovely hot, or over ice on a warm afternoon.",
+        "id": "Teh mint yang segar dan bersih rasanya, siap dalam sepuluh menit. Enak panas maupun dengan es di siang yang terik."
       },
       "ingredients": [
         {
-          "qty": null,
-          "unit": null,
+          "qty": 2,
+          "unit": "tbsp",
           "text": {
-            "id": "2 sdm daun mint segar",
-            "en": "2 tbsp fresh mint leaves",
+            "id": "daun mint segar",
+            "en": "fresh mint leaves",
             "zh": "2汤匙新鲜薄荷叶"
           },
           "herbId": "mint"
         },
         {
-          "qty": null,
-          "unit": null,
+          "qty": 500,
+          "unit": "ml",
           "text": {
-            "id": "500 ml air",
-            "en": "500 ml water",
+            "id": "air",
+            "en": "water",
             "zh": "500毫升水"
           }
         },
         {
-          "qty": null,
-          "unit": null,
+          "qty": 1,
+          "unit": "tsp",
           "text": {
-            "id": "1 sdt madu (opsional)",
-            "en": "1 tsp honey (optional)",
+            "id": "madu (opsional)",
+            "en": "honey (optional)",
             "zh": "1茶匙蜂蜜（可选）"
           }
         }
@@ -441,23 +543,49 @@
           "zh": "过滤到杯中，喜欢的话加些甜味。"
         }
       ],
-      "tips": [],
-      "variations": [],
+      "tips": [
+        {
+          "en": "Bruise the leaves lightly in your hand before steeping to release the aroma.",
+          "id": "Remas pelan daun mint dengan tangan sebelum diseduh agar aromanya keluar."
+        },
+        {
+          "en": "Steep with the lid on so the aroma stays in the pot.",
+          "id": "Seduh dengan tutup terpasang agar aromanya tidak menguap."
+        }
+      ],
+      "variations": [
+        {
+          "en": "Add lime juice and a little honey, then serve over ice.",
+          "id": "Tambahkan air jeruk nipis dan sedikit madu, lalu sajikan dengan es."
+        },
+        {
+          "en": "Steep with a thin slice of ginger.",
+          "id": "Seduh bersama seiris tipis jahe."
+        },
+        {
+          "en": "Make a jug: about one handful of leaves per litre, then chill.",
+          "id": "Buat satu teko: sekitar satu genggam daun per liter, lalu dinginkan."
+        }
+      ],
       "storage": {
-        "id": "Refrigerate promptly; use within 3 days.",
-        "en": "Refrigerate promptly; use within 3 days.",
-        "zh": "Refrigerate promptly; use within 3 days."
+        "en": "Cool, cover and refrigerate for up to 2 days.",
+        "id": "Dinginkan, tutup, dan simpan di kulkas hingga 2 hari."
       },
       "sources": [
         "USDA FoodData Central",
         "TCM Wiki ? Bo He"
       ],
       "checkedOn": "",
-      "image": "/images/mint.jpg"
+      "image": "/images/mint.jpg",
+      "cookingSafety": {
+        "en": "Do not give honey to babies under 1 year.",
+        "id": "Jangan beri madu kepada bayi di bawah 1 tahun."
+      },
+      "photoIdea": "A glass teapot with fresh mint leaves, two cups, a lime slice."
     },
     {
       "id": "lemongrass_soup",
-      "status": "published",
+      "status": "draft",
       "name": {
         "id": "Sup Serai",
         "en": "Lemongrass Soup",
@@ -466,14 +594,18 @@
       "type": "soup",
       "serves": 4,
       "minutes": 35,
-      "diet": [],
+      "diet": [
+        "vegetarian",
+        "no-pork",
+        "no-alcohol"
+      ],
       "allergens": [
-        "soy"
+        "soy",
+        "wheat"
       ],
       "intro": {
-        "id": "Sup Serai",
-        "en": "Lemongrass Soup",
-        "zh": "香茅汤"
+        "en": "A light, fragrant vegetable soup where lemongrass leads, with soft carrot and tofu in a clear, savoury broth.",
+        "id": "Sup sayur ringan yang harum serai, dengan wortel lunak dan tahu dalam kuah bening yang gurih."
       },
       "ingredients": [
         {
@@ -496,38 +628,38 @@
           }
         },
         {
-          "qty": null,
-          "unit": null,
+          "qty": 200,
+          "unit": "g",
           "text": {
-            "id": "200 g tahu padat, potong dadu",
-            "en": "200 g firm tofu, cubed",
+            "id": "tahu padat, potong dadu",
+            "en": "firm tofu, cubed",
             "zh": "200克硬豆腐，切块"
           }
         },
         {
-          "qty": null,
-          "unit": null,
+          "qty": 1.2,
+          "unit": "L",
           "text": {
-            "id": "1,2 L kaldu sayur",
-            "en": "1.2 L vegetable stock",
+            "id": "kaldu sayur",
+            "en": "vegetable stock",
             "zh": "1.2升蔬菜高汤"
           }
         },
         {
-          "qty": null,
-          "unit": null,
+          "qty": 1,
+          "unit": "tbsp",
           "text": {
-            "id": "1 sdm kecap asin",
-            "en": "1 tbsp soy sauce",
+            "id": "kecap asin",
+            "en": "soy sauce",
             "zh": "1汤匙酱油"
           }
         },
         {
-          "qty": null,
-          "unit": null,
+          "qty": 1,
+          "unit": "tsp",
           "text": {
-            "id": "1 sdt minyak goreng",
-            "en": "1 tsp cooking oil",
+            "id": "minyak goreng",
+            "en": "cooking oil",
             "zh": "1茶匙食用油"
           }
         }
@@ -549,23 +681,45 @@
           "zh": "加入豆腐和酱油，小火煮5分钟，趁热享用。"
         }
       ],
-      "tips": [],
-      "variations": [],
+      "tips": [
+        {
+          "en": "Bruise the lemongrass along its whole length; the fragrance comes from the broken fibres.",
+          "id": "Memarkan serai di sepanjang batangnya; aroma keluar dari serat yang pecah."
+        },
+        {
+          "en": "Remove the lemongrass stalks before serving; they are for flavour, not for eating.",
+          "id": "Angkat batang serai sebelum disajikan; batang itu untuk aroma, bukan untuk dimakan."
+        }
+      ],
+      "variations": [
+        {
+          "en": "Add mushrooms, baby corn or spinach in the last 3 minutes.",
+          "id": "Tambahkan jamur, jagung muda, atau bayam dalam 3 menit terakhir."
+        },
+        {
+          "en": "Add a little chilli and a squeeze of lime for a sour, spicy note.",
+          "id": "Tambahkan sedikit cabai dan perasan jeruk nipis untuk rasa asam pedas."
+        },
+        {
+          "en": "Swap the tofu for sliced chicken; cook until no pink remains and the centre reaches 74°C.",
+          "id": "Ganti tahu dengan irisan ayam; masak hingga tidak ada bagian merah muda dan bagian tengah mencapai 74°C."
+        }
+      ],
       "storage": {
-        "id": "Refrigerate promptly; use within 3 days.",
-        "en": "Refrigerate promptly; use within 3 days.",
-        "zh": "Refrigerate promptly; use within 3 days."
+        "en": "Cool quickly and refrigerate for up to 2 days. Reheat until steaming hot.",
+        "id": "Dinginkan dengan cepat dan simpan di kulkas hingga 2 hari. Panaskan hingga benar-benar panas."
       },
       "sources": [
         "USDA FoodData Central",
         "Food-grade culinary reference"
       ],
       "checkedOn": "",
-      "image": "/images/lemongrass.jpg"
+      "image": "/images/lemongrass.jpg",
+      "photoIdea": "A white bowl of clear soup with carrot coins, tofu cubes and a bruised lemongrass stalk beside it."
     },
     {
       "id": "fresh_herb_salad",
-      "status": "published",
+      "status": "draft",
       "name": {
         "id": "Salad Herba Segar",
         "en": "Fresh Herb Salad",
@@ -574,152 +728,42 @@
       "type": "side",
       "serves": 4,
       "minutes": 20,
-      "diet": [],
+      "diet": [
+        "vegetarian",
+        "no-pork",
+        "no-alcohol"
+      ],
       "allergens": [],
       "intro": {
-        "id": "Salad Herba Segar",
-        "en": "Fresh Herb Salad",
-        "zh": "鲜香草沙拉"
+        "en": "A crisp, bright salad of lettuce and cucumber with plenty of fresh parsley and cilantro, dressed simply with lemon and olive oil.",
+        "id": "Salad segar dan renyah dari selada dan mentimun dengan banyak daun parsley dan ketumbar, disiram perasan lemon dan minyak zaitun."
       },
       "ingredients": [
         {
-          "qty": null,
-          "unit": null,
+          "qty": 100,
+          "unit": "g",
           "text": {
-            "id": "100 g selada, sobek",
-            "en": "100 g lettuce, torn",
+            "id": "selada, sobek",
+            "en": "lettuce, torn",
             "zh": "100克生菜，撕成小片"
           }
         },
         {
-          "qty": null,
-          "unit": null,
+          "qty": 30,
+          "unit": "g",
           "text": {
-            "id": "30 g daun peterseli",
-            "en": "30 g parsley leaves",
+            "id": "daun peterseli",
+            "en": "parsley leaves",
             "zh": "30克欧芹叶"
           },
           "herbId": "parsley"
         },
         {
-          "qty": null,
-          "unit": null,
+          "qty": 20,
+          "unit": "g",
           "text": {
-            "id": "20 g daun ketumbar",
-            "en": "20 g cilantro leaves",
-            "zh": "20克香菜叶"
-          }
-        },
-        {
-          "qty": null,
-          "unit": null,
-          "text": {
-            "id": "1 mentimun (sekitar 250 g), potong dadu",
-            "en": "1 cucumber (about 250 g), diced",
-            "zh": "1根黄瓜（约250克），切丁"
-          }
-        },
-        {
-          "qty": null,
-          "unit": null,
-          "text": {
-            "id": "2 sdm air lemon",
-            "en": "2 tbsp lemon juice",
-            "zh": "2汤匙柠檬汁"
-          }
-        },
-        {
-          "qty": null,
-          "unit": null,
-          "text": {
-            "id": "1 sdm minyak zaitun",
-            "en": "1 tbsp olive oil",
-            "zh": "1汤匙橄榄油"
-          }
-        },
-        {
-          "qty": null,
-          "unit": null,
-          "text": {
-            "id": "1/2 sdt garam",
-            "en": "1/2 tsp salt",
-            "zh": "1/2茶匙盐"
-          }
-        }
-      ],
-      "steps": [
-        {
-          "id": "Cuci selada dan herba di bawah air mengalir lalu keringkan.",
-          "en": "Wash the lettuce and herbs under running water and dry them well.",
-          "zh": "用流动水洗净生菜和香草，并充分沥干。"
-        },
-        {
-          "id": "Aduk air lemon, minyak zaitun, dan garam dalam mangkuk besar.",
-          "en": "Whisk lemon juice, olive oil and salt in a large bowl.",
-          "zh": "在大碗中搅匀柠檬汁、橄榄油和盐。"
-        },
-        {
-          "id": "Masukkan sayuran dan herba, aduk perlahan, lalu segera sajikan.",
-          "en": "Add the vegetables and herbs, toss gently, and serve right away.",
-          "zh": "加入蔬菜和香草轻轻拌匀，立即食用。"
-        }
-      ],
-      "tips": [],
-      "variations": [],
-      "storage": {
-        "id": "Refrigerate promptly; use within 3 days.",
-        "en": "Refrigerate promptly; use within 3 days.",
-        "zh": "Refrigerate promptly; use within 3 days."
-      },
-      "sources": [
-        "USDA FoodData Central",
-        "Food-grade culinary reference"
-      ],
-      "checkedOn": ""
-    },
-    {
-      "id": "fresh_herb_salad_culinary_cilantro",
-      "status": "published",
-      "name": {
-        "id": "Salad Herba Segar",
-        "en": "Fresh Herb Salad",
-        "zh": "鲜香草沙拉"
-      },
-      "type": "side",
-      "serves": 4,
-      "minutes": 20,
-      "diet": [],
-      "allergens": [],
-      "intro": {
-        "id": "Salad Herba Segar",
-        "en": "Fresh Herb Salad",
-        "zh": "鲜香草沙拉"
-      },
-      "ingredients": [
-        {
-          "qty": null,
-          "unit": null,
-          "text": {
-            "id": "100 g selada, sobek",
-            "en": "100 g lettuce, torn",
-            "zh": "100克生菜，撕成小片"
-          }
-        },
-        {
-          "qty": null,
-          "unit": null,
-          "text": {
-            "id": "30 g daun peterseli",
-            "en": "30 g parsley leaves",
-            "zh": "30克欧芹叶"
-          }
-        },
-        {
-          "qty": null,
-          "unit": null,
-          "text": {
-            "id": "20 g daun ketumbar",
-            "en": "20 g cilantro leaves",
+            "id": "daun ketumbar",
+            "en": "cilantro leaves",
             "zh": "20克香菜叶"
           },
           "herbId": "cilantro"
@@ -734,29 +778,29 @@
           }
         },
         {
-          "qty": null,
-          "unit": null,
+          "qty": 2,
+          "unit": "tbsp",
           "text": {
-            "id": "2 sdm air lemon",
-            "en": "2 tbsp lemon juice",
+            "id": "air lemon",
+            "en": "lemon juice",
             "zh": "2汤匙柠檬汁"
           }
         },
         {
-          "qty": null,
-          "unit": null,
+          "qty": 1,
+          "unit": "tbsp",
           "text": {
-            "id": "1 sdm minyak zaitun",
-            "en": "1 tbsp olive oil",
+            "id": "minyak zaitun",
+            "en": "olive oil",
             "zh": "1汤匙橄榄油"
           }
         },
         {
-          "qty": null,
-          "unit": null,
+          "qty": 0.5,
+          "unit": "tsp",
           "text": {
-            "id": "1/2 sdt garam",
-            "en": "1/2 tsp salt",
+            "id": "garam",
+            "en": "salt",
             "zh": "1/2茶匙盐"
           }
         }
@@ -778,46 +822,70 @@
           "zh": "加入蔬菜和香草轻轻拌匀，立即食用。"
         }
       ],
-      "tips": [],
-      "variations": [],
+      "tips": [
+        {
+          "en": "Dry the greens thoroughly so the dressing clings.",
+          "id": "Keringkan sayuran hingga benar-benar kering agar dressing menempel."
+        },
+        {
+          "en": "Dress just before serving to keep everything crisp.",
+          "id": "Siram dressing tepat sebelum disajikan agar tetap renyah."
+        }
+      ],
+      "variations": [
+        {
+          "en": "Add mint leaves or dill.",
+          "id": "Tambahkan daun mint atau dill."
+        },
+        {
+          "en": "Toss in cherry tomatoes or sliced radish.",
+          "id": "Tambahkan tomat ceri atau irisan lobak."
+        },
+        {
+          "en": "Serve beside grilled fish or chicken.",
+          "id": "Sajikan bersama ikan atau ayam bakar."
+        }
+      ],
       "storage": {
-        "id": "Refrigerate promptly; use within 3 days.",
-        "en": "Refrigerate promptly; use within 3 days.",
-        "zh": "Refrigerate promptly; use within 3 days."
+        "en": "Best eaten at once. Undressed greens keep for 1 day in a covered container in the fridge.",
+        "id": "Paling enak disantap langsung. Sayuran tanpa dressing tahan 1 hari di wadah tertutup di kulkas."
       },
       "sources": [
         "USDA FoodData Central",
         "Food-grade culinary reference"
       ],
-      "checkedOn": ""
+      "checkedOn": "",
+      "photoIdea": "A wide white bowl of greens with lemon wedges, bright natural light."
     },
     {
       "id": "kaffir_lime_chicken",
-      "status": "published",
+      "status": "draft",
       "name": {
-        "id": "Ayam Daun Jeruk",
-        "en": "Kaffir Lime Chicken",
-        "zh": "泰国柠檬叶鸡"
+        "en": "Makrut Lime Chicken",
+        "id": "Ayam Daun Jeruk Purut"
       },
       "type": "main",
       "serves": 4,
       "minutes": 45,
-      "diet": [],
+      "diet": [
+        "no-pork",
+        "no-alcohol"
+      ],
       "allergens": [
-        "soy"
+        "soy",
+        "wheat"
       ],
       "intro": {
-        "id": "Ayam Daun Jeruk",
-        "en": "Kaffir Lime Chicken",
-        "zh": "泰国柠檬叶鸡"
+        "en": "Juicy pan-seared chicken thighs marinated with lime leaf, garlic and lime juice. Fragrant, citrusy and quick to cook.",
+        "id": "Paha ayam tanpa tulang yang juicy, dimarinasi daun jeruk purut, bawang putih, dan air jeruk nipis. Harum, segar, dan cepat matang."
       },
       "ingredients": [
         {
-          "qty": null,
-          "unit": null,
+          "qty": 600,
+          "unit": "g",
           "text": {
-            "id": "600 g paha ayam tanpa tulang",
-            "en": "600 g boneless chicken thighs",
+            "id": "paha ayam tanpa tulang",
+            "en": "boneless chicken thighs",
             "zh": "600克去骨鸡腿肉"
           }
         },
@@ -838,41 +906,42 @@
             "id": "3 siung bawang putih, cincang",
             "en": "3 garlic cloves, minced",
             "zh": "3瓣大蒜，切末"
-          }
+          },
+          "herbId": "garlic"
         },
         {
-          "qty": null,
-          "unit": null,
+          "qty": 2,
+          "unit": "tbsp",
           "text": {
-            "id": "2 sdm air jeruk nipis",
-            "en": "2 tbsp lime juice",
+            "id": "air jeruk nipis",
+            "en": "lime juice",
             "zh": "2汤匙青柠汁"
           }
         },
         {
-          "qty": null,
-          "unit": null,
+          "qty": 1,
+          "unit": "tbsp",
           "text": {
-            "id": "1 sdm kecap asin",
-            "en": "1 tbsp soy sauce",
+            "id": "kecap asin",
+            "en": "soy sauce",
             "zh": "1汤匙酱油"
           }
         },
         {
-          "qty": null,
-          "unit": null,
+          "qty": 1,
+          "unit": "tbsp",
           "text": {
-            "id": "1 sdm minyak goreng",
-            "en": "1 tbsp cooking oil",
+            "id": "minyak goreng",
+            "en": "cooking oil",
             "zh": "1汤匙食用油"
           }
         },
         {
-          "qty": null,
-          "unit": null,
+          "qty": 0.5,
+          "unit": "tsp",
           "text": {
-            "id": "1/2 sdt garam",
-            "en": "1/2 tsp salt",
+            "id": "garam",
+            "en": "salt",
             "zh": "1/2茶匙盐"
           }
         }
@@ -899,22 +968,48 @@
           "zh": "静置3分钟，切片后食用。"
         }
       ],
-      "tips": [],
-      "variations": [],
+      "tips": [
+        {
+          "en": "Slice the lime leaves very finely and discard the tough centre stem.",
+          "id": "Iris daun jeruk sangat tipis dan buang tulang daunnya yang keras."
+        },
+        {
+          "en": "Pat the chicken dry before cooking for better browning.",
+          "id": "Keringkan ayam dengan tisu dapur sebelum dimasak agar lebih kecokelatan."
+        },
+        {
+          "en": "Rest the chicken for a few minutes before slicing to keep it juicy.",
+          "id": "Diamkan ayam beberapa menit sebelum diiris agar tetap juicy."
+        }
+      ],
+      "variations": [
+        {
+          "en": "Thread onto skewers and grill.",
+          "id": "Tusuk dengan tusukan sate dan panggang."
+        },
+        {
+          "en": "Serve with rice, cucumber and a squeeze of lime.",
+          "id": "Sajikan dengan nasi, timun, dan perasan jeruk nipis."
+        }
+      ],
       "storage": {
-        "id": "Refrigerate promptly; use within 3 days.",
-        "en": "Refrigerate promptly; use within 3 days.",
-        "zh": "Refrigerate promptly; use within 3 days."
+        "en": "Cool quickly and refrigerate for up to 2 days. Reheat until steaming hot.",
+        "id": "Dinginkan dengan cepat dan simpan di kulkas hingga 2 hari. Panaskan hingga benar-benar panas."
       },
       "sources": [
         "USDA FoodData Central",
         "Food-grade culinary reference"
       ],
-      "checkedOn": ""
+      "checkedOn": "",
+      "cookingSafety": {
+        "en": "Cook the chicken until no pink remains and the thickest part reaches 74°C.",
+        "id": "Masak ayam hingga tidak ada bagian merah muda dan bagian paling tebal mencapai 74°C."
+      },
+      "photoIdea": "Sliced golden chicken on a plate with lime leaf and a lime half, rice on the side."
     },
     {
       "id": "pandan_rice",
-      "status": "published",
+      "status": "draft",
       "name": {
         "id": "Nasi Pandan",
         "en": "Pandan Rice",
@@ -923,29 +1018,32 @@
       "type": "rice",
       "serves": 4,
       "minutes": 35,
-      "diet": [],
+      "diet": [
+        "vegetarian",
+        "no-pork",
+        "no-alcohol"
+      ],
       "allergens": [],
       "intro": {
-        "id": "Nasi Pandan",
-        "en": "Pandan Rice",
-        "zh": "香兰饭"
+        "en": "Fragrant white rice cooked with knotted pandan leaves. Its sweet, grassy aroma fills the kitchen.",
+        "id": "Nasi putih harum yang dimasak dengan daun pandan. Aroma manisnya memenuhi dapur."
       },
       "ingredients": [
         {
-          "qty": null,
-          "unit": null,
+          "qty": 300,
+          "unit": "g",
           "text": {
-            "id": "300 g beras melati, cuci",
-            "en": "300 g jasmine rice, rinsed",
+            "id": "beras melati, cuci",
+            "en": "jasmine rice, rinsed",
             "zh": "300克茉莉香米，洗净"
           }
         },
         {
-          "qty": null,
-          "unit": null,
+          "qty": 400,
+          "unit": "ml",
           "text": {
-            "id": "400 ml air",
-            "en": "400 ml water",
+            "id": "air",
+            "en": "water",
             "zh": "400毫升水"
           }
         },
@@ -960,11 +1058,11 @@
           "herbId": "pandan"
         },
         {
-          "qty": null,
-          "unit": null,
+          "qty": 0.5,
+          "unit": "tsp",
           "text": {
-            "id": "1/2 sdt garam",
-            "en": "1/2 tsp salt",
+            "id": "garam",
+            "en": "salt",
             "zh": "1/2茶匙盐"
           }
         }
@@ -986,55 +1084,74 @@
           "zh": "转小火盖盖煮15分钟；离火焖10分钟，取出香兰叶，拨松后食用。"
         }
       ],
-      "tips": [],
-      "variations": [],
+      "tips": [
+        {
+          "en": "Knot the pandan leaves so they release more aroma and are easy to remove.",
+          "id": "Simpul daun pandan agar aromanya lebih keluar dan mudah diangkat."
+        },
+        {
+          "en": "Rest the rice covered for 10 minutes for even, fluffy grains.",
+          "id": "Diamkan nasi dalam keadaan tertutup 10 menit agar pulen dan merata."
+        }
+      ],
+      "variations": [
+        {
+          "en": "Replace about 100 ml of the water with coconut milk for a richer, nasi gurih style.",
+          "id": "Ganti sekitar 100 ml air dengan santan untuk nasi gurih yang lebih kaya."
+        },
+        {
+          "en": "Add a bruised lemongrass stalk.",
+          "id": "Tambahkan sebatang serai yang dimemarkan."
+        }
+      ],
       "storage": {
-        "id": "Refrigerate promptly; use within 3 days.",
-        "en": "Refrigerate promptly; use within 3 days.",
-        "zh": "Refrigerate promptly; use within 3 days."
+        "en": "Cool quickly, refrigerate within 1 hour and eat within 1 day. Reheat until steaming hot.",
+        "id": "Dinginkan dengan cepat, simpan di kulkas dalam 1 jam, dan habiskan dalam 1 hari. Panaskan hingga benar-benar panas."
       },
       "sources": [
         "USDA FoodData Central",
         "Food-grade culinary reference"
       ],
-      "checkedOn": ""
+      "checkedOn": "",
+      "photoIdea": "A bowl of white rice with a knotted pandan leaf on the side, steam rising."
     },
     {
       "id": "indonesian_soto_ayam",
-      "status": "published",
+      "status": "draft",
       "name": {
-        "id": "Soto Ayam Indonesia",
-        "en": "Indonesian Soto Ayam",
-        "zh": "印尼黄姜鸡汤"
+        "en": "Soto Ayam Kuning",
+        "id": "Soto Ayam Kuning"
       },
       "type": "soup",
       "serves": 4,
       "minutes": 75,
-      "diet": [],
+      "diet": [
+        "no-pork",
+        "no-alcohol"
+      ],
       "allergens": [
         "tree_nut"
       ],
       "intro": {
-        "id": "Soto Ayam Indonesia",
-        "en": "Indonesian Soto Ayam",
-        "zh": "印尼黄姜鸡汤"
+        "en": "A golden, fragrant chicken soup built on a fried turmeric and lemongrass paste. Serve over rice with scallions for a full family meal.",
+        "id": "Sup ayam berwarna kuning dengan bumbu halus kunyit dan serai yang ditumis harum. Sajikan dengan nasi dan daun bawang untuk makan keluarga."
       },
       "ingredients": [
         {
-          "qty": null,
-          "unit": null,
+          "qty": 600,
+          "unit": "g",
           "text": {
-            "id": "600 g ayam bertulang",
-            "en": "600 g bone-in chicken",
+            "id": "ayam bertulang",
+            "en": "bone-in chicken",
             "zh": "600克带骨鸡肉"
           }
         },
         {
-          "qty": null,
-          "unit": null,
+          "qty": 2,
+          "unit": "L",
           "text": {
-            "id": "2 L air",
-            "en": "2 L water",
+            "id": "air",
+            "en": "water",
             "zh": "2升水"
           }
         },
@@ -1045,7 +1162,8 @@
             "id": "4 bawang merah, kupas",
             "en": "4 shallots, peeled",
             "zh": "4颗红葱头，去皮"
-          }
+          },
+          "herbId": "shallot"
         },
         {
           "qty": null,
@@ -1054,25 +1172,28 @@
             "id": "3 siung bawang putih, kupas",
             "en": "3 garlic cloves, peeled",
             "zh": "3瓣大蒜，去皮"
-          }
+          },
+          "herbId": "garlic"
         },
         {
-          "qty": null,
-          "unit": null,
+          "qty": 3,
+          "unit": "cm",
           "text": {
-            "id": "3 cm kunyit segar, kupas",
-            "en": "3 cm fresh turmeric, peeled",
+            "id": "kunyit segar, kupas",
+            "en": "fresh turmeric, peeled",
             "zh": "3厘米新鲜姜黄，去皮"
-          }
+          },
+          "herbId": "turmeric"
         },
         {
-          "qty": null,
-          "unit": null,
+          "qty": 2,
+          "unit": "cm",
           "text": {
-            "id": "2 cm jahe segar, kupas",
-            "en": "2 cm fresh ginger, peeled",
+            "id": "jahe segar, kupas",
+            "en": "fresh ginger, peeled",
             "zh": "2厘米新鲜生姜，去皮"
-          }
+          },
+          "herbId": "ginger"
         },
         {
           "qty": null,
@@ -1091,7 +1212,8 @@
             "id": "2 batang serai, memarkan",
             "en": "2 lemongrass stalks, bruised",
             "zh": "2根香茅，拍裂"
-          }
+          },
+          "herbId": "lemongrass"
         },
         {
           "qty": null,
@@ -1100,41 +1222,42 @@
             "id": "3 lembar daun jeruk",
             "en": "3 makrut lime leaves",
             "zh": "3片泰国柠檬叶"
-          }
+          },
+          "herbId": "makrut_lime_leaf"
         },
         {
-          "qty": null,
-          "unit": null,
+          "qty": 2,
+          "unit": "tbsp",
           "text": {
-            "id": "2 sdm minyak goreng",
-            "en": "2 tbsp cooking oil",
+            "id": "minyak goreng",
+            "en": "cooking oil",
             "zh": "2汤匙食用油"
           }
         },
         {
-          "qty": null,
-          "unit": null,
+          "qty": 1,
+          "unit": "tsp",
           "text": {
-            "id": "1 sdt garam",
-            "en": "1 tsp salt",
+            "id": "garam",
+            "en": "salt",
             "zh": "1茶匙盐"
           }
         },
         {
-          "qty": null,
-          "unit": null,
+          "qty": 200,
+          "unit": "g",
           "text": {
-            "id": "200 g nasi matang",
-            "en": "200 g cooked rice",
+            "id": "nasi matang",
+            "en": "cooked rice",
             "zh": "200克熟米饭"
           }
         },
         {
-          "qty": null,
-          "unit": null,
+          "qty": 2,
+          "unit": "tbsp",
           "text": {
-            "id": "2 sdm daun bawang iris",
-            "en": "2 tbsp sliced scallions",
+            "id": "daun bawang iris",
+            "en": "sliced scallions",
             "zh": "2汤匙小葱段"
           }
         }
@@ -1166,12 +1289,37 @@
           "zh": "将鸡肉撕成细丝，放回汤中再煮5分钟。盛在米饭上，撒上小葱。"
         }
       ],
-      "tips": [],
-      "variations": [],
+      "tips": [
+        {
+          "en": "Skim the broth as it simmers for a clear, clean-tasting soup.",
+          "id": "Buang busa kaldu saat direbus agar kuah bening dan bersih rasanya."
+        },
+        {
+          "en": "Fry the paste until the raw smell is gone and the oil separates; this is where the flavour comes from.",
+          "id": "Tumis bumbu hingga bau mentahnya hilang dan minyak terpisah; di sinilah rasa dibangun."
+        },
+        {
+          "en": "Shred the chicken while it is still warm; it pulls apart more easily.",
+          "id": "Suwir ayam selagi hangat agar lebih mudah."
+        }
+      ],
+      "variations": [
+        {
+          "en": "Serve with boiled egg, fried shallots and a squeeze of lime at the table.",
+          "id": "Sajikan dengan telur rebus, bawang goreng, dan perasan jeruk nipis di meja."
+        },
+        {
+          "en": "Add glass noodles, bean sprouts or lontong.",
+          "id": "Tambahkan soun, tauge, atau lontong."
+        },
+        {
+          "en": "Serve with sambal on the side.",
+          "id": "Sajikan dengan sambal di samping."
+        }
+      ],
       "storage": {
-        "id": "Refrigerate promptly; use within 3 days.",
-        "en": "Refrigerate promptly; use within 3 days.",
-        "zh": "Refrigerate promptly; use within 3 days."
+        "en": "Cool the broth quickly and refrigerate for up to 2 days; bring to a full boil before serving. Freeze for up to 1 month.",
+        "id": "Dinginkan kuah dengan cepat dan simpan di kulkas hingga 2 hari; didihkan sepenuhnya sebelum disajikan. Bisa dibekukan hingga 1 bulan."
       },
       "sources": [
         "Indonesian Regional Food and Cookery",
@@ -1182,25 +1330,28 @@
         "en": "Cook or roast candlenuts before eating; do not eat them raw.",
         "id": "Cook or roast candlenuts before eating; do not eat them raw.",
         "zh": "Cook or roast candlenuts before eating; do not eat them raw."
-      }
+      },
+      "photoIdea": "A deep bowl of golden soup over rice with shredded chicken, fried shallots, lime and a boiled egg."
     },
     {
       "id": "red_date_and_goji_soup",
-      "status": "published",
+      "status": "draft",
       "name": {
-        "id": "Sup Kurma Merah dan Goji",
-        "en": "Red Date and Goji Soup",
-        "zh": "红枣枸杞汤"
+        "en": "Red Date and Goji Sweet Soup",
+        "id": "Sup Manis Kurma Merah dan Goji"
       },
       "type": "soup",
       "serves": 4,
       "minutes": 45,
-      "diet": [],
+      "diet": [
+        "vegetarian",
+        "no-pork",
+        "no-alcohol"
+      ],
       "allergens": [],
       "intro": {
-        "id": "Sup Kurma Merah dan Goji",
-        "en": "Red Date and Goji Soup",
-        "zh": "红枣枸杞汤"
+        "en": "A gently sweet, golden soup of red dates and goji berries, simmered until the kitchen smells of caramel. Lovely warm after dinner or chilled on a hot afternoon.",
+        "id": "Sup manis lembut berwarna keemasan dari kurma merah dan goji, direbus hingga dapur berbau karamel. Nikmat hangat setelah makan malam atau dingin di siang yang panas."
       },
       "ingredients": [
         {
@@ -1210,33 +1361,34 @@
             "id": "8 buah kurma merah, buang bijinya",
             "en": "8 red dates, pitted",
             "zh": "8颗红枣，去核"
-          }
+          },
+          "herbId": "red_date"
         },
         {
-          "qty": null,
-          "unit": null,
+          "qty": 2,
+          "unit": "tbsp",
           "text": {
-            "id": "2 sdm goji berry",
-            "en": "2 tbsp goji berries",
+            "id": "goji berry",
+            "en": "goji berries",
             "zh": "2汤匙枸杞"
           },
           "herbId": "goji"
         },
         {
-          "qty": null,
-          "unit": null,
+          "qty": 1.2,
+          "unit": "L",
           "text": {
-            "id": "1,2 L air",
-            "en": "1.2 L water",
+            "id": "air",
+            "en": "water",
             "zh": "1.2升水"
           }
         },
         {
-          "qty": null,
-          "unit": null,
+          "qty": 2,
+          "unit": "tbsp",
           "text": {
-            "id": "2 sdm gula batu (opsional)",
-            "en": "2 tbsp rock sugar (optional)",
+            "id": "gula batu (opsional)",
+            "en": "rock sugar (optional)",
             "zh": "2汤匙冰糖（可选）"
           }
         }
@@ -1263,22 +1415,48 @@
           "zh": "盛入碗中趁热享用。"
         }
       ],
-      "tips": [],
-      "variations": [],
+      "tips": [
+        {
+          "en": "Slit the dates with a small knife before simmering so more flavour escapes.",
+          "id": "Belah kurma dengan pisau kecil sebelum direbus agar rasanya lebih keluar."
+        },
+        {
+          "en": "For firmer goji berries, add them for the last 10 minutes.",
+          "id": "Untuk goji yang lebih kenyal, masukkan dalam 10 menit terakhir."
+        }
+      ],
+      "variations": [
+        {
+          "en": "Add a few slices of fresh ginger.",
+          "id": "Tambahkan beberapa iris jahe segar."
+        },
+        {
+          "en": "Add soaked white fungus or dried longan.",
+          "id": "Tambahkan jamur putih atau lengkeng kering yang sudah direndam."
+        },
+        {
+          "en": "Use palm sugar, or leave the soup unsweetened.",
+          "id": "Gunakan gula merah, atau biarkan tanpa gula."
+        }
+      ],
       "storage": {
-        "id": "Refrigerate promptly; use within 3 days.",
-        "en": "Refrigerate promptly; use within 3 days.",
-        "zh": "Refrigerate promptly; use within 3 days."
+        "en": "Cool, cover and refrigerate for up to 3 days. Reheat gently or serve chilled.",
+        "id": "Dinginkan, tutup, dan simpan di kulkas hingga 3 hari. Panaskan perlahan atau sajikan dingin."
       },
       "sources": [
         "MSK About Herbs - Goji Berry",
         "USDA FoodData Central"
       ],
-      "checkedOn": ""
+      "checkedOn": "",
+      "cookingSafety": {
+        "en": "Goji berries may interact with some blood-thinning medicines such as warfarin. If you take any, check with your doctor or pharmacist first.",
+        "id": "Goji dapat berinteraksi dengan beberapa obat pengencer darah seperti warfarin. Jika Anda meminumnya, tanyakan dulu kepada dokter atau apoteker."
+      },
+      "photoIdea": "A clear glass bowl of golden soup with plump red dates and orange goji berries floating, steam rising."
     },
     {
       "id": "red_date_paste",
-      "status": "published",
+      "status": "draft",
       "name": {
         "id": "Pasta Kurma Merah",
         "en": "Red Date Paste",
@@ -1287,39 +1465,42 @@
       "type": "dessert",
       "serves": 8,
       "minutes": 70,
-      "diet": [],
+      "diet": [
+        "vegetarian",
+        "no-pork",
+        "no-alcohol"
+      ],
       "allergens": [],
       "intro": {
-        "id": "Pasta Kurma Merah",
-        "en": "Red Date Paste",
-        "zh": "红枣泥"
+        "en": "A thick, naturally sweet paste of simmered red dates. Spread it, stir it into porridge, or use it as a filling.",
+        "id": "Pasta kental yang manis alami dari kurma merah rebus. Oleskan, aduk ke bubur, atau jadikan isian."
       },
       "ingredients": [
         {
-          "qty": null,
-          "unit": null,
+          "qty": 300,
+          "unit": "g",
           "text": {
-            "id": "300 g kurma merah kering, buang bijinya",
-            "en": "300 g dried red dates, pitted",
+            "id": "kurma merah kering, buang bijinya",
+            "en": "dried red dates, pitted",
             "zh": "300克干红枣，去核"
           },
           "herbId": "red_date"
         },
         {
-          "qty": null,
-          "unit": null,
+          "qty": 750,
+          "unit": "ml",
           "text": {
-            "id": "750 ml air",
-            "en": "750 ml water",
+            "id": "air",
+            "en": "water",
             "zh": "750毫升水"
           }
         },
         {
-          "qty": null,
-          "unit": null,
+          "qty": 1,
+          "unit": "tbsp",
           "text": {
-            "id": "1 sdm air lemon",
-            "en": "1 tbsp lemon juice",
+            "id": "air lemon",
+            "en": "lemon juice",
             "zh": "1汤匙柠檬汁"
           }
         }
@@ -1342,27 +1523,49 @@
         },
         {
           "id": "Dinginkan, tutup, dan simpan di kulkas; habiskan dalam 5 hari.",
-          "en": "Cool, cover and refrigerate; use within 5 days.",
+          "en": "Cool, cover and refrigerate.",
           "zh": "放凉后加盖冷藏，并在5天内食用。"
         }
       ],
-      "tips": [],
-      "variations": [],
+      "tips": [
+        {
+          "en": "Blend while the dates are still warm for a smoother paste.",
+          "id": "Blender selagi kurma masih hangat agar pasta lebih halus."
+        },
+        {
+          "en": "Add the reserved cooking liquid a spoonful at a time until you like the texture.",
+          "id": "Tambahkan air rebusan sedikit demi sedikit hingga tekstur sesuai selera."
+        }
+      ],
+      "variations": [
+        {
+          "en": "Stir a spoonful into oatmeal or rice porridge.",
+          "id": "Aduk satu sendok ke oatmeal atau bubur nasi."
+        },
+        {
+          "en": "Use as a filling for steamed buns or sesame balls.",
+          "id": "Gunakan sebagai isian bakpao kukus atau bola wijen."
+        },
+        {
+          "en": "Add a pinch of cinnamon.",
+          "id": "Tambahkan sedikit kayu manis bubuk."
+        }
+      ],
       "storage": {
-        "id": "Refrigerate promptly; use within 3 days.",
-        "en": "Refrigerate promptly; use within 3 days.",
-        "zh": "Refrigerate promptly; use within 3 days."
+        "en": "Cool, cover and refrigerate for up to 3 days.",
+        "id": "Dinginkan, tutup, dan simpan di kulkas hingga 3 hari."
       },
       "sources": [
         "USDA FoodData Central",
         "Local TCM database entry: jujube"
       ],
       "checkedOn": "",
-      "image": "/images/red_date.jpg"
+      "image": "/images/red_date.jpg",
+      "photoIdea": "A small jar of dark red paste with a spoon and a few whole dates beside it."
     },
     {
       "id": "chrysanthemum_tea",
-      "status": "published",
+      "status": "draft",
       "name": {
         "id": "Teh Krisan",
         "en": "Chrysanthemum Tea",
@@ -1371,39 +1574,44 @@
       "type": "drink",
       "serves": 2,
       "minutes": 10,
-      "diet": [],
-      "allergens": [],
+      "diet": [
+        "vegetarian",
+        "no-pork",
+        "no-alcohol"
+      ],
+      "allergens": [
+        "daisy_family"
+      ],
       "intro": {
-        "id": "Teh Krisan",
-        "en": "Chrysanthemum Tea",
-        "zh": "菊花茶"
+        "en": "A pale golden tea of dried chrysanthemum flowers: delicately floral, clear and light.",
+        "id": "Teh bunga krisan kering berwarna keemasan pucat: harum bunga, bening, dan ringan."
       },
       "ingredients": [
         {
-          "qty": null,
-          "unit": null,
+          "qty": 2,
+          "unit": "tbsp",
           "text": {
-            "id": "2 sdm bunga krisan kering",
-            "en": "2 tbsp dried chrysanthemum flowers",
+            "id": "bunga krisan kering",
+            "en": "dried chrysanthemum flowers",
             "zh": "2汤匙干菊花"
           },
           "herbId": "chrysanthemum"
         },
         {
-          "qty": null,
-          "unit": null,
+          "qty": 500,
+          "unit": "ml",
           "text": {
-            "id": "500 ml air",
-            "en": "500 ml water",
+            "id": "air",
+            "en": "water",
             "zh": "500毫升水"
           }
         },
         {
-          "qty": null,
-          "unit": null,
+          "qty": 1,
+          "unit": "tsp",
           "text": {
-            "id": "1 sdt gula batu (opsional)",
-            "en": "1 tsp rock sugar (optional)",
+            "id": "gula batu (opsional)",
+            "en": "rock sugar (optional)",
             "zh": "1茶匙冰糖（可选）"
           }
         }
@@ -1425,23 +1633,45 @@
           "zh": "过滤到杯中；喜欢的话加入冰糖并搅拌至融化。"
         }
       ],
-      "tips": [],
-      "variations": [],
+      "tips": [
+        {
+          "en": "Use water just off the boil and steep with the lid on for about 5 minutes.",
+          "id": "Gunakan air yang baru saja mendidih dan seduh dengan tutup sekitar 5 menit."
+        },
+        {
+          "en": "Steeping much longer can make the tea taste bitter.",
+          "id": "Menyeduh terlalu lama bisa membuat rasa teh menjadi pahit."
+        }
+      ],
+      "variations": [
+        {
+          "en": "Add a few goji berries for colour and a little sweetness.",
+          "id": "Tambahkan beberapa butir goji untuk warna dan sedikit rasa manis."
+        },
+        {
+          "en": "Add a slice of lemon or serve over ice.",
+          "id": "Tambahkan seiris lemon atau sajikan dengan es."
+        }
+      ],
       "storage": {
-        "id": "Refrigerate promptly; use within 3 days.",
-        "en": "Refrigerate promptly; use within 3 days.",
-        "zh": "Refrigerate promptly; use within 3 days."
+        "en": "Best fresh. Cool, cover and refrigerate for up to 1 day.",
+        "id": "Paling enak segar. Dinginkan, tutup, dan simpan di kulkas hingga 1 hari."
       },
       "sources": [
         "MSK About Herbs - Chrysanthemum",
         "USDA FoodData Central"
       ],
       "checkedOn": "",
-      "image": "/images/chrysanthemum.png"
+      "image": "/images/chrysanthemum.png",
+      "cookingSafety": {
+        "en": "People allergic to plants in the daisy family, such as ragweed, may react to chrysanthemum. Stop if you notice itching or swelling.",
+        "id": "Orang yang alergi terhadap tanaman keluarga daisy, seperti ragweed, bisa bereaksi terhadap krisan. Hentikan jika muncul gatal atau bengkak."
+      },
+      "photoIdea": "A clear glass teapot with dried chrysanthemum flowers opening in golden water."
     },
     {
       "id": "lotus_seed_rice",
-      "status": "published",
+      "status": "draft",
       "name": {
         "id": "Nasi Biji Teratai",
         "en": "Lotus Seed Rice",
@@ -1450,48 +1680,51 @@
       "type": "rice",
       "serves": 4,
       "minutes": 40,
-      "diet": [],
+      "diet": [
+        "vegetarian",
+        "no-pork",
+        "no-alcohol"
+      ],
       "allergens": [],
       "intro": {
-        "id": "Nasi Biji Teratai",
-        "en": "Lotus Seed Rice",
-        "zh": "莲子饭"
+        "en": "Soft, fragrant rice studded with tender lotus seeds. Mild, slightly nutty and quietly special.",
+        "id": "Nasi lembut dan harum dengan biji teratai yang empuk. Rasanya lembut, sedikit gurih, dan terasa istimewa."
       },
       "ingredients": [
         {
-          "qty": null,
-          "unit": null,
+          "qty": 250,
+          "unit": "g",
           "text": {
-            "id": "250 g beras melati, cuci",
-            "en": "250 g jasmine rice, rinsed",
+            "id": "beras melati, cuci",
+            "en": "jasmine rice, rinsed",
             "zh": "250克茉莉香米，洗净"
           }
         },
         {
-          "qty": null,
-          "unit": null,
+          "qty": 100,
+          "unit": "g",
           "text": {
-            "id": "100 g biji teratai kering, rendam 4 jam lalu tiriskan",
-            "en": "100 g dried lotus seeds, soaked for 4 hours and drained",
+            "id": "biji teratai kering, rendam 4 jam lalu tiriskan",
+            "en": "dried lotus seeds, soaked for 4 hours and drained",
             "zh": "100克干莲子，浸泡4小时后沥干"
           },
           "herbId": "lotus_seed"
         },
         {
-          "qty": null,
-          "unit": null,
+          "qty": 450,
+          "unit": "ml",
           "text": {
-            "id": "450 ml air",
-            "en": "450 ml water",
+            "id": "air",
+            "en": "water",
             "zh": "450毫升水"
           }
         },
         {
-          "qty": null,
-          "unit": null,
+          "qty": 0.5,
+          "unit": "tsp",
           "text": {
-            "id": "1/2 sdt garam",
-            "en": "1/2 tsp salt",
+            "id": "garam",
+            "en": "salt",
             "zh": "1/2茶匙盐"
           }
         }
@@ -1513,83 +1746,105 @@
           "zh": "盖上锅盖煮沸后转小火煮15分钟。关火焖10分钟，拨松后食用。"
         }
       ],
-      "tips": [],
-      "variations": [],
+      "tips": [
+        {
+          "en": "Soak the lotus seeds the night before if you can; they cook more evenly.",
+          "id": "Rendam biji teratai semalam jika bisa; matangnya lebih merata."
+        },
+        {
+          "en": "Cook the seeds until a fork pierces them easily before adding them to the rice.",
+          "id": "Masak biji teratai hingga mudah ditusuk garpu sebelum dicampur ke nasi."
+        }
+      ],
+      "variations": [
+        {
+          "en": "Add a handful of dried red dates.",
+          "id": "Tambahkan segenggam kurma merah kering."
+        },
+        {
+          "en": "Serve beside steamed fish or chicken.",
+          "id": "Sajikan bersama ikan atau ayam kukus."
+        },
+        {
+          "en": "Stir in sliced scallions at the end.",
+          "id": "Aduk irisan daun bawang di akhir."
+        }
+      ],
       "storage": {
-        "id": "Refrigerate promptly; use within 3 days.",
-        "en": "Refrigerate promptly; use within 3 days.",
-        "zh": "Refrigerate promptly; use within 3 days."
+        "en": "Cool quickly, refrigerate within 1 hour and eat within 1 day. Reheat until steaming hot.",
+        "id": "Dinginkan dengan cepat, simpan di kulkas dalam 1 jam, dan habiskan dalam 1 hari. Panaskan hingga benar-benar panas."
       },
       "sources": [
         "USDA FoodData Central",
         "TCM Wiki - Lotus Seed"
       ],
-      "checkedOn": ""
+      "checkedOn": "",
+      "photoIdea": "A bowl of white rice with pale lotus seeds showing, chopsticks resting on the rim."
     },
     {
       "id": "sesame_balls",
-      "status": "published",
+      "status": "draft",
       "name": {
-        "id": "Onde-onde Wijen",
-        "en": "Sesame Balls",
-        "zh": "芝麻球"
+        "en": "Sesame Balls (Jian Dui)",
+        "id": "Onde-onde Wijen Isi Kacang Merah"
       },
       "type": "dessert",
       "serves": 12,
       "minutes": 50,
-      "diet": [],
+      "diet": [
+        "no-alcohol"
+      ],
       "allergens": [
         "sesame"
       ],
       "intro": {
-        "id": "Onde-onde Wijen",
-        "en": "Sesame Balls",
-        "zh": "芝麻球"
+        "en": "Crisp, golden balls with a chewy glutinous-rice centre and sweet red bean paste, rolled in sesame. A festival favourite.",
+        "id": "Bola ketan goreng berkulit renyah dan kenyal di dalam, berisi pasta kacang merah manis dengan taburan wijen. Kegemaran saat perayaan."
       },
       "ingredients": [
         {
-          "qty": null,
-          "unit": null,
+          "qty": 200,
+          "unit": "g",
           "text": {
-            "id": "200 g tepung ketan",
-            "en": "200 g glutinous rice flour",
+            "id": "tepung ketan",
+            "en": "glutinous rice flour",
             "zh": "200克糯米粉"
           }
         },
         {
-          "qty": null,
-          "unit": null,
+          "qty": 150,
+          "unit": "ml",
           "text": {
-            "id": "150 ml air hangat",
-            "en": "150 ml warm water",
+            "id": "air hangat",
+            "en": "warm water",
             "zh": "150毫升温水"
           }
         },
         {
-          "qty": null,
-          "unit": null,
+          "qty": 80,
+          "unit": "g",
           "text": {
-            "id": "80 g pasta kacang merah manis",
-            "en": "80 g sweet red bean paste",
+            "id": "pasta kacang merah manis",
+            "en": "sweet red bean paste",
             "zh": "80克甜红豆沙"
           }
         },
         {
-          "qty": null,
-          "unit": null,
+          "qty": 60,
+          "unit": "g",
           "text": {
-            "id": "60 g biji wijen putih",
-            "en": "60 g white sesame seeds",
+            "id": "biji wijen putih",
+            "en": "white sesame seeds",
             "zh": "60克白芝麻"
           },
           "herbId": "white_sesame"
         },
         {
-          "qty": null,
-          "unit": null,
+          "qty": 500,
+          "unit": "ml",
           "text": {
-            "id": "500 ml minyak goreng untuk menggoreng",
-            "en": "500 ml cooking oil for frying",
+            "id": "minyak goreng untuk menggoreng",
+            "en": "cooking oil for frying",
             "zh": "500毫升炸用食用油"
           }
         }
@@ -1616,192 +1871,33 @@
           "zh": "油温升至160°C后炸8–10分钟，勤翻动，直到颜色均匀金黄并膨起。放在架子上沥油，冷却5分钟后食用。"
         }
       ],
-      "tips": [],
-      "variations": [],
-      "storage": {
-        "id": "Refrigerate promptly; use within 3 days.",
-        "en": "Refrigerate promptly; use within 3 days.",
-        "zh": "Refrigerate promptly; use within 3 days."
-      },
-      "sources": [
-        "USDA FoodData Central",
-        "Food-grade culinary reference"
-      ],
-      "checkedOn": ""
-    },
-    {
-      "id": "indonesian_soto_ayam_culinary_shallot",
-      "status": "published",
-      "name": {
-        "id": "Soto Ayam Indonesia",
-        "en": "Indonesian Soto Ayam",
-        "zh": "印尼黄姜鸡汤"
-      },
-      "type": "soup",
-      "serves": 4,
-      "minutes": 75,
-      "diet": [],
-      "allergens": [
-        "tree_nut"
-      ],
-      "intro": {
-        "id": "Soto Ayam Indonesia",
-        "en": "Indonesian Soto Ayam",
-        "zh": "印尼黄姜鸡汤"
-      },
-      "ingredients": [
+      "tips": [
         {
-          "qty": null,
-          "unit": null,
-          "text": {
-            "id": "600 g ayam bertulang",
-            "en": "600 g bone-in chicken",
-            "zh": "600克带骨鸡肉"
-          }
+          "en": "Seal the dough completely around the filling so the balls do not burst in the oil.",
+          "id": "Tutup adonan rapat di sekeliling isian agar bola tidak pecah di minyak."
         },
         {
-          "qty": null,
-          "unit": null,
-          "text": {
-            "id": "2 L air",
-            "en": "2 L water",
-            "zh": "2升水"
-          }
+          "en": "Fry at a steady moderate temperature: too hot and the outside browns before the centre cooks.",
+          "id": "Goreng dengan suhu sedang yang stabil: terlalu panas membuat luarnya cokelat sebelum dalamnya matang."
         },
         {
-          "qty": null,
-          "unit": null,
-          "text": {
-            "id": "4 bawang merah, kupas",
-            "en": "4 shallots, peeled",
-            "zh": "4颗红葱头，去皮"
-          },
-          "herbId": "shallot"
-        },
-        {
-          "qty": null,
-          "unit": null,
-          "text": {
-            "id": "3 siung bawang putih, kupas",
-            "en": "3 garlic cloves, peeled",
-            "zh": "3瓣大蒜，去皮"
-          }
-        },
-        {
-          "qty": null,
-          "unit": null,
-          "text": {
-            "id": "3 cm kunyit segar, kupas",
-            "en": "3 cm fresh turmeric, peeled",
-            "zh": "3厘米新鲜姜黄，去皮"
-          }
-        },
-        {
-          "qty": null,
-          "unit": null,
-          "text": {
-            "id": "2 cm jahe segar, kupas",
-            "en": "2 cm fresh ginger, peeled",
-            "zh": "2厘米新鲜生姜，去皮"
-          }
-        },
-        {
-          "qty": null,
-          "unit": null,
-          "text": {
-            "id": "3 kemiri",
-            "en": "3 candlenuts",
-            "zh": "3颗烛果"
-          }
-        },
-        {
-          "qty": null,
-          "unit": null,
-          "text": {
-            "id": "2 batang serai, memarkan",
-            "en": "2 lemongrass stalks, bruised",
-            "zh": "2根香茅，拍裂"
-          }
-        },
-        {
-          "qty": null,
-          "unit": null,
-          "text": {
-            "id": "3 lembar daun jeruk",
-            "en": "3 makrut lime leaves",
-            "zh": "3片泰国柠檬叶"
-          }
-        },
-        {
-          "qty": null,
-          "unit": null,
-          "text": {
-            "id": "2 sdm minyak goreng",
-            "en": "2 tbsp cooking oil",
-            "zh": "2汤匙食用油"
-          }
-        },
-        {
-          "qty": null,
-          "unit": null,
-          "text": {
-            "id": "1 sdt garam",
-            "en": "1 tsp salt",
-            "zh": "1茶匙盐"
-          }
-        },
-        {
-          "qty": null,
-          "unit": null,
-          "text": {
-            "id": "200 g nasi matang",
-            "en": "200 g cooked rice",
-            "zh": "200克熟米饭"
-          }
-        },
-        {
-          "qty": null,
-          "unit": null,
-          "text": {
-            "id": "2 sdm daun bawang iris",
-            "en": "2 tbsp sliced scallions",
-            "zh": "2汤匙小葱段"
-          }
+          "en": "Check the red bean paste label; some pastes contain lard.",
+          "id": "Periksa label pasta kacang merah; beberapa mengandung lemak babi."
         }
       ],
-      "steps": [
+      "variations": [
         {
-          "id": "Rebus ayam dalam air selama 35 menit sambil membuang buih; pastikan bagian terdalam mencapai 74°C. Angkat ayam dan sisihkan kaldu.",
-          "en": "Simmer the chicken in the water for 35 minutes, skimming the broth; confirm the thickest part reaches 74°C. Remove the chicken and reserve the broth.",
-          "zh": "将鸡肉放入水中小火煮35分钟并撇去浮沫；确认最厚处内部温度达到74°C。取出鸡肉，留下汤底。"
+          "en": "Use sweet mung bean paste for an Indonesian onde-onde style.",
+          "id": "Gunakan pasta kacang hijau manis untuk gaya onde-onde Indonesia."
         },
         {
-          "id": "Haluskan bawang merah, bawang putih, kunyit, jahe, dan kemiri hingga menjadi bumbu.",
-          "en": "Blend the shallots, garlic, turmeric, ginger and candlenuts into a paste.",
-          "zh": "把红葱头、大蒜、姜黄、生姜和烛果打成细腻的香料酱。"
-        },
-        {
-          "id": "Panaskan minyak dan tumis bumbu selama 5 menit sambil diaduk hingga harum dan agak keemasan.",
-          "en": "Heat the oil and fry the paste for 5 minutes, stirring, until fragrant and lightly golden.",
-          "zh": "锅中加油，将香料酱炒5分钟，边炒边搅拌，直到香气出来并略呈金黄色。"
-        },
-        {
-          "id": "Masukkan bumbu, serai, dan daun jeruk ke kaldu; rebus perlahan selama 15 menit.",
-          "en": "Add the paste, lemongrass and lime leaves to the broth; simmer for 15 minutes.",
-          "zh": "把香料酱、香茅和泰国柠檬叶加入汤底，小火煮15分钟。"
-        },
-        {
-          "id": "Suwir ayam, masukkan kembali ke kaldu, lalu rebus 5 menit. Sajikan di atas nasi dengan daun bawang.",
-          "en": "Shred the chicken, return it to the broth and simmer for 5 minutes. Serve over rice with scallions.",
-          "zh": "将鸡肉撕成细丝，放回汤中再煮5分钟。盛在米饭上，撒上小葱。"
+          "en": "Roll half the balls in black sesame seeds for a two-tone plate.",
+          "id": "Gulingkan setengah bola di wijen hitam agar piring tampak dua warna."
         }
       ],
-      "tips": [],
-      "variations": [],
       "storage": {
-        "id": "Refrigerate promptly; use within 3 days.",
-        "en": "Refrigerate promptly; use within 3 days.",
-        "zh": "Refrigerate promptly; use within 3 days."
+        "en": "Best eaten warm on the day. Refrigerate leftovers for up to 2 days and crisp them in a hot oven.",
+        "id": "Paling enak dimakan hangat pada hari yang sama. Simpan sisa di kulkas hingga 2 hari dan panaskan di oven agar renyah lagi."
       },
       "sources": [
         "USDA FoodData Central",
@@ -1809,14 +1905,14 @@
       ],
       "checkedOn": "",
       "cookingSafety": {
-        "en": "Cook or roast candlenuts before eating; do not eat them raw.",
-        "id": "Cook or roast candlenuts before eating; do not eat them raw.",
-        "zh": "Cook or roast candlenuts before eating; do not eat them raw."
-      }
+        "en": "Hot oil can cause serious burns. Keep children away and never leave the pan unattended.",
+        "id": "Minyak panas dapat menyebabkan luka bakar serius. Jauhkan anak-anak dan jangan tinggalkan wajan tanpa pengawasan."
+      },
+      "photoIdea": "A plate of golden sesame balls, one broken open to show the dark red filling."
     },
     {
       "id": "black_sesame_porridge",
-      "status": "published",
+      "status": "draft",
       "name": {
         "en": "Black Sesame Porridge",
         "id": "Bubur Wijen Hitam",
@@ -1825,7 +1921,11 @@
       "type": "dessert",
       "serves": 4,
       "minutes": 60,
-      "diet": [],
+      "diet": [
+        "vegetarian",
+        "no-pork",
+        "no-alcohol"
+      ],
       "allergens": [
         "sesame"
       ],
@@ -1839,8 +1939,8 @@
           "qty": 80,
           "unit": "g",
           "text": {
-            "en": "80 g black sesame seeds, rinsed and dried",
-            "id": "80 g biji wijen hitam, dibilas dan dikeringkan",
+            "en": "black sesame seeds, rinsed and dried",
+            "id": "biji wijen hitam, dibilas dan dikeringkan",
             "zh": "80克黑芝麻，洗净并擦干"
           },
           "herbId": "black_sesame"
@@ -1849,8 +1949,8 @@
           "qty": 60,
           "unit": "g",
           "text": {
-            "en": "60 g glutinous rice, rinsed",
-            "id": "60 g beras ketan, dicuci",
+            "en": "glutinous rice, rinsed",
+            "id": "beras ketan, dicuci",
             "zh": "60克糯米，淘洗干净"
           }
         },
@@ -1858,8 +1958,8 @@
           "qty": 1000,
           "unit": "ml",
           "text": {
-            "en": "1,000 ml water, divided",
-            "id": "1,000 ml air, dibagi",
+            "en": "water, divided",
+            "id": "air, dibagi",
             "zh": "1,000毫升水，分开使用"
           }
         },
@@ -1867,8 +1967,8 @@
           "qty": 40,
           "unit": "g",
           "text": {
-            "en": "40 g rock sugar or granulated sugar",
-            "id": "40 g gula batu atau gula pasir",
+            "en": "rock sugar or granulated sugar",
+            "id": "gula batu atau gula pasir",
             "zh": "40克冰糖或白砂糖"
           }
         },
@@ -1876,8 +1976,8 @@
           "qty": 0.125,
           "unit": "tsp",
           "text": {
-            "en": "1/8 tsp salt",
-            "id": "1/8 sdt garam",
+            "en": "salt",
+            "id": "garam",
             "zh": "1/8茶匙盐"
           }
         }
@@ -1909,8 +2009,34 @@
           "zh": "加入芝麻糊、糖和盐，继续小火煮8分钟并勤加搅拌，直到浓稠细滑。趁温热食用。"
         }
       ],
-      "tips": [],
-      "variations": [],
+      "tips": [
+        {
+          "en": "Toast the sesame over low heat and stir constantly; it burns quickly and turns bitter.",
+          "id": "Sangrai wijen dengan api kecil sambil terus diaduk; wijen mudah gosong dan menjadi pahit."
+        },
+        {
+          "en": "Blend the sesame with a little water until completely smooth for a silky texture.",
+          "id": "Blender wijen dengan sedikit air hingga sangat halus untuk tekstur yang lembut."
+        },
+        {
+          "en": "Stir often near the end so the porridge does not stick to the pan.",
+          "id": "Aduk sesering mungkin menjelang akhir agar bubur tidak menempel di panci."
+        }
+      ],
+      "variations": [
+        {
+          "en": "Sweeten with honey instead of sugar (not for babies under 1 year).",
+          "id": "Manisi dengan madu sebagai pengganti gula (bukan untuk bayi di bawah 1 tahun)."
+        },
+        {
+          "en": "Top with a few goji berries or chopped red dates.",
+          "id": "Taburi beberapa butir goji atau kurma merah cincang."
+        },
+        {
+          "en": "Use more rice for a thicker porridge, or more water for a thinner one.",
+          "id": "Tambah beras untuk bubur lebih kental, atau tambah air untuk bubur lebih encer."
+        }
+      ],
       "storage": {
         "en": "Cool promptly, cover and refrigerate; use within 3 days.",
         "id": "Dinginkan segera, tutup, lalu simpan di kulkas dan habiskan dalam 3 hari.",
@@ -1920,7 +2046,8 @@
         "USDA FoodData Central",
         "Food-grade culinary reference"
       ],
-      "checkedOn": ""
+      "checkedOn": "",
+      "photoIdea": "A grey ceramic bowl of glossy black porridge with a few goji berries and a spoon."
     }
   ],
   "herbs": [
