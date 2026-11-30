@@ -2048,6 +2048,1303 @@
       ],
       "checkedOn": "",
       "photoIdea": "A grey ceramic bowl of glossy black porridge with a few goji berries and a spoon."
+    },
+    {
+      "id": "jamu_kunyit_asam",
+      "name": {
+        "en": "Jamu Kunyit Asam",
+        "id": "Jamu Kunyit Asam"
+      },
+      "type": "drink",
+      "status": "draft",
+      "diet": [
+        "vegetarian",
+        "no-pork",
+        "no-alcohol"
+      ],
+      "allergens": [],
+      "serves": 2,
+      "minutes": 15,
+      "intro": {
+        "en": "A traditional Indonesian tonic of turmeric and tamarind. Earthy, sour, and slightly sweet, it is renowned for its digestive benefits.",
+        "id": "Jamu tradisional Indonesia dari kunyit dan asam. Rasa earthy, asam, dan sedikit manis, terkenal baik untuk pencernaan."
+      },
+      "ingredients": [
+        {
+          "qty": 50,
+          "unit": "g",
+          "text": {
+            "en": "fresh turmeric, peeled",
+            "id": "kunyit segar, dikupas"
+          }
+        },
+        {
+          "qty": 30,
+          "unit": "g",
+          "text": {
+            "en": "tamarind paste",
+            "id": "pasta asam"
+          }
+        },
+        {
+          "qty": 50,
+          "unit": "g",
+          "text": {
+            "en": "palm sugar",
+            "id": "gula aren"
+          }
+        },
+        {
+          "qty": 1,
+          "unit": "L",
+          "text": {
+            "en": "water",
+            "id": "air"
+          }
+        },
+        {
+          "qty": null,
+          "unit": null,
+          "text": {
+            "en": "pinch of salt",
+            "id": "sejumput garam"
+          }
+        }
+      ],
+      "steps": [
+        {
+          "en": "Grate or blend the turmeric and tamarind with a little water until smooth.",
+          "id": "Parut atau blender kunyit dan asam dengan sedikit air hingga halus."
+        },
+        {
+          "en": "Boil the water in a pot. Add the turmeric mixture, palm sugar, and salt.",
+          "id": "Didihkan air di panci. Masukkan campuran kunyit, gula aren, dan garam."
+        },
+        {
+          "en": "Simmer on low heat for 10 minutes, stirring occasionally.",
+          "id": "Rebus dengan api kecil selama 10 menit, aduk sesekali."
+        },
+        {
+          "en": "Strain the liquid through a fine mesh or cheesecloth. Serve warm or chilled.",
+          "id": "Saring cairan dengan saringan halus atau kain kasa. Sajikan hangat atau dingin."
+        }
+      ],
+      "tips": [
+        {
+          "en": "Use fresh turmeric root if possible; it gives a much brighter color and flavor than powder.",
+          "id": "Gunakan kunyit segar jika memungkinkan; warnanya jauh lebih cerah dan rasanya lebih kuat daripada bubuk."
+        }
+      ],
+      "variations": [
+        {
+          "en": "Add a slice of ginger for an extra warming kick.",
+          "id": "Tambahkan seiris jahe untuk rasa hangat ekstra."
+        }
+      ],
+      "storage": {
+        "en": "Store in a sealed jar in the refrigerator for up to 3 days. Shake well before drinking.",
+        "id": "Simpan di toples tertutup di kulkas hingga 3 hari. Kocok sebelum diminum."
+      },
+      "herbTags": {
+        "0": "turmeric"
+      },
+      "photoIdea": "A glass of golden turmeric drink with ice and a slice of tamarind."
+    },
+    {
+      "id": "wedang_uwuh",
+      "name": {
+        "en": "Wedang Uwuh",
+        "id": "Wedang Uwuh"
+      },
+      "type": "drink",
+      "status": "draft",
+      "diet": [
+        "vegetarian",
+        "no-pork",
+        "no-alcohol"
+      ],
+      "allergens": [],
+      "serves": 4,
+      "minutes": 20,
+      "intro": {
+        "en": "A warming Javanese herbal tea made from dried spices and leaves, including cinnamon, cloves, and ginger. Sweetened with rock sugar, it's a comforting evening drink.",
+        "id": "Teh herbal Jawa yang menghangatkan dari rempah dan daun kering, termasuk kayu manis, cengkih, dan jahe. Diberi gula batu, minuman malam yang menenangkan."
+      },
+      "ingredients": [
+        {
+          "qty": 1,
+          "unit": "cm",
+          "text": {
+            "en": "cinnamon stick",
+            "id": "kayu manis"
+          }
+        },
+        {
+          "qty": 3,
+          "unit": "pieces",
+          "text": {
+            "en": "cloves",
+            "id": "cengkih"
+          }
+        },
+        {
+          "qty": 2,
+          "unit": "cm",
+          "text": {
+            "en": "fresh ginger, sliced",
+            "id": "jahe segar, diiris"
+          }
+        },
+        {
+          "qty": 50,
+          "unit": "g",
+          "text": {
+            "en": "rock sugar",
+            "id": "gula batu"
+          }
+        },
+        {
+          "qty": 1,
+          "unit": "L",
+          "text": {
+            "en": "water",
+            "id": "air"
+          }
+        }
+      ],
+      "steps": [
+        {
+          "en": "Add all ingredients to a pot and bring to a boil.",
+          "id": "Masukkan semua bahan ke panci dan didihkan."
+        },
+        {
+          "en": "Reduce the heat and simmer gently for 15 minutes.",
+          "id": "Kecilkan api dan rebus perlahan selama 15 menit."
+        },
+        {
+          "en": "Strain and serve warm.",
+          "id": "Saring dan sajikan hangat."
+        }
+      ],
+      "tips": [
+        {
+          "en": "Simmer gently rather than boiling hard to preserve the delicate aromas.",
+          "id": "Rebus perlahan daripada mendidih keras untuk menjaga aroma yang halus."
+        }
+      ],
+      "variations": [
+        {
+          "en": "Add a knotted pandan leaf while simmering for a sweet aroma.",
+          "id": "Tambahkan selembar daun pandan yang disimpul saat merebus untuk aroma manis."
+        }
+      ],
+      "storage": {
+        "en": "Best served fresh. Can be cooled and refrigerated for up to 2 days.",
+        "id": "Paling enak disajikan segar. Bisa didinginkan dan disimpan di kulkas hingga 2 hari."
+      },
+      "cookingSafety": {
+        "en": "If using a cinnamon stick, do not consume the stick itself, as it can be a choking hazard.",
+        "id": "Jika menggunakan kayu manis batang, jangan konsumsi batangnya, karena bisa tersedak."
+      },
+      "herbTags": {
+        "0": "cinnamon",
+        "2": "ginger"
+      },
+      "photoIdea": "A glass of dark amber tea with cinnamon sticks and cloves."
+    },
+    {
+      "id": "bandrek",
+      "name": {
+        "en": "Bandrek",
+        "id": "Bandrek"
+      },
+      "type": "drink",
+      "status": "draft",
+      "diet": [
+        "vegetarian",
+        "no-pork",
+        "no-alcohol"
+      ],
+      "allergens": [],
+      "serves": 2,
+      "minutes": 15,
+      "intro": {
+        "en": "A sweet, spicy Sundanese drink featuring ginger, palm sugar, and coconut milk. It is deeply warming and perfect for rainy days.",
+        "id": "Minuman Sunda manis dan pedas dari jahe, gula aren, dan santan. Sangat menghangatkan dan sempurna untuk hari hujan."
+      },
+      "ingredients": [
+        {
+          "qty": 30,
+          "unit": "g",
+          "text": {
+            "en": "fresh ginger, bruised",
+            "id": "jahe segar, dimemarkan"
+          }
+        },
+        {
+          "qty": 50,
+          "unit": "g",
+          "text": {
+            "en": "palm sugar",
+            "id": "gula aren"
+          }
+        },
+        {
+          "qty": 200,
+          "unit": "ml",
+          "text": {
+            "en": "coconut milk",
+            "id": "santan"
+          }
+        },
+        {
+          "qty": 500,
+          "unit": "ml",
+          "text": {
+            "en": "water",
+            "id": "air"
+          }
+        },
+        {
+          "qty": null,
+          "unit": null,
+          "text": {
+            "en": "pinch of salt",
+            "id": "sejumput garam"
+          }
+        }
+      ],
+      "steps": [
+        {
+          "en": "Boil water, ginger, and palm sugar in a pot.",
+          "id": "Didihkan air, jahe, dan gula aren di panci."
+        },
+        {
+          "en": "Add coconut milk and a pinch of salt. Stir gently.",
+          "id": "Masukkan santan dan sejumput garam. Aduk perlahan."
+        },
+        {
+          "en": "Heat until hot but do not let it boil vigorously.",
+          "id": "Panaskan hingga panas tetapi jangan sampai mendidih keras."
+        },
+        {
+          "en": "Strain and serve warm.",
+          "id": "Saring dan sajikan hangat."
+        }
+      ],
+      "tips": [
+        {
+          "en": "Add the coconut milk at the very end and stir gently; do not let it boil vigorously or it may curdle.",
+          "id": "Tambahkan santan di akhir dan aduk perlahan; jangan biarkan mendidih keras karena bisa pecah."
+        }
+      ],
+      "variations": [
+        {
+          "en": "Add a piece of lemongrass for a citrusy twist.",
+          "id": "Tambahkan sepotong serai untuk rasa jeruk yang segar."
+        }
+      ],
+      "storage": {
+        "en": "Best consumed fresh. Refrigerate for up to 2 days and reheat gently.",
+        "id": "Paling enak disajikan segar. Simpan di kulkas hingga 2 hari dan panaskan perlahan."
+      },
+      "herbTags": {
+        "0": "ginger"
+      },
+      "photoIdea": "A warm mug of creamy tan drink with ginger slices."
+    },
+    {
+      "id": "ayam_bakar_rujak",
+      "name": {
+        "en": "Ayam Bakar Bumbu Rujak",
+        "id": "Ayam Bakar Bumbu Rujak"
+      },
+      "type": "main",
+      "status": "draft",
+      "diet": [
+        "no-pork",
+        "no-alcohol"
+      ],
+      "allergens": [
+        "soy",
+        "tree_nut"
+      ],
+      "serves": 4,
+      "minutes": 45,
+      "intro": {
+        "en": "Grilled chicken coated in a sweet, spicy, and tangy Javanese marinade. The 'rujak' sauce uses palm sugar, tamarind, and chilies to create a bold, caramelized crust.",
+        "id": "Ayam bakar berbalut bumbu rujak Jawa yang manis, pedas, dan segar. Saus 'rujak' menggunakan gula aren, asam, dan cabai untuk menciptakan lapisan karamel yang kuat."
+      },
+      "ingredients": [
+        {
+          "qty": 500,
+          "unit": "g",
+          "text": {
+            "en": "chicken thighs",
+            "id": "paha ayam"
+          }
+        },
+        {
+          "qty": 3,
+          "unit": "pieces",
+          "text": {
+            "en": "garlic cloves",
+            "id": "siung bawang putih"
+          }
+        },
+        {
+          "qty": 4,
+          "unit": "pieces",
+          "text": {
+            "en": "shallots",
+            "id": "bawang merah"
+          }
+        },
+        {
+          "qty": 3,
+          "unit": "pieces",
+          "text": {
+            "en": "candlenuts",
+            "id": "kemiri"
+          }
+        },
+        {
+          "qty": 2,
+          "unit": "pieces",
+          "text": {
+            "en": "makrut lime leaves",
+            "id": "daun jeruk purut"
+          }
+        },
+        {
+          "qty": 50,
+          "unit": "g",
+          "text": {
+            "en": "palm sugar",
+            "id": "gula aren"
+          }
+        },
+        {
+          "qty": 1,
+          "unit": "tbsp",
+          "text": {
+            "en": "tamarind paste",
+            "id": "pasta asam"
+          }
+        },
+        {
+          "qty": null,
+          "unit": null,
+          "text": {
+            "en": "salt to taste",
+            "id": "garam secukupnya"
+          }
+        }
+      ],
+      "steps": [
+        {
+          "en": "Blend garlic, shallots, candlenuts, lime leaves, palm sugar, tamarind, and salt into a smooth paste.",
+          "id": "Blender bawang putih, bawang merah, kemiri, daun jeruk, gula aren, asam, dan garam hingga menjadi pasta halus."
+        },
+        {
+          "en": "Marinate the chicken with the paste for at least 2 hours.",
+          "id": "Marinasi ayam dengan pasta setidaknya selama 2 jam."
+        },
+        {
+          "en": "Grill the chicken over medium heat, basting with the remaining marinade.",
+          "id": "Panggang ayam dengan api sedang, olesi dengan sisa marinasi."
+        },
+        {
+          "en": "Cook until the chicken is cooked through and caramelized.",
+          "id": "Masak hingga ayam matang sempurna dan berkaramel."
+        }
+      ],
+      "tips": [
+        {
+          "en": "Marinate the chicken for at least 2 hours, or overnight if possible, for deep flavor.",
+          "id": "Marinasi ayam setidaknya 2 jam, atau semalam jika memungkinkan, untuk rasa yang meresap."
+        }
+      ],
+      "variations": [
+        {
+          "en": "Use tofu or tempeh instead of chicken for a vegetarian version.",
+          "id": "Gunakan tahu atau tempe sebagai pengganti ayam untuk versi vegetarian."
+        }
+      ],
+      "storage": {
+        "en": "Cool quickly and refrigerate for up to 2 days. Reheat in the oven or on a pan until steaming hot.",
+        "id": "Dinginkan dengan cepat dan simpan di kulkas hingga 2 hari. Panaskan di oven atau wajan hingga benar-benar panas."
+      },
+      "cookingSafety": {
+        "en": "Ensure the chicken is cooked through, reaching an internal temperature of 74°C (165°F).",
+        "id": "Pastikan ayam matang sempurna, mencapai suhu internal 74°C."
+      },
+      "herbTags": {
+        "1": "garlic",
+        "2": "shallot",
+        "3": "candlenut",
+        "4": "makrut_lime_leaf"
+      },
+      "photoIdea": "Grilled chicken pieces with a dark, sticky glaze, served on a plate."
+    },
+    {
+      "id": "pepes_tahu",
+      "name": {
+        "en": "Pepes Tahu",
+        "id": "Pepes Tahu"
+      },
+      "type": "main",
+      "status": "draft",
+      "diet": [
+        "vegetarian",
+        "no-pork",
+        "no-alcohol"
+      ],
+      "allergens": [
+        "soy"
+      ],
+      "serves": 4,
+      "minutes": 30,
+      "intro": {
+        "en": "A fragrant dish of tofu mixed with a spicy lemongrass and makrut lime paste, wrapped in banana leaves and steamed. The leaves impart a unique, earthy aroma.",
+        "id": "Hidangan tahu harum yang dicampur pasta serai dan daun jeruk purut pedas, dibungkus daun pisang dan dikukus. Daunnya memberikan aroma earthy yang unik."
+      },
+      "ingredients": [
+        {
+          "qty": 400,
+          "unit": "g",
+          "text": {
+            "en": "firm tofu, mashed",
+            "id": "tahu padat, dihancurkan"
+          }
+        },
+        {
+          "qty": 2,
+          "unit": "stalks",
+          "text": {
+            "en": "lemongrass, finely sliced",
+            "id": "serai, diiris halus"
+          }
+        },
+        {
+          "qty": 4,
+          "unit": "pieces",
+          "text": {
+            "en": "makrut lime leaves, finely sliced",
+            "id": "daun jeruk purut, diiris halus"
+          }
+        },
+        {
+          "qty": 3,
+          "unit": "pieces",
+          "text": {
+            "en": "shallots",
+            "id": "bawang merah"
+          }
+        },
+        {
+          "qty": 2,
+          "unit": "pieces",
+          "text": {
+            "en": "garlic cloves",
+            "id": "siung bawang putih"
+          }
+        },
+        {
+          "qty": null,
+          "unit": null,
+          "text": {
+            "en": "banana leaves for wrapping",
+            "id": "daun pisang untuk membungkus"
+          }
+        }
+      ],
+      "steps": [
+        {
+          "en": "Blend shallots, garlic, lemongrass, and lime leaves into a paste.",
+          "id": "Blender bawang merah, bawang putih, serai, dan daun jeruk hingga menjadi pasta."
+        },
+        {
+          "en": "Mix the paste with the mashed tofu.",
+          "id": "Campur pasta dengan tahu yang sudah dihancurkan."
+        },
+        {
+          "en": "Place a spoonful of the mixture onto a banana leaf and wrap tightly.",
+          "id": "Letakkan sesendok campuran ke daun pisang dan bungkus rapat."
+        },
+        {
+          "en": "Steam for 20 minutes until cooked through.",
+          "id": "Kukus selama 20 menit hingga matang."
+        }
+      ],
+      "tips": [
+        {
+          "en": "Mash the tofu roughly with a fork; a chunky texture holds the paste better.",
+          "id": "Hancurkan tahu kasar dengan garpu; tekstur kasar menahan pasta lebih baik."
+        }
+      ],
+      "variations": [
+        {
+          "en": "Add chopped mushrooms or grated carrot for extra texture.",
+          "id": "Tambahkan jamur cincang atau wortel parut untuk tekstur ekstra."
+        }
+      ],
+      "storage": {
+        "en": "Refrigerate leftovers for up to 2 days. Reheat by steaming for 5 minutes.",
+        "id": "Simpan sisa di kulkas hingga 2 hari. Panaskan dengan dikukus selama 5 menit."
+      },
+      "herbTags": {
+        "1": "lemongrass",
+        "2": "makrut_lime_leaf",
+        "3": "shallot",
+        "4": "garlic"
+      },
+      "photoIdea": "A banana leaf parcel opened to reveal steamed tofu with green herbs."
+    },
+    {
+      "id": "ikan_bumbu_kuning",
+      "name": {
+        "en": "Ikan Bumbu Kuning",
+        "id": "Ikan Bumbu Kuning"
+      },
+      "type": "main",
+      "status": "draft",
+      "diet": [
+        "no-pork",
+        "no-alcohol"
+      ],
+      "allergens": [
+        "fish"
+      ],
+      "serves": 4,
+      "minutes": 30,
+      "intro": {
+        "en": "Tender fish simmered in a vibrant yellow spice paste of turmeric, ginger, and lemongrass. A classic Indonesian preparation that is both aromatic and comforting.",
+        "id": "Ikan lembut yang direbus dalam pasta bumbu kuning cerah dari kunyit, jahe, dan serai. Persiapan klasik Indonesia yang aromatik dan menenangkan."
+      },
+      "ingredients": [
+        {
+          "qty": 500,
+          "unit": "g",
+          "text": {
+            "en": "firm white fish (snapper or mackerel)",
+            "id": "ikan putih padat (kakap atau kembung)"
+          }
+        },
+        {
+          "qty": 2,
+          "unit": "cm",
+          "text": {
+            "en": "fresh turmeric",
+            "id": "kunyit segar"
+          }
+        },
+        {
+          "qty": 2,
+          "unit": "cm",
+          "text": {
+            "en": "fresh ginger",
+            "id": "jahe segar"
+          }
+        },
+        {
+          "qty": 2,
+          "unit": "stalks",
+          "text": {
+            "en": "lemongrass, bruised",
+            "id": "serai, dimemarkan"
+          }
+        },
+        {
+          "qty": 3,
+          "unit": "pieces",
+          "text": {
+            "en": "shallots",
+            "id": "bawang merah"
+          }
+        },
+        {
+          "qty": 1,
+          "unit": "tsp",
+          "text": {
+            "en": "salt",
+            "id": "garam"
+          }
+        }
+      ],
+      "steps": [
+        {
+          "en": "Blend turmeric, ginger, shallots, and salt into a paste.",
+          "id": "Blender kunyit, jahe, bawang merah, dan garam hingga menjadi pasta."
+        },
+        {
+          "en": "Coat the fish with the paste and let it sit for 10 minutes.",
+          "id": "Lumuri ikan dengan pasta dan diamkan selama 10 menit."
+        },
+        {
+          "en": "In a pan, add the fish, lemongrass, and enough water to partially cover.",
+          "id": "Di wajan, masukkan ikan, serai, dan air secukupnya untuk merendam sebagian."
+        },
+        {
+          "en": "Simmer gently for 15 minutes until the fish is cooked through.",
+          "id": "Rebus perlahan selama 15 menit hingga ikan matang sempurna."
+        }
+      ],
+      "tips": [
+        {
+          "en": "Score the fish deeply on both sides so the marinade penetrates.",
+          "id": "Beri sayatan dalam pada ikan di kedua sisi agar bumbu meresap."
+        }
+      ],
+      "variations": [
+        {
+          "en": "Use snapper, mackerel, or pomfret.",
+          "id": "Gunakan kakap, kembung, atau bawal."
+        }
+      ],
+      "storage": {
+        "en": "Cool quickly and refrigerate for up to 2 days. Reheat until steaming hot.",
+        "id": "Dinginkan dengan cepat dan simpan di kulkas hingga 2 hari. Panaskan hingga benar-benar panas."
+      },
+      "cookingSafety": {
+        "en": "Cook the fish until it is opaque and flakes easily with a fork.",
+        "id": "Masak ikan hingga dagingnya buram dan mudah dipisah dengan garpu."
+      },
+      "herbTags": {
+        "1": "turmeric",
+        "2": "ginger",
+        "3": "lemongrass",
+        "4": "shallot"
+      },
+      "photoIdea": "A whole fish simmered in a yellow broth with lemongrass stalks."
+    },
+    {
+      "id": "karedok",
+      "name": {
+        "en": "Karedok",
+        "id": "Karedok"
+      },
+      "type": "salad",
+      "status": "draft",
+      "diet": [
+        "vegetarian",
+        "no-pork",
+        "no-alcohol"
+      ],
+      "allergens": [
+        "tree_nut",
+        "soy"
+      ],
+      "serves": 2,
+      "minutes": 20,
+      "intro": {
+        "en": "A refreshing Sundanese salad of raw vegetables with a thick, spicy peanut dressing. Unlike gado-gado, the vegetables are served completely raw.",
+        "id": "Salad Sunda yang menyegarkan dari sayuran mentah dengan saus kacang pedas kental. Berbeda dengan gado-gado, sayurannya disajikan sepenuhnya mentah."
+      },
+      "ingredients": [
+        {
+          "qty": 100,
+          "unit": "g",
+          "text": {
+            "en": "cabbage, thinly sliced",
+            "id": "kubis, diiris tipis"
+          }
+        },
+        {
+          "qty": 100,
+          "unit": "g",
+          "text": {
+            "en": "green beans, sliced",
+            "id": "buncis, diiris"
+          }
+        },
+        {
+          "qty": 100,
+          "unit": "g",
+          "text": {
+            "en": "cucumber, sliced",
+            "id": "mentimun, diiris"
+          }
+        },
+        {
+          "qty": 2,
+          "unit": "pieces",
+          "text": {
+            "en": "garlic cloves",
+            "id": "siung bawang putih"
+          }
+        },
+        {
+          "qty": 2,
+          "unit": "pieces",
+          "text": {
+            "en": "shallots",
+            "id": "bawang merah"
+          }
+        },
+        {
+          "qty": 100,
+          "unit": "g",
+          "text": {
+            "en": "peanuts, fried",
+            "id": "kacang tanah, digoreng"
+          }
+        },
+        {
+          "qty": 2,
+          "unit": "tbsp",
+          "text": {
+            "en": "sweet soy sauce",
+            "id": "kecap manis"
+          }
+        }
+      ],
+      "steps": [
+        {
+          "en": "Pound garlic, shallots, and peanuts into a rough paste.",
+          "id": "Tumbuk bawang putih, bawang merah, dan kacang tanah hingga menjadi pasta kasar."
+        },
+        {
+          "en": "Mix in the sweet soy sauce and a little water to make a thick dressing.",
+          "id": "Campur dengan kecap manis dan sedikit air untuk membuat saus kental."
+        },
+        {
+          "en": "Toss the raw vegetables with the dressing just before serving.",
+          "id": "Campur sayuran mentah dengan saus tepat sebelum disajikan."
+        }
+      ],
+      "tips": [
+        {
+          "en": "Pound the peanuts and aromatics together in a mortar and pestle for the most authentic texture.",
+          "id": "Tumbuk kacang dan rempah bersama di cobek untuk tekstur paling otentik."
+        }
+      ],
+      "variations": [
+        {
+          "en": "Blanch the cabbage and beans briefly if you prefer softer vegetables.",
+          "id": "Rebus kubis dan buncis sebentar jika Anda lebih suka sayuran yang lebih lunak."
+        }
+      ],
+      "storage": {
+        "en": "Best eaten immediately. The dressing keeps for 2 days in the fridge.",
+        "id": "Paling enak disantap langsung. Sausnya tahan 2 hari di kulkas."
+      },
+      "herbTags": {
+        "3": "garlic",
+        "4": "shallot"
+      },
+      "photoIdea": "A bowl of colorful raw vegetables drizzled with thick peanut sauce."
+    },
+    {
+      "id": "urap_sayur",
+      "name": {
+        "en": "Urap Sayur",
+        "id": "Urap Sayur"
+      },
+      "type": "salad",
+      "status": "draft",
+      "diet": [
+        "vegetarian",
+        "no-pork",
+        "no-alcohol"
+      ],
+      "allergens": [],
+      "serves": 4,
+      "minutes": 20,
+      "intro": {
+        "en": "A traditional Javanese salad of steamed vegetables tossed with a fragrant, spiced grated coconut dressing. Simple, healthy, and full of texture.",
+        "id": "Salad tradisional Jawa dari sayuran kukus yang dicampur bumbu kelapa parut harum. Sederhana, sehat, dan penuh tekstur."
+      },
+      "ingredients": [
+        {
+          "qty": 200,
+          "unit": "g",
+          "text": {
+            "en": "green beans",
+            "id": "buncis"
+          }
+        },
+        {
+          "qty": 200,
+          "unit": "g",
+          "text": {
+            "en": "spinach",
+            "id": "bayam"
+          }
+        },
+        {
+          "qty": 100,
+          "unit": "g",
+          "text": {
+            "en": "bean sprouts",
+            "id": "tauge"
+          }
+        },
+        {
+          "qty": 3,
+          "unit": "pieces",
+          "text": {
+            "en": "shallots",
+            "id": "bawang merah"
+          }
+        },
+        {
+          "qty": 2,
+          "unit": "pieces",
+          "text": {
+            "en": "garlic cloves",
+            "id": "siung bawang putih"
+          }
+        },
+        {
+          "qty": 2,
+          "unit": "pieces",
+          "text": {
+            "en": "makrut lime leaves",
+            "id": "daun jeruk purut"
+          }
+        },
+        {
+          "qty": 150,
+          "unit": "g",
+          "text": {
+            "en": "grated coconut",
+            "id": "kelapa parut"
+          }
+        }
+      ],
+      "steps": [
+        {
+          "en": "Steam the vegetables until tender but still crisp. Set aside.",
+          "id": "Kukus sayuran hingga lunak tetapi masih renyah. Sisihkan."
+        },
+        {
+          "en": "Blend shallots, garlic, and lime leaves. Mix with grated coconut.",
+          "id": "Blender bawang merah, bawang putih, dan daun jeruk. Campur dengan kelapa parut."
+        },
+        {
+          "en": "Toast the coconut mixture in a pan until fragrant. Do not brown.",
+          "id": "Sangrai campuran kelapa di wajan hingga harum. Jangan sampai cokelat."
+        },
+        {
+          "en": "Toss the steamed vegetables with the coconut mixture and serve.",
+          "id": "Campur sayuran kukus dengan campuran kelapa dan sajikan."
+        }
+      ],
+      "tips": [
+        {
+          "en": "Squeeze the cooked vegetables dry before tossing with the coconut.",
+          "id": "Peras sayuran matang hingga kering sebelum dicampur dengan kelapa."
+        }
+      ],
+      "variations": [
+        {
+          "en": "Add a little fried shallot on top.",
+          "id": "Tambahkan sedikit bawang goreng di atasnya."
+        }
+      ],
+      "storage": {
+        "en": "Best eaten fresh. Leftovers can be refrigerated for up to 1 day.",
+        "id": "Paling enak disantap segar. Sisa bisa disimpan di kulkas hingga 1 hari."
+      },
+      "herbTags": {
+        "3": "shallot",
+        "4": "garlic",
+        "5": "makrut_lime_leaf"
+      },
+      "photoIdea": "A plate of mixed green vegetables coated in grated coconut."
+    },
+    {
+      "id": "bubur_ketan_hitam",
+      "name": {
+        "en": "Bubur Ketan Hitam",
+        "id": "Bubur Ketan Hitam"
+      },
+      "type": "dessert",
+      "status": "draft",
+      "diet": [
+        "vegetarian",
+        "no-pork",
+        "no-alcohol"
+      ],
+      "allergens": [],
+      "serves": 4,
+      "minutes": 60,
+      "intro": {
+        "en": "A creamy, sweet black rice porridge cooked with pandan leaves and palm sugar, served with a drizzle of coconut milk. Comforting and rich.",
+        "id": "Bubur beras hitam yang lembut dan manis dimasak dengan daun pandan dan gula aren, disajikan dengan siraman santan. Menenangkan dan kaya rasa."
+      },
+      "ingredients": [
+        {
+          "qty": 200,
+          "unit": "g",
+          "text": {
+            "en": "black glutinous rice, soaked",
+            "id": "beras ketan hitam, direndam"
+          }
+        },
+        {
+          "qty": 1,
+          "unit": "L",
+          "text": {
+            "en": "water",
+            "id": "air"
+          }
+        },
+        {
+          "qty": 100,
+          "unit": "g",
+          "text": {
+            "en": "palm sugar",
+            "id": "gula aren"
+          }
+        },
+        {
+          "qty": 2,
+          "unit": "pieces",
+          "text": {
+            "en": "pandan leaves, knotted",
+            "id": "daun pandan, disimpul"
+          }
+        },
+        {
+          "qty": 200,
+          "unit": "ml",
+          "text": {
+            "en": "coconut milk",
+            "id": "santan"
+          }
+        }
+      ],
+      "steps": [
+        {
+          "en": "Boil the soaked black rice with water and pandan leaves until soft and porridge-like.",
+          "id": "Rebus beras hitam yang sudah direndam dengan air dan daun pandan hingga lunak seperti bubur."
+        },
+        {
+          "en": "Add palm sugar and stir until dissolved.",
+          "id": "Tambahkan gula aren dan aduk hingga larut."
+        },
+        {
+          "en": "Serve in bowls with a drizzle of coconut milk on top.",
+          "id": "Sajikan di mangkuk dengan siraman santan di atasnya."
+        }
+      ],
+      "tips": [
+        {
+          "en": "Soak the black rice for at least 4 hours or overnight to soften it.",
+          "id": "Rendam beras hitam setidaknya 4 jam atau semalaman agar lunak."
+        }
+      ],
+      "variations": [
+        {
+          "en": "Add a knot of pandan to the coconut milk for extra fragrance.",
+          "id": "Tambahkan simpul daun pandan ke santan untuk aroma ekstra."
+        }
+      ],
+      "storage": {
+        "en": "Cool, cover, and refrigerate for up to 3 days. Reheat gently with a splash of water.",
+        "id": "Dinginkan, tutup, dan simpan di kulkas hingga 3 hari. Panaskan perlahan dengan sedikit air."
+      },
+      "herbTags": {
+        "3": "pandan"
+      },
+      "photoIdea": "A bowl of thick black porridge with a swirl of white coconut milk."
+    },
+    {
+      "id": "kolak_pisang",
+      "name": {
+        "en": "Kolak Pisang",
+        "id": "Kolak Pisang"
+      },
+      "type": "dessert",
+      "status": "draft",
+      "diet": [
+        "vegetarian",
+        "no-pork",
+        "no-alcohol"
+      ],
+      "allergens": [],
+      "serves": 4,
+      "minutes": 30,
+      "intro": {
+        "en": "A sweet and creamy dessert soup of bananas, sweet potato, and tapioca pearls simmered in coconut milk and palm sugar. A Ramadan favorite in Indonesia.",
+        "id": "Sup hidangan penutup manis dan lembut dari pisang, ubi, dan mutiara tapioka yang direbus dalam santan dan gula aren. Favorit Ramadan di Indonesia."
+      },
+      "ingredients": [
+        {
+          "qty": 4,
+          "unit": "pieces",
+          "text": {
+            "en": "firm bananas, sliced",
+            "id": "pisang padat, diiris"
+          }
+        },
+        {
+          "qty": 200,
+          "unit": "g",
+          "text": {
+            "en": "sweet potato, cubed",
+            "id": "ubi, dipotong dadu"
+          }
+        },
+        {
+          "qty": 50,
+          "unit": "g",
+          "text": {
+            "en": "tapioca pearls",
+            "id": "mutiara tapioka"
+          }
+        },
+        {
+          "qty": 400,
+          "unit": "ml",
+          "text": {
+            "en": "coconut milk",
+            "id": "santan"
+          }
+        },
+        {
+          "qty": 100,
+          "unit": "g",
+          "text": {
+            "en": "palm sugar",
+            "id": "gula aren"
+          }
+        },
+        {
+          "qty": 2,
+          "unit": "pieces",
+          "text": {
+            "en": "pandan leaves, knotted",
+            "id": "daun pandan, disimpul"
+          }
+        }
+      ],
+      "steps": [
+        {
+          "en": "Boil water with pandan leaves and palm sugar.",
+          "id": "Didihkan air dengan daun pandan dan gula aren."
+        },
+        {
+          "en": "Add sweet potato and tapioca pearls. Cook until tender.",
+          "id": "Masukkan ubi dan mutiara tapioka. Masak hingga lunak."
+        },
+        {
+          "en": "Add bananas and coconut milk. Stir gently and heat through.",
+          "id": "Masukkan pisang dan santan. Aduk perlahan dan panaskan."
+        },
+        {
+          "en": "Serve warm or chilled.",
+          "id": "Sajikan hangat atau dingin."
+        }
+      ],
+      "tips": [
+        {
+          "en": "Stir the coconut milk gently and avoid boiling it hard to prevent curdling.",
+          "id": "Aduk santan perlahan dan hindari mendidih keras agar tidak pecah."
+        }
+      ],
+      "variations": [
+        {
+          "en": "Add jackfruit slices or cubed pumpkin.",
+          "id": "Tambahkan irisan nangka atau labu kuning potong dadu."
+        }
+      ],
+      "storage": {
+        "en": "Cool, cover, and refrigerate for up to 2 days. Reheat gently.",
+        "id": "Dinginkan, tutup, dan simpan di kulkas hingga 2 hari. Panaskan perlahan."
+      },
+      "herbTags": {
+        "5": "pandan"
+      },
+      "photoIdea": "A bowl of sweet coconut soup with banana slices and tapioca pearls."
+    },
+    {
+      "id": "es_cincau",
+      "name": {
+        "en": "Es Cincau",
+        "id": "Es Cincau"
+      },
+      "type": "dessert",
+      "status": "draft",
+      "diet": [
+        "vegetarian",
+        "no-pork",
+        "no-alcohol"
+      ],
+      "allergens": [],
+      "serves": 4,
+      "minutes": 15,
+      "intro": {
+        "en": "A refreshing iced dessert made from grass jelly, served with a sweet syrup of palm sugar, coconut milk, and sometimes shaved ice. Perfect for hot weather.",
+        "id": "Hidangan penutup es yang menyegarkan dari cincau, disajikan dengan sirup gula aren manis, santan, dan terkadang es serut. Sempurna untuk cuaca panas."
+      },
+      "ingredients": [
+        {
+          "qty": 200,
+          "unit": "g",
+          "text": {
+            "en": "grass jelly, cubed",
+            "id": "cincau, dipotong dadu"
+          }
+        },
+        {
+          "qty": 100,
+          "unit": "g",
+          "text": {
+            "en": "palm sugar",
+            "id": "gula aren"
+          }
+        },
+        {
+          "qty": 200,
+          "unit": "ml",
+          "text": {
+            "en": "coconut milk",
+            "id": "santan"
+          }
+        },
+        {
+          "qty": 2,
+          "unit": "pieces",
+          "text": {
+            "en": "pandan leaves",
+            "id": "daun pandan"
+          }
+        },
+        {
+          "qty": null,
+          "unit": null,
+          "text": {
+            "en": "ice cubes",
+            "id": "es batu"
+          }
+        }
+      ],
+      "steps": [
+        {
+          "en": "Boil palm sugar, pandan leaves, and a little water to make a syrup. Strain.",
+          "id": "Rebus gula aren, daun pandan, dan sedikit air untuk membuat sirup. Saring."
+        },
+        {
+          "en": "In a glass, layer grass jelly cubes, syrup, and coconut milk.",
+          "id": "Di gelas, tata cincau dadu, sirup, dan santan."
+        },
+        {
+          "en": "Add ice cubes and serve immediately.",
+          "id": "Tambahkan es batu dan sajikan segera."
+        }
+      ],
+      "tips": [
+        {
+          "en": "If using fresh grass jelly, cut it into cubes just before serving.",
+          "id": "Jika menggunakan cincau segar, potong dadu tepat sebelum disajikan."
+        }
+      ],
+      "variations": [
+        {
+          "en": "Add a few drops of pandan extract to the syrup.",
+          "id": "Tambahkan beberapa tetes ekstrak pandan ke sirup."
+        }
+      ],
+      "storage": {
+        "en": "Best consumed immediately. Grass jelly can be refrigerated in its liquid for up to 3 days.",
+        "id": "Paling enak disantap langsung. Cincau bisa disimpan di kulkas dalam cairannya hingga 3 hari."
+      },
+      "herbTags": {
+        "3": "pandan"
+      },
+      "photoIdea": "A tall glass of layered dessert with black jelly cubes, white coconut milk, and ice."
+    },
+    {
+      "id": "klepon",
+      "name": {
+        "en": "Klepon",
+        "id": "Klepon"
+      },
+      "type": "dessert",
+      "status": "draft",
+      "diet": [
+        "vegetarian",
+        "no-pork",
+        "no-alcohol"
+      ],
+      "allergens": [],
+      "serves": 4,
+      "minutes": 30,
+      "intro": {
+        "en": "Sweet, chewy rice cakes filled with liquid palm sugar and coated in grated coconut. The green color and fragrance come from pandan leaves.",
+        "id": "Kue beras kenyal manis berisi gula aren cair dan dilapisi kelapa parut. Warna hijau dan aromanya berasal dari daun pandan."
+      },
+      "ingredients": [
+        {
+          "qty": 200,
+          "unit": "g",
+          "text": {
+            "en": "glutinous rice flour",
+            "id": "tepung ketan"
+          }
+        },
+        {
+          "qty": 100,
+          "unit": "ml",
+          "text": {
+            "en": "water with pandan extract",
+            "id": "air dengan ekstrak pandan"
+          }
+        },
+        {
+          "qty": 100,
+          "unit": "g",
+          "text": {
+            "en": "palm sugar, chopped",
+            "id": "gula aren, dicincang"
+          }
+        },
+        {
+          "qty": 100,
+          "unit": "g",
+          "text": {
+            "en": "grated coconut",
+            "id": "kelapa parut"
+          }
+        }
+      ],
+      "steps": [
+        {
+          "en": "Mix glutinous rice flour with pandan water to form a soft dough.",
+          "id": "Campur tepung ketan dengan air pandan hingga membentuk adonan lunak."
+        },
+        {
+          "en": "Take a small piece of dough, flatten it, and place a piece of palm sugar in the center. Seal and roll into a ball.",
+          "id": "Ambil sedikit adonan, pipihkan, dan letakkan sepotong gula aren di tengahnya. Tutup dan bentuk bola."
+        },
+        {
+          "en": "Boil the balls in water until they float. Remove and roll in grated coconut.",
+          "id": "Rebus bola di air hingga mengapung. Angkat dan gulingkan di kelapa parut."
+        }
+      ],
+      "tips": [
+        {
+          "en": "Knead the dough until smooth so the balls don't crack during boiling.",
+          "id": "Uleni adonan hingga halus agar bola tidak pecah saat direbus."
+        }
+      ],
+      "variations": [
+        {
+          "en": "Use a teaspoon of pandan paste if fresh leaves are unavailable.",
+          "id": "Gunakan satu sendok teh pasta pandan jika daun segar tidak tersedia."
+        }
+      ],
+      "storage": {
+        "en": "Best eaten the same day while fresh. Store leftovers in the refrigerator for up to 2 days.",
+        "id": "Paling enak dimakan di hari yang sama saat segar. Simpan sisa di kulkas hingga 2 hari."
+      },
+      "herbTags": {
+        "1": "pandan"
+      },
+      "photoIdea": "A plate of green rice balls coated in white grated coconut."
     }
   ],
   "herbs": [
