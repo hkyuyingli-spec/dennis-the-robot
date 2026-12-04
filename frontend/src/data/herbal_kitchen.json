@@ -2146,7 +2146,9 @@
         "id": "Simpan di toples tertutup di kulkas hingga 3 hari. Kocok sebelum diminum."
       },
       "herbTags": {
-        "0": "turmeric"
+        "0": "turmeric",
+        "1": "tamarind",
+        "2": "palm_sugar"
       },
       "photoIdea": "A glass of golden turmeric drink with ice and a slice of tamarind."
     },
@@ -2349,7 +2351,8 @@
         "id": "Paling enak disajikan segar. Simpan di kulkas hingga 2 hari dan panaskan perlahan."
       },
       "herbTags": {
-        "0": "ginger"
+        "0": "ginger",
+        "1": "palm_sugar"
       },
       "photoIdea": "A warm mug of creamy tan drink with ginger slices."
     },
@@ -3156,6 +3159,7 @@
         "id": "Dinginkan, tutup, dan simpan di kulkas hingga 2 hari. Panaskan perlahan."
       },
       "herbTags": {
+        "4": "palm_sugar",
         "5": "pandan"
       },
       "photoIdea": "A bowl of sweet coconut soup with banana slices and tapioca pearls."
@@ -3253,6 +3257,9 @@
         "id": "Paling enak disantap langsung. Cincau bisa disimpan di kulkas dalam cairannya hingga 3 hari."
       },
       "herbTags": {
+        "0": "grass_jelly",
+        "1": "palm_sugar",
+        "2": "pandan",
         "3": "pandan"
       },
       "photoIdea": "A tall glass of layered dessert with black jelly cubes, white coconut milk, and ice."
@@ -3342,7 +3349,9 @@
         "id": "Paling enak dimakan di hari yang sama saat segar. Simpan sisa di kulkas hingga 2 hari."
       },
       "herbTags": {
-        "1": "pandan"
+        "1": "pandan",
+        "2": "palm_sugar",
+        "3": "pandan"
       },
       "photoIdea": "A plate of green rice balls coated in white grated coconut."
     }
@@ -5626,6 +5635,42 @@
         "zh": "???????????????????????????????????????????????????????????????????"
       },
       "image": "/images/fish_mint.jpg"
+    },
+    {
+      "id": "tamarind",
+      "name": {
+        "en": "Tamarind",
+        "id": "Asam Jawa"
+      },
+      "image": "tamarind.jpg",
+      "description": {
+        "en": "Sour fruit pulp used for tangy flavors.",
+        "id": "Daging buah asam yang digunakan untuk rasa segar."
+      }
+    },
+    {
+      "id": "grass_jelly",
+      "name": {
+        "en": "Grass Jelly",
+        "id": "Cincau"
+      },
+      "image": "grass_jelly.jpg",
+      "description": {
+        "en": "Cooling herbal jelly made from plant leaves.",
+        "id": "Jeli herbal dingin yang terbuat dari daun tanaman."
+      }
+    },
+    {
+      "id": "palm_sugar",
+      "name": {
+        "en": "Palm Sugar",
+        "id": "Gula Aren"
+      },
+      "image": "palm_sugar.jpg",
+      "description": {
+        "en": "Sweetener made from palm sap.",
+        "id": "Pemanis yang terbuat dari nira aren."
+      }
     }
   ]
 }
