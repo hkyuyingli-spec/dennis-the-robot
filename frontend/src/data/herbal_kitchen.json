@@ -2076,7 +2076,8 @@
           "text": {
             "en": "fresh turmeric, peeled",
             "id": "kunyit segar, dikupas"
-          }
+          },
+          "herbId": "turmeric"
         },
         {
           "qty": 30,
@@ -2084,7 +2085,8 @@
           "text": {
             "en": "tamarind paste",
             "id": "pasta asam"
-          }
+          },
+          "herbId": "tamarind"
         },
         {
           "qty": 50,
@@ -2092,7 +2094,8 @@
           "text": {
             "en": "palm sugar",
             "id": "gula aren"
-          }
+          },
+          "herbId": "palm_sugar"
         },
         {
           "qty": 1,
@@ -2179,7 +2182,8 @@
           "text": {
             "en": "cinnamon stick",
             "id": "kayu manis"
-          }
+          },
+          "herbId": "cinnamon"
         },
         {
           "qty": 3,
@@ -2187,7 +2191,8 @@
           "text": {
             "en": "cloves",
             "id": "cengkih"
-          }
+          },
+          "herbId": "clove"
         },
         {
           "qty": 2,
@@ -2195,7 +2200,8 @@
           "text": {
             "en": "fresh ginger, sliced",
             "id": "jahe segar, diiris"
-          }
+          },
+          "herbId": "ginger"
         },
         {
           "qty": 50,
@@ -2250,6 +2256,7 @@
       },
       "herbTags": {
         "0": "cinnamon",
+        "1": "clove",
         "2": "ginger"
       },
       "photoIdea": "A glass of dark amber tea with cinnamon sticks and cloves."
@@ -2281,7 +2288,8 @@
           "text": {
             "en": "fresh ginger, bruised",
             "id": "jahe segar, dimemarkan"
-          }
+          },
+          "herbId": "ginger"
         },
         {
           "qty": 50,
@@ -2289,7 +2297,8 @@
           "text": {
             "en": "palm sugar",
             "id": "gula aren"
-          }
+          },
+          "herbId": "palm_sugar"
         },
         {
           "qty": 200,
@@ -2352,7 +2361,8 @@
       },
       "herbTags": {
         "0": "ginger",
-        "1": "palm_sugar"
+        "1": "palm_sugar",
+        "5": "pandan"
       },
       "photoIdea": "A warm mug of creamy tan drink with ginger slices."
     },
@@ -2393,7 +2403,8 @@
           "text": {
             "en": "garlic cloves",
             "id": "siung bawang putih"
-          }
+          },
+          "herbId": "garlic"
         },
         {
           "qty": 4,
@@ -2401,7 +2412,8 @@
           "text": {
             "en": "shallots",
             "id": "bawang merah"
-          }
+          },
+          "herbId": "shallot"
         },
         {
           "qty": 3,
@@ -2409,7 +2421,8 @@
           "text": {
             "en": "candlenuts",
             "id": "kemiri"
-          }
+          },
+          "herbId": "candlenut"
         },
         {
           "qty": 2,
@@ -2417,7 +2430,8 @@
           "text": {
             "en": "makrut lime leaves",
             "id": "daun jeruk purut"
-          }
+          },
+          "herbId": "makrut_lime_leaf"
         },
         {
           "qty": 50,
@@ -2425,7 +2439,8 @@
           "text": {
             "en": "palm sugar",
             "id": "gula aren"
-          }
+          },
+          "herbId": "palm_sugar"
         },
         {
           "qty": 1,
@@ -2433,7 +2448,8 @@
           "text": {
             "en": "tamarind paste",
             "id": "pasta asam"
-          }
+          },
+          "herbId": "tamarind"
         },
         {
           "qty": null,
@@ -2486,7 +2502,9 @@
         "1": "garlic",
         "2": "shallot",
         "3": "candlenut",
-        "4": "makrut_lime_leaf"
+        "4": "makrut_lime_leaf",
+        "5": "palm_sugar",
+        "6": "tamarind"
       },
       "photoIdea": "Grilled chicken pieces with a dark, sticky glaze, served on a plate."
     },
@@ -2527,7 +2545,8 @@
           "text": {
             "en": "lemongrass, finely sliced",
             "id": "serai, diiris halus"
-          }
+          },
+          "herbId": "lemongrass"
         },
         {
           "qty": 4,
@@ -2535,7 +2554,8 @@
           "text": {
             "en": "makrut lime leaves, finely sliced",
             "id": "daun jeruk purut, diiris halus"
-          }
+          },
+          "herbId": "makrut_lime_leaf"
         },
         {
           "qty": 3,
@@ -2543,7 +2563,8 @@
           "text": {
             "en": "shallots",
             "id": "bawang merah"
-          }
+          },
+          "herbId": "shallot"
         },
         {
           "qty": 2,
@@ -2551,7 +2572,8 @@
           "text": {
             "en": "garlic cloves",
             "id": "siung bawang putih"
-          }
+          },
+          "herbId": "garlic"
         },
         {
           "qty": null,
@@ -2640,7 +2662,8 @@
           "text": {
             "en": "fresh turmeric",
             "id": "kunyit segar"
-          }
+          },
+          "herbId": "turmeric"
         },
         {
           "qty": 2,
@@ -2648,7 +2671,8 @@
           "text": {
             "en": "fresh ginger",
             "id": "jahe segar"
-          }
+          },
+          "herbId": "ginger"
         },
         {
           "qty": 2,
@@ -2656,7 +2680,8 @@
           "text": {
             "en": "lemongrass, bruised",
             "id": "serai, dimemarkan"
-          }
+          },
+          "herbId": "lemongrass"
         },
         {
           "qty": 3,
@@ -2664,7 +2689,8 @@
           "text": {
             "en": "shallots",
             "id": "bawang merah"
-          }
+          },
+          "herbId": "shallot"
         },
         {
           "qty": 1,
@@ -2775,7 +2801,8 @@
           "text": {
             "en": "garlic cloves",
             "id": "siung bawang putih"
-          }
+          },
+          "herbId": "garlic"
         },
         {
           "qty": 2,
@@ -2783,7 +2810,8 @@
           "text": {
             "en": "shallots",
             "id": "bawang merah"
-          }
+          },
+          "herbId": "shallot"
         },
         {
           "qty": 100,
@@ -2834,7 +2862,9 @@
       },
       "herbTags": {
         "3": "garlic",
-        "4": "shallot"
+        "4": "shallot",
+        "7": "palm_sugar",
+        "8": "tamarind"
       },
       "photoIdea": "A bowl of colorful raw vegetables drizzled with thick peanut sauce."
     },
@@ -2889,7 +2919,8 @@
           "text": {
             "en": "shallots",
             "id": "bawang merah"
-          }
+          },
+          "herbId": "shallot"
         },
         {
           "qty": 2,
@@ -2897,7 +2928,8 @@
           "text": {
             "en": "garlic cloves",
             "id": "siung bawang putih"
-          }
+          },
+          "herbId": "garlic"
         },
         {
           "qty": 2,
@@ -2905,7 +2937,8 @@
           "text": {
             "en": "makrut lime leaves",
             "id": "daun jeruk purut"
-          }
+          },
+          "herbId": "makrut_lime_leaf"
         },
         {
           "qty": 150,
@@ -2953,7 +2986,8 @@
       "herbTags": {
         "3": "shallot",
         "4": "garlic",
-        "5": "makrut_lime_leaf"
+        "5": "makrut_lime_leaf",
+        "7": "palm_sugar"
       },
       "photoIdea": "A plate of mixed green vegetables coated in grated coconut."
     },
@@ -3000,7 +3034,8 @@
           "text": {
             "en": "palm sugar",
             "id": "gula aren"
-          }
+          },
+          "herbId": "palm_sugar"
         },
         {
           "qty": 2,
@@ -3008,7 +3043,8 @@
           "text": {
             "en": "pandan leaves, knotted",
             "id": "daun pandan, disimpul"
-          }
+          },
+          "herbId": "pandan"
         },
         {
           "qty": 200,
@@ -3050,6 +3086,7 @@
         "id": "Dinginkan, tutup, dan simpan di kulkas hingga 3 hari. Panaskan perlahan dengan sedikit air."
       },
       "herbTags": {
+        "2": "palm_sugar",
         "3": "pandan"
       },
       "photoIdea": "A bowl of thick black porridge with a swirl of white coconut milk."
@@ -3113,7 +3150,8 @@
           "text": {
             "en": "palm sugar",
             "id": "gula aren"
-          }
+          },
+          "herbId": "palm_sugar"
         },
         {
           "qty": 2,
@@ -3121,7 +3159,8 @@
           "text": {
             "en": "pandan leaves, knotted",
             "id": "daun pandan, disimpul"
-          }
+          },
+          "herbId": "pandan"
         }
       ],
       "steps": [
@@ -3191,7 +3230,8 @@
           "text": {
             "en": "grass jelly, cubed",
             "id": "cincau, dipotong dadu"
-          }
+          },
+          "herbId": "grass_jelly"
         },
         {
           "qty": 100,
@@ -3199,7 +3239,8 @@
           "text": {
             "en": "palm sugar",
             "id": "gula aren"
-          }
+          },
+          "herbId": "palm_sugar"
         },
         {
           "qty": 200,
@@ -3215,7 +3256,8 @@
           "text": {
             "en": "pandan leaves",
             "id": "daun pandan"
-          }
+          },
+          "herbId": "pandan"
         },
         {
           "qty": null,
@@ -3299,7 +3341,8 @@
           "text": {
             "en": "water with pandan extract",
             "id": "air dengan ekstrak pandan"
-          }
+          },
+          "herbId": "pandan"
         },
         {
           "qty": 100,
@@ -3307,7 +3350,8 @@
           "text": {
             "en": "palm sugar, chopped",
             "id": "gula aren, dicincang"
-          }
+          },
+          "herbId": "palm_sugar"
         },
         {
           "qty": 100,
@@ -5638,6 +5682,7 @@
     },
     {
       "id": "tamarind",
+      "status": "published",
       "name": {
         "en": "Tamarind",
         "id": "Asam Jawa"
@@ -5650,6 +5695,7 @@
     },
     {
       "id": "grass_jelly",
+      "status": "published",
       "name": {
         "en": "Grass Jelly",
         "id": "Cincau"
@@ -5662,6 +5708,7 @@
     },
     {
       "id": "palm_sugar",
+      "status": "published",
       "name": {
         "en": "Palm Sugar",
         "id": "Gula Aren"
