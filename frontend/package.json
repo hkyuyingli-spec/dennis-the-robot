@@ -8,6 +8,7 @@
     "typecheck": "tsc --noEmit",
     "build:web": "tsc --noEmit && vite build",
     "build:android": "tsc --noEmit && vite build --mode android && cap sync android",
+    "check:photos": "node ../tools/check_photos.cjs",
     "preview": "vite preview",
     "android:open": "cap open android",
     "android:run": "cap run android"
