@@ -678,6 +678,18 @@ textarea:focus-visible {
   font: inherit;
 }
 
+.herbal-recipe-image {
+  display: block;
+  width: 100%;
+  max-width: 760px;
+  max-height: 220px;
+  margin: 0 auto 14px;
+  object-fit: cover;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+}
+
 .herbal-recipe-title,
 .herbal-allergens {
   width: min(100%, 760px);

@@ -79,6 +79,20 @@ function HerbAvatar({ image, alt }: { image?: string; alt: string }) {
   );
 }
 
+function RecipeImage({ image, alt }: { image: string; alt: string }) {
+  const [imageFailed, setImageFailed] = useState(false);
+  if (imageFailed) return null;
+  return (
+    <img
+      className="herbal-recipe-image"
+      src={imgSrc(image)}
+      alt={alt}
+      loading="lazy"
+      onError={() => setImageFailed(true)}
+    />
+  );
+}
+
 const herbs = (data.herbs as Herb[]).filter((herb) => isHerbalKitchenRecordVisible(herb.status));
 const dishes = (data.dishes as Dish[]).filter((dish) => isHerbalKitchenRecordVisible(dish.status));
 
@@ -207,6 +221,9 @@ export default function HerbalKitchen({
             <p className="herbal-muted">{copy.noRecipeYet}</p>
           ) : (
             <>
+              {selectedRecipe.image && (
+                <RecipeImage image={selectedRecipe.image} alt={localize(selectedRecipe.name, language)} />
+              )}
               <h3 className="herbal-recipe-title">{localize(selectedRecipe.name, language)}</h3>
               {selectedRecipe.status === "draft" && <span className="draft-badge">{copy.draftBadge}</span>}
               <p className="herbal-meta">{copy.serves}: {selectedRecipe.serves} · {copy.minutes}: {selectedRecipe.minutes}</p>

@@ -3398,6 +3398,881 @@
         "3": "pandan"
       },
       "photoIdea": "A plate of green rice balls coated in white grated coconut."
+    },
+    {
+      "id": "tremella_goji_sweet_soup",
+      "image": "/images/tremella_goji_sweet_soup.jpg",
+      "name": {
+        "en": "Tremella Goji Sweet Soup",
+        "id": "Sup Manis Tremella dan Goji"
+      },
+      "type": "dessert",
+      "status": "draft",
+      "diet": [
+        "vegetarian",
+        "vegan",
+        "no-pork",
+        "no-alcohol"
+      ],
+      "allergens": [],
+      "serves": 4,
+      "minutes": 45,
+      "intro": {
+        "en": "A gently simmered sweet soup with soft tremella, goji berries, and red dates.",
+        "id": "Sup manis yang dimasak perlahan dengan tremella lembut, goji, dan kurma merah."
+      },
+      "ingredients": [
+        {
+          "qty": 15,
+          "unit": "g",
+          "text": {
+            "en": "dried tremella",
+            "id": "tremella kering"
+          },
+          "herbId": "tremella"
+        },
+        {
+          "qty": 15,
+          "unit": "g",
+          "text": {
+            "en": "goji berries",
+            "id": "buah goji"
+          },
+          "herbId": "goji"
+        },
+        {
+          "qty": 6,
+          "unit": "pieces",
+          "text": {
+            "en": "red dates",
+            "id": "kurma merah"
+          },
+          "herbId": "red_date"
+        },
+        {
+          "qty": 40,
+          "unit": "g",
+          "text": {
+            "en": "rock sugar",
+            "id": "gula batu"
+          }
+        },
+        {
+          "qty": 1000,
+          "unit": "ml",
+          "text": {
+            "en": "water",
+            "id": "air"
+          }
+        }
+      ],
+      "steps": [
+        {
+          "en": "Rinse the dried tremella and soak until soft. Trim away any firm base and tear it into small pieces.",
+          "id": "Bilas tremella kering dan rendam hingga lunak. Potong bagian pangkal yang keras dan sobek menjadi bagian kecil."
+        },
+        {
+          "en": "Bring the water and tremella to a boil, then lower the heat and simmer until tender.",
+          "id": "Didihkan air dan tremella, lalu kecilkan api dan masak perlahan hingga lunak."
+        },
+        {
+          "en": "Add the goji berries, red dates, and rock sugar. Simmer until the sugar dissolves and serve warm.",
+          "id": "Tambahkan goji, kurma merah, dan gula batu. Masak perlahan hingga gula larut, lalu sajikan hangat."
+        }
+      ],
+      "tips": [
+        {
+          "en": "Soak the tremella until pliable so it cooks evenly.",
+          "id": "Rendam tremella hingga lentur agar matang merata."
+        }
+      ],
+      "variations": [
+        {
+          "en": "Adjust the rock sugar to taste.",
+          "id": "Sesuaikan jumlah gula batu sesuai selera."
+        }
+      ],
+      "storage": {
+        "en": "Cool promptly, cover, and refrigerate for up to 2 days. Reheat gently.",
+        "id": "Dinginkan segera, tutup, dan simpan di kulkas hingga 2 hari. Panaskan kembali perlahan."
+      },
+      "cookingSafety": {
+        "en": "Wash dried ingredients before use. Handle boiling water and hot liquids carefully, and keep hands clear of steam.",
+        "id": "Cuci bahan kering sebelum digunakan. Tangani air mendidih dan cairan panas dengan hati-hati, serta jauhkan tangan dari uap."
+      },
+      "sources": [
+        "Food-grade culinary reference"
+      ],
+      "checkedOn": ""
+    },
+    {
+      "id": "longan_red_date_tea",
+      "image": "/images/longan_red_date_tea.jpg",
+      "name": {
+        "en": "Longan Red Date Tea",
+        "id": "Teh Longan dan Kurma Merah"
+      },
+      "type": "drink",
+      "status": "draft",
+      "diet": [
+        "vegetarian",
+        "vegan",
+        "no-pork",
+        "no-alcohol"
+      ],
+      "allergens": [],
+      "serves": 2,
+      "minutes": 20,
+      "intro": {
+        "en": "A warm, lightly sweet drink simmered with dried longan, red dates, and ginger.",
+        "id": "Minuman hangat dengan rasa manis ringan yang dimasak bersama longan kering, kurma merah, dan jahe."
+      },
+      "ingredients": [
+        {
+          "qty": 30,
+          "unit": "g",
+          "text": {
+            "en": "dried longan",
+            "id": "longan kering"
+          },
+          "herbId": "longan"
+        },
+        {
+          "qty": 5,
+          "unit": "pieces",
+          "text": {
+            "en": "red dates",
+            "id": "kurma merah"
+          },
+          "herbId": "red_date"
+        },
+        {
+          "qty": 3,
+          "unit": "slices",
+          "text": {
+            "en": "fresh ginger, sliced",
+            "id": "jahe segar, diiris"
+          },
+          "herbId": "ginger"
+        },
+        {
+          "qty": 600,
+          "unit": "ml",
+          "text": {
+            "en": "water",
+            "id": "air"
+          }
+        },
+        {
+          "qty": null,
+          "unit": null,
+          "text": {
+            "en": "rock sugar, optional",
+            "id": "gula batu, opsional"
+          }
+        }
+      ],
+      "steps": [
+        {
+          "en": "Rinse the dried longan and red dates. Add them to a saucepan with the ginger and water.",
+          "id": "Bilas longan kering dan kurma merah. Masukkan ke panci bersama jahe dan air."
+        },
+        {
+          "en": "Bring to a boil, then simmer gently until the fruit softens and the liquid is fragrant.",
+          "id": "Didihkan, lalu masak perlahan hingga buah lunak dan cairannya harum."
+        },
+        {
+          "en": "Add rock sugar if desired and stir until dissolved. Serve warm.",
+          "id": "Tambahkan gula batu bila suka dan aduk hingga larut. Sajikan hangat."
+        }
+      ],
+      "tips": [
+        {
+          "en": "Taste before adding optional sugar, since dried fruit can add sweetness.",
+          "id": "Cicipi sebelum menambahkan gula opsional karena buah kering dapat memberi rasa manis."
+        }
+      ],
+      "variations": [
+        {
+          "en": "Leave out the ginger for a milder drink.",
+          "id": "Jangan gunakan jahe untuk minuman dengan rasa lebih ringan."
+        }
+      ],
+      "storage": {
+        "en": "Cool, cover, and refrigerate for up to 2 days. Reheat gently before serving.",
+        "id": "Dinginkan, tutup, dan simpan di kulkas hingga 2 hari. Panaskan perlahan sebelum disajikan."
+      },
+      "cookingSafety": {
+        "en": "Wash dried ingredients before use. Handle boiling water and hot liquids carefully, and keep hands clear of steam.",
+        "id": "Cuci bahan kering sebelum digunakan. Tangani air mendidih dan cairan panas dengan hati-hati, serta jauhkan tangan dari uap."
+      },
+      "sources": [
+        "Food-grade culinary reference"
+      ],
+      "checkedOn": ""
+    },
+    {
+      "id": "hawthorn_berry_tea",
+      "image": "/images/hawthorn_berry_tea.jpg",
+      "name": {
+        "en": "Hawthorn Berry Tea",
+        "id": "Teh Buah Hawthorn"
+      },
+      "type": "drink",
+      "status": "draft",
+      "diet": [
+        "vegetarian",
+        "vegan",
+        "no-pork",
+        "no-alcohol"
+      ],
+      "allergens": [],
+      "serves": 2,
+      "minutes": 20,
+      "intro": {
+        "en": "A tart fruit infusion made with dried hawthorn slices and optionally sweetened with rock sugar.",
+        "id": "Seduhan buah bercita rasa asam dari irisan hawthorn kering yang dapat diberi gula batu."
+      },
+      "ingredients": [
+        {
+          "qty": 20,
+          "unit": "g",
+          "text": {
+            "en": "dried hawthorn slices",
+            "id": "irisan hawthorn kering"
+          },
+          "herbId": "hawthorn_berry"
+        },
+        {
+          "qty": 700,
+          "unit": "ml",
+          "text": {
+            "en": "water",
+            "id": "air"
+          }
+        },
+        {
+          "qty": 20,
+          "unit": "g",
+          "text": {
+            "en": "rock sugar, optional",
+            "id": "gula batu, opsional"
+          }
+        }
+      ],
+      "steps": [
+        {
+          "en": "Rinse the dried hawthorn slices and place them in a saucepan with the water.",
+          "id": "Bilas irisan hawthorn kering dan masukkan ke panci bersama air."
+        },
+        {
+          "en": "Bring to a boil, then simmer gently until the liquid becomes tart and fragrant.",
+          "id": "Didihkan, lalu masak perlahan hingga cairannya terasa asam dan harum."
+        },
+        {
+          "en": "Stir in optional rock sugar until dissolved. Strain into cups and serve warm.",
+          "id": "Aduk gula batu opsional hingga larut. Saring ke dalam cangkir dan sajikan hangat."
+        }
+      ],
+      "tips": [
+        {
+          "en": "Simmer gently to keep the fruit infusion clear.",
+          "id": "Masak perlahan agar seduhan buah tetap jernih."
+        }
+      ],
+      "variations": [
+        {
+          "en": "Serve chilled after cooling if preferred.",
+          "id": "Sajikan dingin setelah didinginkan bila suka."
+        }
+      ],
+      "storage": {
+        "en": "Cool, cover, and refrigerate for up to 2 days.",
+        "id": "Dinginkan, tutup, dan simpan di kulkas hingga 2 hari."
+      },
+      "cookingSafety": {
+        "en": "Wash dried ingredients before use. Handle boiling water and hot liquids carefully, and keep hands clear of steam.",
+        "id": "Cuci bahan kering sebelum digunakan. Tangani air mendidih dan cairan panas dengan hati-hati, serta jauhkan tangan dari uap."
+      },
+      "sources": [
+        "Food-grade culinary reference"
+      ],
+      "checkedOn": ""
+    },
+    {
+      "id": "mung_bean_sweet_soup",
+      "image": "/images/mung_bean_sweet_soup.jpg",
+      "name": {
+        "en": "Mung Bean Sweet Soup",
+        "id": "Bubur Manis Kacang Hijau"
+      },
+      "type": "dessert",
+      "status": "draft",
+      "diet": [
+        "vegetarian",
+        "vegan",
+        "no-pork",
+        "no-alcohol"
+      ],
+      "allergens": [],
+      "serves": 4,
+      "minutes": 60,
+      "intro": {
+        "en": "A simple sweet soup of tender mung beans with a gentle ginger note if desired.",
+        "id": "Sup manis sederhana dari kacang hijau lunak dengan aroma jahe ringan bila diinginkan."
+      },
+      "ingredients": [
+        {
+          "qty": 150,
+          "unit": "g",
+          "text": {
+            "en": "mung beans",
+            "id": "kacang hijau"
+          },
+          "herbId": "mung_bean"
+        },
+        {
+          "qty": 1200,
+          "unit": "ml",
+          "text": {
+            "en": "water",
+            "id": "air"
+          }
+        },
+        {
+          "qty": 60,
+          "unit": "g",
+          "text": {
+            "en": "rock sugar",
+            "id": "gula batu"
+          }
+        },
+        {
+          "qty": 3,
+          "unit": "slices",
+          "text": {
+            "en": "fresh ginger, optional",
+            "id": "jahe segar, opsional"
+          },
+          "herbId": "ginger"
+        }
+      ],
+      "steps": [
+        {
+          "en": "Sort and rinse the mung beans. Soak them if desired, then drain.",
+          "id": "Pilih dan bilas kacang hijau. Rendam bila suka, lalu tiriskan."
+        },
+        {
+          "en": "Add the beans and water to a saucepan. Bring to a boil, then simmer until the beans are tender.",
+          "id": "Masukkan kacang dan air ke panci. Didihkan, lalu masak perlahan hingga kacang lunak."
+        },
+        {
+          "en": "Add rock sugar and optional ginger. Stir until the sugar dissolves, then serve warm.",
+          "id": "Tambahkan gula batu dan jahe opsional. Aduk hingga gula larut, lalu sajikan hangat."
+        }
+      ],
+      "tips": [
+        {
+          "en": "Add a little hot water if the soup becomes thicker than you like.",
+          "id": "Tambahkan sedikit air panas jika sup menjadi lebih kental dari yang diinginkan."
+        }
+      ],
+      "variations": [
+        {
+          "en": "Chill the soup before serving for a cool dessert.",
+          "id": "Dinginkan sup sebelum disajikan untuk hidangan penutup yang sejuk."
+        }
+      ],
+      "storage": {
+        "en": "Cool, cover, and refrigerate for up to 3 days. Reheat gently.",
+        "id": "Dinginkan, tutup, dan simpan di kulkas hingga 3 hari. Panaskan kembali perlahan."
+      },
+      "cookingSafety": {
+        "en": "Wash dried ingredients before use. Handle boiling water and hot liquids carefully, and keep hands clear of steam.",
+        "id": "Cuci bahan kering sebelum digunakan. Tangani air mendidih dan cairan panas dengan hati-hati, serta jauhkan tangan dari uap."
+      },
+      "sources": [
+        "Food-grade culinary reference"
+      ],
+      "checkedOn": ""
+    },
+    {
+      "id": "job_tears_sweet_soup",
+      "image": "/images/job_tears_sweet_soup.jpg",
+      "name": {
+        "en": "Job's Tears Sweet Soup",
+        "id": "Sup Manis Jali"
+      },
+      "type": "dessert",
+      "status": "draft",
+      "diet": [
+        "vegetarian",
+        "vegan",
+        "no-pork",
+        "no-alcohol"
+      ],
+      "allergens": [],
+      "serves": 4,
+      "minutes": 90,
+      "intro": {
+        "en": "A softly simmered grain dessert with Job's tears and optional pandan fragrance.",
+        "id": "Hidangan penutup biji-bijian yang dimasak perlahan dengan jali dan aroma pandan opsional."
+      },
+      "ingredients": [
+        {
+          "qty": 100,
+          "unit": "g",
+          "text": {
+            "en": "Job's tears, soaked",
+            "id": "jali, direndam"
+          },
+          "herbId": "job_tears"
+        },
+        {
+          "qty": 1200,
+          "unit": "ml",
+          "text": {
+            "en": "water",
+            "id": "air"
+          }
+        },
+        {
+          "qty": 50,
+          "unit": "g",
+          "text": {
+            "en": "rock sugar",
+            "id": "gula batu"
+          }
+        },
+        {
+          "qty": 2,
+          "unit": "pieces",
+          "text": {
+            "en": "pandan leaf, knotted, optional",
+            "id": "daun pandan, disimpul, opsional"
+          },
+          "herbId": "pandan"
+        }
+      ],
+      "steps": [
+        {
+          "en": "Rinse the soaked Job's tears and drain them.",
+          "id": "Bilas jali yang sudah direndam lalu tiriskan."
+        },
+        {
+          "en": "Add the grains and water to a saucepan. Bring to a boil, then simmer until tender.",
+          "id": "Masukkan biji-bijian dan air ke panci. Didihkan, lalu masak perlahan hingga lunak."
+        },
+        {
+          "en": "Add the rock sugar and optional pandan. Simmer until the sugar dissolves, then remove the pandan and serve.",
+          "id": "Tambahkan gula batu dan pandan opsional. Masak perlahan hingga gula larut, lalu angkat pandan dan sajikan."
+        }
+      ],
+      "tips": [
+        {
+          "en": "Soak the grains ahead of time to help them cook evenly.",
+          "id": "Rendam biji-bijian terlebih dahulu agar matang merata."
+        }
+      ],
+      "variations": [
+        {
+          "en": "Adjust the sweetness with more or less rock sugar.",
+          "id": "Sesuaikan rasa manis dengan menambah atau mengurangi gula batu."
+        }
+      ],
+      "storage": {
+        "en": "Cool, cover, and refrigerate for up to 3 days. Add a little water when reheating if needed.",
+        "id": "Dinginkan, tutup, dan simpan di kulkas hingga 3 hari. Tambahkan sedikit air saat memanaskan bila perlu."
+      },
+      "cookingSafety": {
+        "en": "Wash dried ingredients before use. Handle boiling water and hot liquids carefully, and keep hands clear of steam.",
+        "id": "Cuci bahan kering sebelum digunakan. Tangani air mendidih dan cairan panas dengan hati-hati, serta jauhkan tangan dari uap."
+      },
+      "sources": [
+        "Food-grade culinary reference"
+      ],
+      "checkedOn": ""
+    },
+    {
+      "id": "chrysanthemum_goji_tea",
+      "image": "/images/chrysanthemum_goji_tea.jpg",
+      "name": {
+        "en": "Chrysanthemum Goji Tea",
+        "id": "Teh Krisan dan Goji"
+      },
+      "type": "drink",
+      "status": "draft",
+      "diet": [
+        "vegetarian",
+        "vegan",
+        "no-pork",
+        "no-alcohol"
+      ],
+      "allergens": [],
+      "serves": 2,
+      "minutes": 10,
+      "intro": {
+        "en": "A light floral infusion of dried chrysanthemum flowers and goji berries.",
+        "id": "Seduhan ringan beraroma bunga dari bunga krisan kering dan goji."
+      },
+      "ingredients": [
+        {
+          "qty": 5,
+          "unit": "g",
+          "text": {
+            "en": "dried chrysanthemum flowers",
+            "id": "bunga krisan kering"
+          },
+          "herbId": "chrysanthemum"
+        },
+        {
+          "qty": 10,
+          "unit": "g",
+          "text": {
+            "en": "goji berries",
+            "id": "buah goji"
+          },
+          "herbId": "goji"
+        },
+        {
+          "qty": 500,
+          "unit": "ml",
+          "text": {
+            "en": "hot water",
+            "id": "air panas"
+          }
+        }
+      ],
+      "steps": [
+        {
+          "en": "Rinse the dried flowers and goji berries briefly.",
+          "id": "Bilas bunga kering dan goji sebentar."
+        },
+        {
+          "en": "Place them in a heat-safe teapot or jug and pour over the hot water.",
+          "id": "Masukkan ke teko atau wadah tahan panas, lalu tuangkan air panas."
+        },
+        {
+          "en": "Steep until fragrant, strain if desired, and serve warm.",
+          "id": "Seduh hingga harum, saring bila suka, lalu sajikan hangat."
+        }
+      ],
+      "tips": [
+        {
+          "en": "Use a heat-safe vessel when pouring hot water.",
+          "id": "Gunakan wadah tahan panas saat menuangkan air panas."
+        }
+      ],
+      "variations": [
+        {
+          "en": "Add a little more water for a lighter infusion.",
+          "id": "Tambahkan sedikit air untuk seduhan yang lebih ringan."
+        }
+      ],
+      "storage": {
+        "en": "Best served fresh. Refrigerate leftovers covered and use within 1 day.",
+        "id": "Sebaiknya disajikan segar. Simpan sisa dalam wadah tertutup di kulkas dan gunakan dalam 1 hari."
+      },
+      "cookingSafety": {
+        "en": "Wash dried ingredients before use. Handle hot water carefully and keep hands clear of steam.",
+        "id": "Cuci bahan kering sebelum digunakan. Tangani air panas dengan hati-hati dan jauhkan tangan dari uap."
+      },
+      "sources": [
+        "Food-grade culinary reference"
+      ],
+      "checkedOn": ""
+    },
+    {
+      "id": "suan_mei_tang",
+      "image": "/images/suan_mei_tang.jpg",
+      "name": {
+        "en": "Suan Mei Tang",
+        "id": "Suan Mei Tang (Minuman Plum Asam)"
+      },
+      "type": "drink",
+      "status": "draft",
+      "diet": [
+        "vegetarian",
+        "vegan",
+        "no-pork",
+        "no-alcohol"
+      ],
+      "allergens": [],
+      "serves": 4,
+      "minutes": 40,
+      "intro": {
+        "en": "A tart, sweet drink simmered with smoked plum and dried hawthorn, then served chilled.",
+        "id": "Minuman manis-asam dari plum asap dan hawthorn kering yang dimasak lalu disajikan dingin."
+      },
+      "ingredients": [
+        {
+          "qty": 30,
+          "unit": "g",
+          "text": {
+            "en": "smoked plum",
+            "id": "plum asap"
+          },
+          "herbId": "smoked_plum"
+        },
+        {
+          "qty": 20,
+          "unit": "g",
+          "text": {
+            "en": "dried hawthorn",
+            "id": "hawthorn kering"
+          },
+          "herbId": "hawthorn_berry"
+        },
+        {
+          "qty": 60,
+          "unit": "g",
+          "text": {
+            "en": "rock sugar",
+            "id": "gula batu"
+          }
+        },
+        {
+          "qty": 1500,
+          "unit": "ml",
+          "text": {
+            "en": "water",
+            "id": "air"
+          }
+        }
+      ],
+      "steps": [
+        {
+          "en": "Rinse the smoked plum and dried hawthorn, then add them to a saucepan with the water.",
+          "id": "Bilas plum asap dan hawthorn kering, lalu masukkan ke panci bersama air."
+        },
+        {
+          "en": "Bring to a boil, then simmer gently until the liquid is fragrant and the fruit has softened.",
+          "id": "Didihkan, lalu masak perlahan hingga cairannya harum dan buah melunak."
+        },
+        {
+          "en": "Add the rock sugar and stir until dissolved. Strain, cool, and refrigerate until chilled before serving.",
+          "id": "Tambahkan gula batu dan aduk hingga larut. Saring, dinginkan, lalu simpan di kulkas hingga dingin sebelum disajikan."
+        }
+      ],
+      "tips": [
+        {
+          "en": "Let the drink cool before placing it in the refrigerator.",
+          "id": "Biarkan minuman mendingin sebelum dimasukkan ke kulkas."
+        }
+      ],
+      "variations": [
+        {
+          "en": "Adjust the rock sugar to balance the tart fruit.",
+          "id": "Sesuaikan gula batu untuk menyeimbangkan rasa asam buah."
+        }
+      ],
+      "storage": {
+        "en": "Keep covered in the refrigerator and use within 3 days.",
+        "id": "Simpan tertutup di kulkas dan gunakan dalam 3 hari."
+      },
+      "cookingSafety": {
+        "en": "Wash dried ingredients before use. Handle boiling water and hot liquids carefully, and keep hands clear of steam.",
+        "id": "Cuci bahan kering sebelum digunakan. Tangani air mendidih dan cairan panas dengan hati-hati, serta jauhkan tangan dari uap."
+      },
+      "sources": [
+        "Food-grade culinary reference"
+      ],
+      "checkedOn": ""
+    },
+    {
+      "id": "lily_lotus_sweet_soup",
+      "image": "/images/lily_lotus_sweet_soup.jpg",
+      "name": {
+        "en": "Lily Lotus Sweet Soup",
+        "id": "Sup Manis Bunga Lili dan Biji Teratai"
+      },
+      "type": "dessert",
+      "status": "draft",
+      "diet": [
+        "vegetarian",
+        "vegan",
+        "no-pork",
+        "no-alcohol"
+      ],
+      "allergens": [],
+      "serves": 4,
+      "minutes": 50,
+      "intro": {
+        "en": "A gently simmered dessert soup with lily bulb, tender lotus seeds, and rock sugar.",
+        "id": "Sup hidangan penutup yang dimasak perlahan dengan umbi lili, biji teratai lunak, dan gula batu."
+      },
+      "ingredients": [
+        {
+          "qty": 20,
+          "unit": "g",
+          "text": {
+            "en": "dried lily bulb",
+            "id": "umbi lili kering"
+          },
+          "herbId": "lily_bulb"
+        },
+        {
+          "qty": 40,
+          "unit": "g",
+          "text": {
+            "en": "lotus seeds, cores removed",
+            "id": "biji teratai, bagian tengah dibuang"
+          },
+          "herbId": "lotus_seed"
+        },
+        {
+          "qty": 40,
+          "unit": "g",
+          "text": {
+            "en": "rock sugar",
+            "id": "gula batu"
+          }
+        },
+        {
+          "qty": 1000,
+          "unit": "ml",
+          "text": {
+            "en": "water",
+            "id": "air"
+          }
+        }
+      ],
+      "steps": [
+        {
+          "en": "Rinse the dried lily bulb and lotus seeds. Soak them as needed, then drain.",
+          "id": "Bilas umbi lili kering dan biji teratai. Rendam bila perlu, lalu tiriskan."
+        },
+        {
+          "en": "Add them to a saucepan with the water. Bring to a boil, then simmer until tender.",
+          "id": "Masukkan ke panci bersama air. Didihkan, lalu masak perlahan hingga lunak."
+        },
+        {
+          "en": "Add the rock sugar and stir until dissolved. Serve warm.",
+          "id": "Tambahkan gula batu dan aduk hingga larut. Sajikan hangat."
+        }
+      ],
+      "tips": [
+        {
+          "en": "Check that the lotus seeds are tender before adding the sugar.",
+          "id": "Pastikan biji teratai sudah lunak sebelum menambahkan gula."
+        }
+      ],
+      "variations": [
+        {
+          "en": "Serve chilled after cooling if preferred.",
+          "id": "Sajikan dingin setelah didinginkan bila suka."
+        }
+      ],
+      "storage": {
+        "en": "Cool, cover, and refrigerate for up to 3 days. Reheat gently.",
+        "id": "Dinginkan, tutup, dan simpan di kulkas hingga 3 hari. Panaskan kembali perlahan."
+      },
+      "cookingSafety": {
+        "en": "Wash dried ingredients before use. Handle boiling water and hot liquids carefully, and keep hands clear of steam.",
+        "id": "Cuci bahan kering sebelum digunakan. Tangani air mendidih dan cairan panas dengan hati-hati, serta jauhkan tangan dari uap."
+      },
+      "sources": [
+        "Food-grade culinary reference"
+      ],
+      "checkedOn": ""
+    },
+    {
+      "id": "ginger_red_date_tea",
+      "image": "/images/ginger_red_date_tea.jpg",
+      "name": {
+        "en": "Ginger Red Date Tea",
+        "id": "Teh Jahe dan Kurma Merah"
+      },
+      "type": "drink",
+      "status": "draft",
+      "diet": [
+        "vegetarian",
+        "vegan",
+        "no-pork",
+        "no-alcohol"
+      ],
+      "allergens": [],
+      "serves": 2,
+      "minutes": 20,
+      "intro": {
+        "en": "A simple warm drink of fresh ginger and red dates with optional palm sugar.",
+        "id": "Minuman hangat sederhana dari jahe segar dan kurma merah dengan gula aren opsional."
+      },
+      "ingredients": [
+        {
+          "qty": 20,
+          "unit": "g",
+          "text": {
+            "en": "fresh ginger, sliced",
+            "id": "jahe segar, diiris"
+          },
+          "herbId": "ginger"
+        },
+        {
+          "qty": 6,
+          "unit": "pieces",
+          "text": {
+            "en": "red dates",
+            "id": "kurma merah"
+          },
+          "herbId": "red_date"
+        },
+        {
+          "qty": 15,
+          "unit": "g",
+          "text": {
+            "en": "palm sugar, optional",
+            "id": "gula aren, opsional"
+          },
+          "herbId": "palm_sugar"
+        },
+        {
+          "qty": 600,
+          "unit": "ml",
+          "text": {
+            "en": "water",
+            "id": "air"
+          }
+        }
+      ],
+      "steps": [
+        {
+          "en": "Rinse the red dates and add them to a saucepan with the ginger and water.",
+          "id": "Bilas kurma merah dan masukkan ke panci bersama jahe dan air."
+        },
+        {
+          "en": "Bring to a boil, then simmer gently until the dates soften and the liquid is fragrant.",
+          "id": "Didihkan, lalu masak perlahan hingga kurma lunak dan cairannya harum."
+        },
+        {
+          "en": "Add optional palm sugar and stir until dissolved. Serve warm.",
+          "id": "Tambahkan gula aren opsional dan aduk hingga larut. Sajikan hangat."
+        }
+      ],
+      "tips": [
+        {
+          "en": "Taste before adding the optional palm sugar.",
+          "id": "Cicipi sebelum menambahkan gula aren opsional."
+        }
+      ],
+      "variations": [
+        {
+          "en": "Add a little more water for a milder ginger flavor.",
+          "id": "Tambahkan sedikit air untuk rasa jahe yang lebih ringan."
+        }
+      ],
+      "storage": {
+        "en": "Cool, cover, and refrigerate for up to 2 days. Reheat gently.",
+        "id": "Dinginkan, tutup, dan simpan di kulkas hingga 2 hari. Panaskan kembali perlahan."
+      },
+      "cookingSafety": {
+        "en": "Wash dried ingredients before use. Handle boiling water and hot liquids carefully, and keep hands clear of steam.",
+        "id": "Cuci bahan kering sebelum digunakan. Tangani air mendidih dan cairan panas dengan hati-hati, serta jauhkan tangan dari uap."
+      },
+      "sources": [
+        "Food-grade culinary reference"
+      ],
+      "checkedOn": ""
     }
   ],
   "herbs": [
@@ -5796,6 +6671,234 @@
         "id": "Tetap berupa gula. Penderita diabetes atau yang mengatur gula darah perlu membatasi dan bertanya kepada dokter atau ahli gizi. Hindari jika alergi."
       },
       "image": "/images/palm_sugar.jpg"
+    },
+    {
+      "id": "tremella",
+      "tier": "A",
+      "status": "published",
+      "origin": "culinary_only",
+      "tcmHerbId": "tremella",
+      "names": {
+        "en": "Tremella / White fungus",
+        "id": "Jamur tremella",
+        "latin": "Tremella fuciformis"
+      },
+      "look": {
+        "en": "Pale, ruffled dried fungus that softens when cooked.",
+        "id": "Jamur kering pucat berlipat yang melunak saat dimasak."
+      },
+      "whereToBuy": {
+        "en": "Choose food-grade dried tremella from a grocery or reputable food supplier; check the label.",
+        "id": "Pilih tremella kering layak pangan dari toko atau pemasok tepercaya; periksa labelnya."
+      },
+      "preparation": {
+        "en": "Rinse dried tremella, soak until soft, trim any firm base, and cook as the recipe directs.",
+        "id": "Bilas tremella kering, rendam hingga lunak, potong bagian pangkal yang keras, lalu masak sesuai resep."
+      },
+      "amountPerServing": {
+        "en": "Add a small culinary amount as part of an ordinary recipe; no medicinal dose is provided.",
+        "id": "Tambahkan sedikit sebagai bagian dari resep biasa; takaran pengobatan tidak diberikan."
+      },
+      "substitutes": [],
+      "sources": [
+        "Food-grade culinary reference"
+      ],
+      "checkedOn": "",
+      "caution": {
+        "en": "Use only food-grade forms in ordinary cooking amounts. Avoid if allergic. If pregnant, breastfeeding, taking medicines, or managing a health condition, ask a doctor or pharmacist before using more than normal food amounts. The TCM entry says pregnancy and pediatric safety have not been assessed; consult a licensed practitioner before medicinal use.",
+        "id": "Gunakan hanya bentuk layak pangan dalam takaran memasak biasa. Hindari jika alergi. Jika hamil, menyusui, minum obat, atau memiliki kondisi kesehatan, tanyakan kepada dokter atau apoteker sebelum menggunakan lebih dari takaran makanan biasa. Entri TCM menyatakan keamanan untuk kehamilan dan anak belum dinilai; konsultasikan dengan praktisi berlisensi sebelum penggunaan sebagai obat."
+      },
+      "image": "/images/tremella.jpg"
+    },
+    {
+      "id": "longan",
+      "tier": "A",
+      "status": "published",
+      "origin": "culinary_only",
+      "tcmHerbId": "long_yan_rou",
+      "names": {
+        "en": "Dried longan",
+        "id": "Longan kering",
+        "latin": "Dimocarpus longan"
+      },
+      "look": {
+        "en": "Small amber-brown dried fruit pieces, often sold pitted.",
+        "id": "Potongan buah kering kecil berwarna cokelat keemasan, sering dijual tanpa biji."
+      },
+      "whereToBuy": {
+        "en": "Choose food-grade dried longan from a grocery, Asian market, or reputable food supplier; check the label.",
+        "id": "Pilih longan kering layak pangan dari toko, pasar Asia, atau pemasok tepercaya; periksa labelnya."
+      },
+      "preparation": {
+        "en": "Rinse dried longan and simmer it in liquid as the recipe directs.",
+        "id": "Bilas longan kering dan rebus perlahan dalam cairan sesuai resep."
+      },
+      "amountPerServing": {
+        "en": "Add a small culinary amount as part of an ordinary recipe; no medicinal dose is provided.",
+        "id": "Tambahkan sedikit sebagai bagian dari resep biasa; takaran pengobatan tidak diberikan."
+      },
+      "substitutes": [],
+      "sources": [
+        "Food-grade culinary reference"
+      ],
+      "checkedOn": "",
+      "caution": {
+        "en": "Use only food-grade forms in ordinary cooking amounts. Avoid if allergic. If pregnant, breastfeeding, taking medicines, or managing a health condition, ask a doctor or pharmacist before using more than normal food amounts. The TCM entry says pregnancy and pediatric safety have not been assessed; consult a licensed practitioner before medicinal use.",
+        "id": "Gunakan hanya bentuk layak pangan dalam takaran memasak biasa. Hindari jika alergi. Jika hamil, menyusui, minum obat, atau memiliki kondisi kesehatan, tanyakan kepada dokter atau apoteker sebelum menggunakan lebih dari takaran makanan biasa. Entri TCM menyatakan keamanan untuk kehamilan dan anak belum dinilai; konsultasikan dengan praktisi berlisensi sebelum penggunaan sebagai obat."
+      },
+      "image": "/images/longan.jpg"
+    },
+    {
+      "id": "hawthorn_berry",
+      "tier": "A",
+      "status": "published",
+      "origin": "culinary_only",
+      "tcmHerbId": "hawthorn_berry",
+      "names": {
+        "en": "Hawthorn berry",
+        "id": "Buah hawthorn",
+        "latin": "Crataegus pinnatifida"
+      },
+      "look": {
+        "en": "Small red dried fruit slices with a tart aroma.",
+        "id": "Irisan buah kering merah kecil dengan aroma asam."
+      },
+      "whereToBuy": {
+        "en": "Choose food-grade dried hawthorn from a grocery, Asian market, or reputable food supplier; check the label.",
+        "id": "Pilih hawthorn kering layak pangan dari toko, pasar Asia, atau pemasok tepercaya; periksa labelnya."
+      },
+      "preparation": {
+        "en": "Rinse dried hawthorn slices and simmer or steep them as the recipe directs.",
+        "id": "Bilas irisan hawthorn kering lalu rebus perlahan atau seduh sesuai resep."
+      },
+      "amountPerServing": {
+        "en": "Add a small culinary amount as part of an ordinary recipe; no medicinal dose is provided.",
+        "id": "Tambahkan sedikit sebagai bagian dari resep biasa; takaran pengobatan tidak diberikan."
+      },
+      "substitutes": [],
+      "sources": [
+        "Food-grade culinary reference"
+      ],
+      "checkedOn": "",
+      "caution": {
+        "en": "Use only food-grade forms in ordinary cooking amounts. Avoid if allergic. If pregnant, breastfeeding, taking medicines, or managing a health condition, ask a doctor or pharmacist before using more than normal food amounts. The TCM entry advises avoiding hawthorn during pregnancy and notes possible medicine interactions; ask a clinician or pharmacist about medicines.",
+        "id": "Gunakan hanya bentuk layak pangan dalam takaran memasak biasa. Hindari jika alergi. Jika hamil, menyusui, minum obat, atau memiliki kondisi kesehatan, tanyakan kepada dokter atau apoteker sebelum menggunakan lebih dari takaran makanan biasa. Entri TCM menyarankan menghindari hawthorn selama kehamilan dan mencatat kemungkinan interaksi obat; tanyakan tentang obat kepada dokter atau apoteker."
+      },
+      "image": "/images/hawthorn_berry.jpg"
+    },
+    {
+      "id": "mung_bean",
+      "tier": "A",
+      "status": "published",
+      "origin": "culinary_only",
+      "tcmHerbId": "mung_bean",
+      "names": {
+        "en": "Mung bean",
+        "id": "Kacang hijau",
+        "latin": "Vigna radiata"
+      },
+      "look": {
+        "en": "Small green beans, commonly sold dried and whole or split.",
+        "id": "Kacang kecil berwarna hijau, umumnya dijual kering utuh atau terbelah."
+      },
+      "whereToBuy": {
+        "en": "Choose food-grade mung beans from a grocery or reputable food supplier; check the label.",
+        "id": "Pilih kacang hijau layak pangan dari toko atau pemasok tepercaya; periksa labelnya."
+      },
+      "preparation": {
+        "en": "Sort and rinse dried beans, then soak or cook as the recipe directs.",
+        "id": "Pilih dan bilas kacang kering, lalu rendam atau masak sesuai resep."
+      },
+      "amountPerServing": {
+        "en": "Add a small culinary amount as part of an ordinary recipe; no medicinal dose is provided.",
+        "id": "Tambahkan sedikit sebagai bagian dari resep biasa; takaran pengobatan tidak diberikan."
+      },
+      "substitutes": [],
+      "sources": [
+        "Food-grade culinary reference"
+      ],
+      "checkedOn": "",
+      "caution": {
+        "en": "Use only food-grade forms in ordinary cooking amounts. Avoid if allergic. If pregnant, breastfeeding, taking medicines, or managing a health condition, ask a doctor or pharmacist before using more than normal food amounts. The TCM entry notes mung bean may reduce the potency of certain warm herbal medicines when consumed at the same time.",
+        "id": "Gunakan hanya bentuk layak pangan dalam takaran memasak biasa. Hindari jika alergi. Jika hamil, menyusui, minum obat, atau memiliki kondisi kesehatan, tanyakan kepada dokter atau apoteker sebelum menggunakan lebih dari takaran makanan biasa. Entri TCM mencatat kacang hijau dapat mengurangi kekuatan beberapa ramuan herbal bersifat hangat jika dikonsumsi bersamaan."
+      },
+      "image": "/images/mung_bean.jpg"
+    },
+    {
+      "id": "job_tears",
+      "tier": "A",
+      "status": "published",
+      "origin": "culinary_only",
+      "tcmHerbId": "yi_yi_ren",
+      "names": {
+        "en": "Job's tears",
+        "id": "Jali / Hanjeli",
+        "latin": "Coix lacryma-jobi"
+      },
+      "look": {
+        "en": "Pale, rounded grains sold dried as a cooking ingredient.",
+        "id": "Biji bulat berwarna pucat yang dijual kering sebagai bahan masakan."
+      },
+      "whereToBuy": {
+        "en": "Choose food-grade Job's tears from a grocery, Asian market, or reputable food supplier; check the label.",
+        "id": "Pilih jali layak pangan dari toko, pasar Asia, atau pemasok tepercaya; periksa labelnya."
+      },
+      "preparation": {
+        "en": "Rinse dried grains, soak as needed, and cook until tender as the recipe directs.",
+        "id": "Bilas biji kering, rendam bila diperlukan, lalu masak hingga lunak sesuai resep."
+      },
+      "amountPerServing": {
+        "en": "Add a small culinary amount as part of an ordinary recipe; no medicinal dose is provided.",
+        "id": "Tambahkan sedikit sebagai bagian dari resep biasa; takaran pengobatan tidak diberikan."
+      },
+      "substitutes": [],
+      "sources": [
+        "Food-grade culinary reference"
+      ],
+      "checkedOn": "",
+      "caution": {
+        "en": "Use only food-grade forms in ordinary cooking amounts. Avoid if allergic. If pregnant, breastfeeding, taking medicines, or managing a health condition, ask a doctor or pharmacist before using more than normal food amounts. The TCM entry says pregnancy and pediatric safety have not been assessed; consult a licensed practitioner before medicinal use.",
+        "id": "Gunakan hanya bentuk layak pangan dalam takaran memasak biasa. Hindari jika alergi. Jika hamil, menyusui, minum obat, atau memiliki kondisi kesehatan, tanyakan kepada dokter atau apoteker sebelum menggunakan lebih dari takaran makanan biasa. Entri TCM menyatakan keamanan untuk kehamilan dan anak belum dinilai; konsultasikan dengan praktisi berlisensi sebelum penggunaan sebagai obat."
+      },
+      "image": "/images/job_tears.jpg"
+    },
+    {
+      "id": "smoked_plum",
+      "tier": "A",
+      "status": "published",
+      "origin": "culinary_only",
+      "tcmHerbId": "wu_mei",
+      "names": {
+        "en": "Smoked plum",
+        "id": "Wu mei / Asam plum asap",
+        "latin": "Prunus mume"
+      },
+      "look": {
+        "en": "Dark, wrinkled dried plum fruit with a tangy flavor.",
+        "id": "Buah plum kering berwarna gelap dan keriput dengan rasa asam."
+      },
+      "whereToBuy": {
+        "en": "Choose food-grade dried smoked plum from an Asian market or reputable food supplier; check the label.",
+        "id": "Pilih plum asap kering layak pangan dari pasar Asia atau pemasok tepercaya; periksa labelnya."
+      },
+      "preparation": {
+        "en": "Rinse dried plums and simmer them as the recipe directs.",
+        "id": "Bilas plum kering dan rebus perlahan sesuai resep."
+      },
+      "amountPerServing": {
+        "en": "Add a small culinary amount as part of an ordinary recipe; no medicinal dose is provided.",
+        "id": "Tambahkan sedikit sebagai bagian dari resep biasa; takaran pengobatan tidak diberikan."
+      },
+      "substitutes": [],
+      "sources": [
+        "Food-grade culinary reference"
+      ],
+      "checkedOn": "",
+      "caution": {
+        "en": "Use only food-grade forms in ordinary cooking amounts. Avoid if allergic. If pregnant, breastfeeding, taking medicines, or managing a health condition, ask a doctor or pharmacist before using more than normal food amounts. The TCM entry does not establish pregnancy or pediatric safety or modern drug interactions; consult a licensed practitioner before medicinal use.",
+        "id": "Gunakan hanya bentuk layak pangan dalam takaran memasak biasa. Hindari jika alergi. Jika hamil, menyusui, minum obat, atau memiliki kondisi kesehatan, tanyakan kepada dokter atau apoteker sebelum menggunakan lebih dari takaran makanan biasa. Entri TCM belum memastikan keamanan untuk kehamilan atau anak maupun interaksi obat modern; konsultasikan dengan praktisi berlisensi sebelum penggunaan sebagai obat."
+      },
+      "image": "/images/smoked_plum.jpg"
     }
   ]
 }
