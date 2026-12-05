@@ -35,6 +35,7 @@ type Herb = {
   tier: "A" | "B";
   status: string;
   names: LanguageText & { latin?: string };
+  look?: LanguageText;
   preparation: LanguageText;
   amountPerServing: LanguageText;
   caution: LanguageText;
@@ -57,25 +58,21 @@ const imgSrc = (p?: string) =>
 function HerbAvatar({ image, alt }: { image?: string; alt: string }) {
   const [imageFailed, setImageFailed] = useState(false);
   return (
-    <span
+    <div
+      className="herbal-herb-image"
       aria-hidden={image && !imageFailed ? undefined : true}
-      style={{ alignItems: "center", display: "inline-flex", flex: "0 0 40px", height: 40, justifyContent: "center", width: 40 }}
     >
       {image && !imageFailed ? (
         <img
           src={imgSrc(image)}
           alt={alt}
           loading="lazy"
-          width={40}
-          height={40}
           onError={() => setImageFailed(true)}
-          style={{ width: 40, height: 40, borderRadius: "50%", objectFit: "cover", flexShrink: 0 }}
-          className="w-10 h-10 rounded-full object-cover shrink-0"
         />
       ) : (
-        <Leaf size={40} className="w-10 h-10 shrink-0" style={{ width: 40, height: 40, flexShrink: 0 }} />
+        <Leaf size={40} />
       )}
-    </span>
+    </div>
   );
 }
 
@@ -179,22 +176,18 @@ export default function HerbalKitchen({
             aria-label={copy.searchPlaceholder}
           />
           <div className="herbal-card-list">
-            {visibleHerbs.map((herb) => (
-              <button className="herbal-card herbal-tap-target" key={herb.id} onClick={() => navigate(herb.id)} type="button">
-                <span className="herbal-card-title">
-                  <span
-                    className="flex items-center gap-3 flex-1 min-w-0"
-                    style={{ display: "flex", alignItems: "center", gap: 12, flex: "1 1 0%", minWidth: 0 }}
-                  >
-                    <HerbAvatar image={herb.image} alt={localize(herb.names, language)} />
-                    <span className="min-w-0" style={{ minWidth: 0, overflowWrap: "anywhere" }}>
-                      {localize(herb.names, language)}
-                    </span>
-                  </span>
-                </span>
-                {herb.status === "draft" && <span className="draft-badge">{copy.draftBadge}</span>}
-              </button>
-            ))}
+            {visibleHerbs.map((herb) => {
+              const name = localize(herb.names, language);
+              const description = localize(herb.look, language);
+              return (
+                <button className="herbal-card herbal-tap-target" key={herb.id} onClick={() => navigate(herb.id)} type="button">
+                  <HerbAvatar image={herb.image} alt={name} />
+                  <span className="herbal-card-name">{name}</span>
+                  {description && <span className="herbal-card-description">{description}</span>}
+                  {herb.status === "draft" && <span className="draft-badge">{copy.draftBadge}</span>}
+                </button>
+              );
+            })}
             {visibleHerbs.length === 0 && <p className="herbal-muted">{copy.noSearchResults}</p>}
           </div>
         </>

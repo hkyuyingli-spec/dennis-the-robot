@@ -705,8 +705,17 @@ textarea:focus-visible {
 .herbal-card-list {
   display: grid;
   width: min(100%, 760px);
-  gap: 10px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 12px;
   margin: 0 auto;
+}
+
+@media (min-width: 600px) {
+  .herbal-card-list {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+  }
 }
 
 .herbal-card,
@@ -725,22 +734,60 @@ textarea:focus-visible {
   border-radius: 16px;
 }
 
-.herbal-card { min-height: 72px; cursor: pointer; }
-.herbal-card:hover { background: var(--surface-raised); border-color: rgba(74, 144, 184, 0.55); }
-
-.herbal-card-title {
-  display: flex;
+.herbal-card {
   width: 100%;
-  min-height: 28px;
-  align-items: center;
-  justify-content: space-between;
-  gap: 10px;
-  color: var(--text-primary);
-  font-weight: 700;
-  line-height: 1.45;
+  min-width: 0;
+  align-items: stretch;
+  padding: 10px;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition: transform 120ms ease, background-color 120ms ease, border-color 120ms ease;
 }
 
-.herbal-card-title svg { flex: 0 0 auto; color: var(--primary); }
+.herbal-card:hover { background: var(--surface-raised); border-color: rgba(74, 144, 184, 0.55); }
+.herbal-card:active { transform: scale(0.98); background: var(--surface-raised); }
+.herbal-card:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
+
+.herbal-herb-image {
+  display: flex;
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background: var(--surface-raised);
+  border-radius: 12px;
+}
+
+.herbal-herb-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.herbal-herb-image svg { flex: 0 0 auto; color: var(--primary); }
+
+.herbal-card-name {
+  width: 100%;
+  min-width: 0;
+  color: var(--text-primary);
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+
+.herbal-card-description {
+  width: 100%;
+  min-width: 0;
+  color: var(--text-secondary);
+  font-size: 13px;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+
 .herbal-tier { color: var(--text-secondary); font-size: 13px; line-height: 1.45; }
 .herbal-card-date, .herbal-latin, .herbal-muted { color: var(--text-secondary); font-size: 13px; line-height: 1.55; }
 .herbal-card-date { margin: 0; }
