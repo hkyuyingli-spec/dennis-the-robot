@@ -112,6 +112,7 @@
     },
     {
       "id": "ginger_garlic_stir_fry",
+      "image": "/images/ginger_garlic_stir_fry.jpg",
       "status": "draft",
       "name": {
         "id": "Tumis Jahe dan Bawang Putih",
@@ -260,6 +261,7 @@
     },
     {
       "id": "turmeric_rice",
+      "image": "/images/turmeric_rice.jpg",
       "status": "draft",
       "name": {
         "id": "Nasi Kunyit",
@@ -378,6 +380,7 @@
     },
     {
       "id": "cinnamon_apple_tea",
+      "image": "/images/cinnamon_apple_tea.jpg",
       "status": "draft",
       "name": {
         "id": "Teh Apel Kayu Manis",
@@ -719,6 +722,7 @@
     },
     {
       "id": "fresh_herb_salad",
+      "image": "/images/fresh_herb_salad.jpg",
       "status": "draft",
       "name": {
         "id": "Salad Herba Segar",
@@ -859,6 +863,7 @@
     },
     {
       "id": "kaffir_lime_chicken",
+      "image": "/images/kaffir_lime_chicken.jpg",
       "status": "draft",
       "name": {
         "en": "Makrut Lime Chicken",
@@ -1009,6 +1014,7 @@
     },
     {
       "id": "pandan_rice",
+      "image": "/images/pandan_rice.jpg",
       "status": "draft",
       "name": {
         "id": "Nasi Pandan",
@@ -1117,6 +1123,7 @@
     },
     {
       "id": "indonesian_soto_ayam",
+      "image": "/images/indonesian_soto_ayam.jpg",
       "status": "draft",
       "name": {
         "en": "Soto Ayam Kuning",
@@ -1335,6 +1342,7 @@
     },
     {
       "id": "red_date_and_goji_soup",
+      "image": "/images/red_date_and_goji_soup.jpg",
       "status": "draft",
       "name": {
         "en": "Red Date and Goji Sweet Soup",
@@ -1671,6 +1679,7 @@
     },
     {
       "id": "lotus_seed_rice",
+      "image": "/images/lotus_seed_rice.jpg",
       "status": "draft",
       "name": {
         "id": "Nasi Biji Teratai",
@@ -1783,6 +1792,7 @@
     },
     {
       "id": "sesame_balls",
+      "image": "/images/sesame_balls.jpg",
       "status": "draft",
       "name": {
         "en": "Sesame Balls (Jian Dui)",
@@ -1912,6 +1922,7 @@
     },
     {
       "id": "black_sesame_porridge",
+      "image": "/images/black_sesame_porridge.jpg",
       "status": "draft",
       "name": {
         "en": "Black Sesame Porridge",
@@ -2051,6 +2062,7 @@
     },
     {
       "id": "jamu_kunyit_asam",
+      "image": "/images/jamu_kunyit_asam.jpg",
       "name": {
         "en": "Jamu Kunyit Asam",
         "id": "Jamu Kunyit Asam"
@@ -2157,6 +2169,7 @@
     },
     {
       "id": "wedang_uwuh",
+      "image": "/images/wedang_uwuh.jpg",
       "name": {
         "en": "Wedang Uwuh",
         "id": "Wedang Uwuh"
@@ -2263,6 +2276,7 @@
     },
     {
       "id": "bandrek",
+      "image": "/images/bandrek.jpg",
       "name": {
         "en": "Bandrek",
         "id": "Bandrek"
@@ -2368,6 +2382,7 @@
     },
     {
       "id": "ayam_bakar_rujak",
+      "image": "/images/ayam_bakar_rujak.jpg",
       "name": {
         "en": "Ayam Bakar Bumbu Rujak",
         "id": "Ayam Bakar Bumbu Rujak"
@@ -2510,6 +2525,7 @@
     },
     {
       "id": "pepes_tahu",
+      "image": "/images/pepes_tahu.jpg",
       "name": {
         "en": "Pepes Tahu",
         "id": "Pepes Tahu"
@@ -2628,6 +2644,7 @@
     },
     {
       "id": "ikan_bumbu_kuning",
+      "image": "/images/ikan_bumbu_kuning.jpg",
       "name": {
         "en": "Ikan Bumbu Kuning",
         "id": "Ikan Bumbu Kuning"
@@ -2749,6 +2766,7 @@
     },
     {
       "id": "karedok",
+      "image": "/images/karedok.jpg",
       "name": {
         "en": "Karedok",
         "id": "Karedok"
@@ -2870,6 +2888,7 @@
     },
     {
       "id": "urap_sayur",
+      "image": "/images/urap_sayur.jpg",
       "name": {
         "en": "Urap Sayur",
         "id": "Urap Sayur"
@@ -2993,6 +3012,7 @@
     },
     {
       "id": "bubur_ketan_hitam",
+      "image": "/images/bubur_ketan_hitam.jpg",
       "name": {
         "en": "Bubur Ketan Hitam",
         "id": "Bubur Ketan Hitam"
@@ -3093,6 +3113,7 @@
     },
     {
       "id": "kolak_pisang",
+      "image": "/images/kolak_pisang.jpg",
       "name": {
         "en": "Kolak Pisang",
         "id": "Kolak Pisang"
@@ -3205,6 +3226,7 @@
     },
     {
       "id": "es_cincau",
+      "image": "/images/es_cincau.jpg",
       "name": {
         "en": "Es Cincau",
         "id": "Es Cincau"
@@ -3308,6 +3330,7 @@
     },
     {
       "id": "klepon",
+      "image": "/images/klepon.jpg",
       "name": {
         "en": "Klepon",
         "id": "Klepon"
@@ -4718,6 +4741,7 @@
     },
     {
       "id": "coriander_seed",
+      "image": "/images/coriander_seed.jpg",
       "tier": "A",
       "status": "published",
       "origin": "culinary_only",
@@ -4849,6 +4873,7 @@
     },
     {
       "id": "clove",
+      "image": "/images/clove.jpg",
       "tier": "A",
       "status": "published",
       "origin": "tcm_database",
@@ -5068,6 +5093,7 @@
     },
     {
       "id": "black_pepper",
+      "image": "/images/black_pepper.jpg",
       "tier": "A",
       "status": "published",
       "origin": "culinary_only",
@@ -5287,6 +5313,7 @@
     },
     {
       "id": "cilantro",
+      "image": "/images/cilantro.jpg",
       "tier": "A",
       "status": "published",
       "origin": "culinary_only",
@@ -5418,6 +5445,7 @@
     },
     {
       "id": "tarragon",
+      "image": "/images/tarragon.jpg",
       "tier": "A",
       "status": "published",
       "origin": "culinary_only",
@@ -5505,6 +5533,7 @@
     },
     {
       "id": "paprika",
+      "image": "/images/paprika.jpg",
       "tier": "A",
       "status": "published",
       "origin": "culinary_only",
@@ -5944,6 +5973,7 @@
     },
     {
       "id": "black_sesame",
+      "image": "/images/black_sesame.jpg",
       "tier": "A",
       "status": "published",
       "origin": "culinary_only",
@@ -5987,6 +6017,7 @@
     },
     {
       "id": "white_sesame",
+      "image": "/images/white_sesame.jpg",
       "tier": "A",
       "status": "published",
       "origin": "culinary_only",
@@ -6294,6 +6325,7 @@
     },
     {
       "id": "fingerroot",
+      "image": "/images/fingerroot.jpg",
       "tier": "A",
       "status": "published",
       "origin": "culinary_only",
