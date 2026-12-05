@@ -5174,6 +5174,843 @@
         "Food-grade culinary reference"
       ],
       "checkedOn": ""
+    },
+    {
+      "id": "stir_fried_lily_celery",
+      "image": "/images/stir_fried_lily_celery.jpg",
+      "name": {
+        "en": "Stir-fried Lily Bulb and Celery",
+        "id": "Tumis Umbi Lili dan Seledri"
+      },
+      "type": "side",
+      "status": "draft",
+      "diet": [
+        "no-pork",
+        "no-alcohol",
+        "vegetarian",
+        "vegan"
+      ],
+      "allergens": [],
+      "serves": 4,
+      "minutes": 20,
+      "intro": {
+        "en": "A quick vegetable side of fresh lily bulb and crisp celery.",
+        "id": "Lauk sayur sederhana dari umbi lili segar dan seledri renyah."
+      },
+      "ingredients": [
+        {
+          "qty": 100,
+          "unit": "g",
+          "text": {
+            "en": "fresh lily bulb, separated",
+            "id": "umbi lili segar, dipisahkan"
+          },
+          "herbId": "lily_bulb"
+        },
+        {
+          "qty": 250,
+          "unit": "g",
+          "text": {
+            "en": "celery, sliced",
+            "id": "seledri, diiris"
+          }
+        },
+        {
+          "qty": 2,
+          "unit": "cloves",
+          "text": {
+            "en": "garlic cloves, sliced",
+            "id": "siung bawang putih, diiris"
+          },
+          "herbId": "garlic"
+        },
+        {
+          "qty": 1,
+          "unit": "tbsp",
+          "text": {
+            "en": "cooking oil",
+            "id": "minyak goreng"
+          }
+        },
+        {
+          "qty": null,
+          "unit": null,
+          "text": {
+            "en": "salt to taste",
+            "id": "garam secukupnya"
+          }
+        }
+      ],
+      "steps": [
+        {
+          "en": "Separate and rinse the lily bulb pieces. Slice the celery and garlic.",
+          "id": "Pisahkan dan bilas bagian umbi lili. Iris seledri dan bawang putih."
+        },
+        {
+          "en": "Heat the oil in a pan and briefly cook the garlic until fragrant.",
+          "id": "Panaskan minyak di wajan dan masak bawang putih sebentar hingga harum."
+        },
+        {
+          "en": "Add the lily bulb and celery. Stir-fry until just tender, season with salt, and serve hot.",
+          "id": "Masukkan umbi lili dan seledri. Tumis hingga cukup lunak, bumbui dengan garam, lalu sajikan panas."
+        }
+      ],
+      "tips": [
+        {
+          "en": "Keep the heat moderately high and stir often for an even cook.",
+          "id": "Gunakan api sedang cenderung besar dan sering diaduk agar matang merata."
+        }
+      ],
+      "variations": [
+        {
+          "en": "Cut the celery diagonally for a different shape.",
+          "id": "Iris seledri menyerong untuk bentuk yang berbeda."
+        }
+      ],
+      "storage": {
+        "en": "Best served fresh. Refrigerate leftovers covered and use within 2 days.",
+        "id": "Sebaiknya disajikan segar. Simpan sisa dalam wadah tertutup di kulkas dan gunakan dalam 2 hari."
+      },
+      "cookingSafety": {
+        "en": "Wash dried ingredients before use. Cook fish and eggs thoroughly. Handle hot liquids and steam carefully.",
+        "id": "Cuci bahan kering sebelum digunakan. Masak ikan dan telur hingga matang sempurna. Tangani cairan panas dan uap dengan hati-hati."
+      },
+      "sources": [
+        "Food-grade culinary reference"
+      ],
+      "checkedOn": ""
+    },
+    {
+      "id": "steamed_fish_ginger_goji",
+      "image": "/images/steamed_fish_ginger_goji.jpg",
+      "name": {
+        "en": "Steamed Fish with Ginger and Goji",
+        "id": "Ikan Kukus dengan Jahe dan Goji"
+      },
+      "type": "main",
+      "status": "draft",
+      "diet": [
+        "no-pork",
+        "no-alcohol"
+      ],
+      "allergens": [
+        "fish",
+        "soy"
+      ],
+      "serves": 4,
+      "minutes": 25,
+      "intro": {
+        "en": "A simply steamed white fish fillet topped with ginger, goji, and scallion.",
+        "id": "Fillet ikan putih kukus sederhana dengan jahe, goji, dan daun bawang."
+      },
+      "ingredients": [
+        {
+          "qty": 500,
+          "unit": "g",
+          "text": {
+            "en": "white fish fillet",
+            "id": "fillet ikan putih"
+          }
+        },
+        {
+          "qty": 20,
+          "unit": "g",
+          "text": {
+            "en": "fresh ginger, shredded",
+            "id": "jahe segar, diserut"
+          },
+          "herbId": "ginger"
+        },
+        {
+          "qty": 10,
+          "unit": "g",
+          "text": {
+            "en": "goji berries",
+            "id": "buah goji"
+          },
+          "herbId": "goji"
+        },
+        {
+          "qty": 2,
+          "unit": "stalks",
+          "text": {
+            "en": "scallions",
+            "id": "daun bawang"
+          },
+          "herbId": "scallion"
+        },
+        {
+          "qty": 1,
+          "unit": "tbsp",
+          "text": {
+            "en": "light soy sauce",
+            "id": "kecap asin"
+          }
+        },
+        {
+          "qty": 1,
+          "unit": "tbsp",
+          "text": {
+            "en": "cooking oil",
+            "id": "minyak goreng"
+          }
+        }
+      ],
+      "steps": [
+        {
+          "en": "Rinse the goji berries and place the fish on a heat-safe plate. Scatter the ginger and goji over the fish.",
+          "id": "Bilas goji dan letakkan ikan di piring tahan panas. Taburkan jahe dan goji di atas ikan."
+        },
+        {
+          "en": "Steam until the fish is thoroughly cooked and flakes easily. Warm the oil and soy sauce together briefly.",
+          "id": "Kukus hingga ikan matang sempurna dan mudah terurai. Hangatkan minyak dan kecap asin bersama sebentar."
+        },
+        {
+          "en": "Scatter the sliced scallions over the fish and spoon the warm sauce on top. Serve hot.",
+          "id": "Taburkan daun bawang iris di atas ikan dan tuangkan saus hangat. Sajikan panas."
+        }
+      ],
+      "tips": [
+        {
+          "en": "Choose a plate that fits inside the steamer with room for steam to circulate.",
+          "id": "Pilih piring yang muat di dalam kukusan dan tetap memberi ruang bagi uap untuk bersirkulasi."
+        }
+      ],
+      "variations": [
+        {
+          "en": "Use another firm white fish fillet of similar thickness.",
+          "id": "Gunakan fillet ikan putih padat lain dengan ketebalan serupa."
+        }
+      ],
+      "storage": {
+        "en": "Refrigerate leftovers covered and use within 2 days. Reheat until steaming hot.",
+        "id": "Simpan sisa dalam wadah tertutup di kulkas dan gunakan dalam 2 hari. Panaskan hingga mengepul."
+      },
+      "cookingSafety": {
+        "en": "Wash dried ingredients before use. Cook fish and eggs thoroughly. Handle hot liquids and steam carefully, and keep hands clear of steam.",
+        "id": "Cuci bahan kering sebelum digunakan. Masak ikan dan telur hingga matang sempurna. Tangani cairan panas dan uap dengan hati-hati, serta jauhkan tangan dari uap."
+      },
+      "sources": [
+        "Food-grade culinary reference"
+      ],
+      "checkedOn": ""
+    },
+    {
+      "id": "poached_pear_lily_goji",
+      "image": "/images/poached_pear_lily_goji.jpg",
+      "name": {
+        "en": "Poached Pear with Lily and Goji",
+        "id": "Pir Rebus dengan Lili dan Goji"
+      },
+      "type": "dessert",
+      "status": "draft",
+      "diet": [
+        "no-pork",
+        "no-alcohol",
+        "vegetarian",
+        "vegan"
+      ],
+      "allergens": [],
+      "serves": 4,
+      "minutes": 45,
+      "intro": {
+        "en": "Pears gently poached with dried lily bulb, goji berries, and rock sugar.",
+        "id": "Pir yang direbus perlahan dengan umbi lili kering, goji, dan gula batu."
+      },
+      "ingredients": [
+        {
+          "qty": 2,
+          "unit": "pieces",
+          "text": {
+            "en": "pears",
+            "id": "buah pir"
+          }
+        },
+        {
+          "qty": 15,
+          "unit": "g",
+          "text": {
+            "en": "dried lily bulb",
+            "id": "umbi lili kering"
+          },
+          "herbId": "lily_bulb"
+        },
+        {
+          "qty": 10,
+          "unit": "g",
+          "text": {
+            "en": "goji berries",
+            "id": "buah goji"
+          },
+          "herbId": "goji"
+        },
+        {
+          "qty": 30,
+          "unit": "g",
+          "text": {
+            "en": "rock sugar",
+            "id": "gula batu"
+          }
+        },
+        {
+          "qty": 800,
+          "unit": "ml",
+          "text": {
+            "en": "water",
+            "id": "air"
+          }
+        }
+      ],
+      "steps": [
+        {
+          "en": "Rinse the dried lily bulb and goji. Peel and halve the pears, removing the cores.",
+          "id": "Bilas umbi lili kering dan goji. Kupas dan belah dua pir, lalu buang bagian tengahnya."
+        },
+        {
+          "en": "Bring the water and rock sugar to a gentle simmer. Add the pears and lily bulb and cook until the pears are tender.",
+          "id": "Didihkan perlahan air dan gula batu. Masukkan pir dan umbi lili, lalu masak hingga pir lunak."
+        },
+        {
+          "en": "Add the goji near the end and simmer briefly. Serve warm or chilled.",
+          "id": "Tambahkan goji menjelang akhir dan masak sebentar. Sajikan hangat atau dingin."
+        }
+      ],
+      "tips": [
+        {
+          "en": "Turn the pears occasionally so they poach evenly.",
+          "id": "Balik pir sesekali agar matang merata."
+        }
+      ],
+      "variations": [
+        {
+          "en": "Adjust the rock sugar to taste.",
+          "id": "Sesuaikan jumlah gula batu sesuai selera."
+        }
+      ],
+      "storage": {
+        "en": "Cool, cover, and refrigerate for up to 2 days. Serve chilled or reheat gently.",
+        "id": "Dinginkan, tutup, dan simpan di kulkas hingga 2 hari. Sajikan dingin atau panaskan perlahan."
+      },
+      "cookingSafety": {
+        "en": "Wash dried ingredients before use. Cook fish and eggs thoroughly. Handle hot liquids and steam carefully.",
+        "id": "Cuci bahan kering sebelum digunakan. Masak ikan dan telur hingga matang sempurna. Tangani cairan panas dan uap dengan hati-hati."
+      },
+      "sources": [
+        "Food-grade culinary reference"
+      ],
+      "checkedOn": ""
+    },
+    {
+      "id": "tangerine_peel_ginger_tea",
+      "image": "/images/tangerine_peel_ginger_tea.jpg",
+      "name": {
+        "en": "Tangerine Peel Ginger Tea",
+        "id": "Teh Kulit Jeruk dan Jahe"
+      },
+      "type": "drink",
+      "status": "draft",
+      "diet": [
+        "no-pork",
+        "no-alcohol",
+        "vegetarian"
+      ],
+      "allergens": [],
+      "serves": 2,
+      "minutes": 15,
+      "intro": {
+        "en": "A warm citrus and ginger infusion with optional honey.",
+        "id": "Seduhan hangat kulit jeruk dan jahe dengan madu opsional."
+      },
+      "ingredients": [
+        {
+          "qty": 5,
+          "unit": "g",
+          "text": {
+            "en": "dried tangerine peel",
+            "id": "kulit jeruk mandarin kering"
+          },
+          "herbId": "tangerine_peel"
+        },
+        {
+          "qty": 3,
+          "unit": "slices",
+          "text": {
+            "en": "fresh ginger, sliced",
+            "id": "jahe segar, diiris"
+          },
+          "herbId": "ginger"
+        },
+        {
+          "qty": 500,
+          "unit": "ml",
+          "text": {
+            "en": "water",
+            "id": "air"
+          }
+        },
+        {
+          "qty": null,
+          "unit": null,
+          "text": {
+            "en": "honey, optional (not for infants under 1 year)",
+            "id": "madu, opsional (tidak untuk bayi di bawah 1 tahun)"
+          }
+        }
+      ],
+      "steps": [
+        {
+          "en": "Rinse the dried tangerine peel and ginger.",
+          "id": "Bilas kulit jeruk mandarin kering dan jahe."
+        },
+        {
+          "en": "Add them to a saucepan with the water. Bring to a boil, then simmer gently for several minutes.",
+          "id": "Masukkan ke panci bersama air. Didihkan, lalu masak perlahan selama beberapa menit."
+        },
+        {
+          "en": "Strain into cups. Let the tea cool slightly before stirring in optional honey.",
+          "id": "Saring ke dalam cangkir. Biarkan teh agak dingin sebelum mengaduk madu opsional."
+        }
+      ],
+      "tips": [
+        {
+          "en": "Do not give honey to infants under 1 year.",
+          "id": "Jangan berikan madu kepada bayi di bawah 1 tahun."
+        }
+      ],
+      "variations": [
+        {
+          "en": "Serve without honey for a less sweet drink.",
+          "id": "Sajikan tanpa madu untuk minuman yang tidak terlalu manis."
+        }
+      ],
+      "storage": {
+        "en": "Best served fresh. Refrigerate any cooled tea covered and use within 1 day.",
+        "id": "Sebaiknya disajikan segar. Simpan teh yang sudah dingin dalam wadah tertutup di kulkas dan gunakan dalam 1 hari."
+      },
+      "cookingSafety": {
+        "en": "Wash dried ingredients before use. Cook fish and eggs thoroughly. Handle hot liquids and steam carefully.",
+        "id": "Cuci bahan kering sebelum digunakan. Masak ikan dan telur hingga matang sempurna. Tangani cairan panas dan uap dengan hati-hati."
+      },
+      "sources": [
+        "Food-grade culinary reference"
+      ],
+      "checkedOn": ""
+    },
+    {
+      "id": "steamed_egg_goji",
+      "image": "/images/steamed_egg_goji.jpg",
+      "name": {
+        "en": "Steamed Egg with Goji",
+        "id": "Telur Kukus dengan Goji"
+      },
+      "type": "main",
+      "status": "draft",
+      "diet": [
+        "no-pork",
+        "no-alcohol",
+        "vegetarian"
+      ],
+      "allergens": [
+        "egg",
+        "soy"
+      ],
+      "serves": 2,
+      "minutes": 20,
+      "intro": {
+        "en": "A soft steamed egg custard with goji berries and a light soy seasoning.",
+        "id": "Telur kukus lembut dengan goji dan bumbu kecap asin ringan."
+      },
+      "ingredients": [
+        {
+          "qty": 3,
+          "unit": "pieces",
+          "text": {
+            "en": "eggs",
+            "id": "butir telur"
+          }
+        },
+        {
+          "qty": 300,
+          "unit": "ml",
+          "text": {
+            "en": "warm water",
+            "id": "air hangat"
+          }
+        },
+        {
+          "qty": 5,
+          "unit": "g",
+          "text": {
+            "en": "goji berries",
+            "id": "buah goji"
+          },
+          "herbId": "goji"
+        },
+        {
+          "qty": 1,
+          "unit": "tsp",
+          "text": {
+            "en": "light soy sauce",
+            "id": "kecap asin"
+          }
+        },
+        {
+          "qty": null,
+          "unit": null,
+          "text": {
+            "en": "salt to taste",
+            "id": "garam secukupnya"
+          }
+        }
+      ],
+      "steps": [
+        {
+          "en": "Rinse the goji berries. Beat the eggs gently and mix with the warm water, soy sauce, and salt.",
+          "id": "Bilas goji. Kocok telur perlahan dan campur dengan air hangat, kecap asin, serta garam."
+        },
+        {
+          "en": "Pour the egg mixture through a sieve into a heat-safe bowl and scatter the goji over it.",
+          "id": "Saring campuran telur ke dalam mangkuk tahan panas dan taburkan goji di atasnya."
+        },
+        {
+          "en": "Cover loosely and steam until the egg is fully set and thoroughly cooked.",
+          "id": "Tutup longgar dan kukus hingga telur mengeras dan matang sempurna."
+        }
+      ],
+      "tips": [
+        {
+          "en": "Keep the steamer at a gentle simmer for a smooth texture.",
+          "id": "Jaga kukusan tetap mendidih perlahan agar teksturnya lembut."
+        }
+      ],
+      "variations": [
+        {
+          "en": "Use a little less water for a firmer custard.",
+          "id": "Gunakan sedikit lebih sedikit air untuk tekstur yang lebih padat."
+        }
+      ],
+      "storage": {
+        "en": "Serve fresh. Refrigerate leftovers covered and use within 1 day; reheat until steaming hot.",
+        "id": "Sajikan segar. Simpan sisa dalam wadah tertutup di kulkas dan gunakan dalam 1 hari; panaskan hingga mengepul."
+      },
+      "cookingSafety": {
+        "en": "Wash dried ingredients before use. Cook fish and eggs thoroughly. Handle hot liquids and steam carefully, and keep hands clear of steam.",
+        "id": "Cuci bahan kering sebelum digunakan. Masak ikan dan telur hingga matang sempurna. Tangani cairan panas dan uap dengan hati-hati, serta jauhkan tangan dari uap."
+      },
+      "sources": [
+        "Food-grade culinary reference"
+      ],
+      "checkedOn": ""
+    },
+    {
+      "id": "walnut_red_date_sweet_soup",
+      "image": "/images/walnut_red_date_sweet_soup.jpg",
+      "name": {
+        "en": "Walnut Red Date Sweet Soup",
+        "id": "Sup Manis Kenari dan Kurma Merah"
+      },
+      "type": "dessert",
+      "status": "draft",
+      "diet": [
+        "no-pork",
+        "no-alcohol",
+        "vegetarian",
+        "vegan"
+      ],
+      "allergens": [
+        "tree nuts"
+      ],
+      "serves": 4,
+      "minutes": 50,
+      "intro": {
+        "en": "A gently simmered sweet soup with walnuts and red dates.",
+        "id": "Sup manis yang dimasak perlahan dengan kenari dan kurma merah."
+      },
+      "ingredients": [
+        {
+          "qty": 60,
+          "unit": "g",
+          "text": {
+            "en": "walnuts",
+            "id": "kenari"
+          },
+          "herbId": "walnut"
+        },
+        {
+          "qty": 6,
+          "unit": "pieces",
+          "text": {
+            "en": "red dates",
+            "id": "kurma merah"
+          },
+          "herbId": "red_date"
+        },
+        {
+          "qty": 40,
+          "unit": "g",
+          "text": {
+            "en": "rock sugar",
+            "id": "gula batu"
+          }
+        },
+        {
+          "qty": 1000,
+          "unit": "ml",
+          "text": {
+            "en": "water",
+            "id": "air"
+          }
+        }
+      ],
+      "steps": [
+        {
+          "en": "Rinse the red dates and walnuts.",
+          "id": "Bilas kurma merah dan kenari."
+        },
+        {
+          "en": "Add the dates and water to a saucepan. Bring to a boil, then simmer gently until the dates soften.",
+          "id": "Masukkan kurma dan air ke panci. Didihkan, lalu masak perlahan hingga kurma lunak."
+        },
+        {
+          "en": "Add the walnuts and rock sugar. Simmer until the sugar dissolves and serve warm.",
+          "id": "Tambahkan kenari dan gula batu. Masak perlahan hingga gula larut, lalu sajikan hangat."
+        }
+      ],
+      "tips": [
+        {
+          "en": "Break large walnut pieces into smaller pieces before cooking.",
+          "id": "Pecahkan potongan kenari besar menjadi bagian lebih kecil sebelum dimasak."
+        }
+      ],
+      "variations": [
+        {
+          "en": "Adjust the rock sugar to taste.",
+          "id": "Sesuaikan jumlah gula batu sesuai selera."
+        }
+      ],
+      "storage": {
+        "en": "Cool, cover, and refrigerate for up to 3 days. Reheat gently.",
+        "id": "Dinginkan, tutup, dan simpan di kulkas hingga 3 hari. Panaskan kembali perlahan."
+      },
+      "cookingSafety": {
+        "en": "Wash dried ingredients before use. Cook fish and eggs thoroughly. Handle hot liquids and steam carefully.",
+        "id": "Cuci bahan kering sebelum digunakan. Masak ikan dan telur hingga matang sempurna. Tangani cairan panas dan uap dengan hati-hati."
+      },
+      "sources": [
+        "Food-grade culinary reference"
+      ],
+      "checkedOn": ""
+    },
+    {
+      "id": "sauteed_yam_wood_ear",
+      "image": "/images/sauteed_yam_wood_ear.jpg",
+      "name": {
+        "en": "Sautéed Chinese Yam with Wood Ear",
+        "id": "Tumis Ubi Cina dan Jamur Kuping"
+      },
+      "type": "side",
+      "status": "draft",
+      "diet": [
+        "no-pork",
+        "no-alcohol",
+        "vegetarian",
+        "vegan"
+      ],
+      "allergens": [],
+      "serves": 4,
+      "minutes": 20,
+      "intro": {
+        "en": "A quick stir-fry of fresh Chinese yam, rehydrated wood ear mushroom, and garlic.",
+        "id": "Tumis cepat dari ubi cina segar, jamur kuping rendam, dan bawang putih."
+      },
+      "ingredients": [
+        {
+          "qty": 250,
+          "unit": "g",
+          "text": {
+            "en": "fresh Chinese yam, peeled and sliced",
+            "id": "ubi cina segar, dikupas dan diiris"
+          },
+          "herbId": "chinese_yam"
+        },
+        {
+          "qty": 10,
+          "unit": "g",
+          "text": {
+            "en": "dried wood ear mushroom, soaked",
+            "id": "jamur kuping kering, direndam"
+          }
+        },
+        {
+          "qty": 2,
+          "unit": "cloves",
+          "text": {
+            "en": "garlic cloves, sliced",
+            "id": "siung bawang putih, diiris"
+          },
+          "herbId": "garlic"
+        },
+        {
+          "qty": 1,
+          "unit": "tbsp",
+          "text": {
+            "en": "cooking oil",
+            "id": "minyak goreng"
+          }
+        },
+        {
+          "qty": null,
+          "unit": null,
+          "text": {
+            "en": "salt to taste",
+            "id": "garam secukupnya"
+          }
+        }
+      ],
+      "steps": [
+        {
+          "en": "Rinse the soaked wood ear mushroom and drain well. Peel and slice the Chinese yam.",
+          "id": "Bilas jamur kuping yang sudah direndam dan tiriskan. Kupas dan iris ubi cina."
+        },
+        {
+          "en": "Heat the oil in a pan and cook the garlic briefly until fragrant.",
+          "id": "Panaskan minyak di wajan dan masak bawang putih sebentar hingga harum."
+        },
+        {
+          "en": "Add the yam and wood ear mushroom. Stir-fry until the yam is tender and thoroughly cooked, season with salt, and serve hot.",
+          "id": "Masukkan ubi dan jamur kuping. Tumis hingga ubi lunak dan matang sempurna, bumbui dengan garam, lalu sajikan panas."
+        }
+      ],
+      "tips": [
+        {
+          "en": "Slice the yam evenly so the pieces cook at the same rate.",
+          "id": "Iris ubi dengan ukuran seragam agar matang bersamaan."
+        }
+      ],
+      "variations": [
+        {
+          "en": "Add a splash of water if the pan becomes too dry.",
+          "id": "Tambahkan sedikit air bila wajan terlalu kering."
+        }
+      ],
+      "storage": {
+        "en": "Best served fresh. Refrigerate leftovers covered and use within 2 days.",
+        "id": "Sebaiknya disajikan segar. Simpan sisa dalam wadah tertutup di kulkas dan gunakan dalam 2 hari."
+      },
+      "cookingSafety": {
+        "en": "Wash dried ingredients before use. Cook fish and eggs thoroughly. Handle hot liquids and steam carefully.",
+        "id": "Cuci bahan kering sebelum digunakan. Masak ikan dan telur hingga matang sempurna. Tangani cairan panas dan uap dengan hati-hati."
+      },
+      "sources": [
+        "Food-grade culinary reference"
+      ],
+      "checkedOn": ""
+    },
+    {
+      "id": "perilla_steamed_fish",
+      "image": "/images/perilla_steamed_fish.jpg",
+      "name": {
+        "en": "Perilla Steamed Fish",
+        "id": "Ikan Kukus dengan Perilla"
+      },
+      "type": "main",
+      "status": "draft",
+      "diet": [
+        "no-pork",
+        "no-alcohol"
+      ],
+      "allergens": [
+        "fish",
+        "soy"
+      ],
+      "serves": 4,
+      "minutes": 25,
+      "intro": {
+        "en": "White fish steamed with fragrant perilla leaves, ginger, and light soy sauce.",
+        "id": "Ikan putih kukus dengan daun perilla harum, jahe, dan kecap asin."
+      },
+      "ingredients": [
+        {
+          "qty": 500,
+          "unit": "g",
+          "text": {
+            "en": "white fish fillet",
+            "id": "fillet ikan putih"
+          }
+        },
+        {
+          "qty": 8,
+          "unit": "leaves",
+          "text": {
+            "en": "perilla leaves",
+            "id": "daun perilla"
+          },
+          "herbId": "perilla"
+        },
+        {
+          "qty": 15,
+          "unit": "g",
+          "text": {
+            "en": "fresh ginger, shredded",
+            "id": "jahe segar, diserut"
+          },
+          "herbId": "ginger"
+        },
+        {
+          "qty": 1,
+          "unit": "tbsp",
+          "text": {
+            "en": "light soy sauce",
+            "id": "kecap asin"
+          }
+        },
+        {
+          "qty": 1,
+          "unit": "tbsp",
+          "text": {
+            "en": "cooking oil",
+            "id": "minyak goreng"
+          }
+        }
+      ],
+      "steps": [
+        {
+          "en": "Rinse the fish and perilla leaves. Arrange the fish in a heat-safe dish and place the ginger and perilla over it.",
+          "id": "Bilas ikan dan daun perilla. Susun ikan di wadah tahan panas, lalu letakkan jahe dan perilla di atasnya."
+        },
+        {
+          "en": "Steam until the fish is thoroughly cooked and flakes easily.",
+          "id": "Kukus hingga ikan matang sempurna dan mudah terurai."
+        },
+        {
+          "en": "Warm the soy sauce and oil briefly, then spoon over the fish and serve hot.",
+          "id": "Hangatkan kecap asin dan minyak sebentar, lalu tuangkan ke atas ikan dan sajikan panas."
+        }
+      ],
+      "tips": [
+        {
+          "en": "Choose a plate that leaves room for steam to circulate in the steamer.",
+          "id": "Pilih piring yang memberi ruang bagi uap untuk bersirkulasi di dalam kukusan."
+        }
+      ],
+      "variations": [
+        {
+          "en": "Use fish fillets of similar thickness so they steam evenly.",
+          "id": "Gunakan fillet ikan dengan ketebalan serupa agar matang merata saat dikukus."
+        }
+      ],
+      "storage": {
+        "en": "Refrigerate leftovers covered and use within 2 days. Reheat until steaming hot.",
+        "id": "Simpan sisa dalam wadah tertutup di kulkas dan gunakan dalam 2 hari. Panaskan hingga mengepul."
+      },
+      "cookingSafety": {
+        "en": "Wash dried ingredients before use. Cook fish and eggs thoroughly. Handle hot liquids and steam carefully, and keep hands clear of steam.",
+        "id": "Cuci bahan kering sebelum digunakan. Masak ikan dan telur hingga matang sempurna. Tangani cairan panas dan uap dengan hati-hati, serta jauhkan tangan dari uap."
+      },
+      "sources": [
+        "Food-grade culinary reference"
+      ],
+      "checkedOn": ""
     }
   ],
   "herbs": [
@@ -7885,6 +8722,44 @@
         "id": "Gunakan hanya bentuk layak pangan dalam takaran memasak biasa. Hindari jika alergi. Jika hamil, menyusui, minum obat, atau memiliki kondisi kesehatan, tanyakan kepada dokter atau apoteker sebelum menggunakan lebih dari takaran makanan biasa. Entri TCM yang dikutip belum memastikan keamanan untuk kehamilan atau anak maupun interaksi obat modern; konsultasikan dengan praktisi berlisensi sebelum penggunaan sebagai obat."
       },
       "image": "/images/solomons_seal.jpg"
+    },
+    {
+      "id": "tangerine_peel",
+      "tier": "A",
+      "status": "published",
+      "origin": "culinary_only",
+      "tcmHerbId": "chenpi",
+      "names": {
+        "en": "Dried tangerine peel",
+        "id": "Kulit jeruk mandarin kering",
+        "latin": "Citrus reticulata"
+      },
+      "look": {
+        "en": "Thin, curled pieces of orange-brown dried citrus peel.",
+        "id": "Potongan tipis kulit jeruk kering berwarna cokelat jingga yang melengkung."
+      },
+      "whereToBuy": {
+        "en": "Choose food-grade dried tangerine peel from a grocery, Asian market, or reputable food supplier; check the label.",
+        "id": "Pilih kulit jeruk mandarin kering layak pangan dari toko, pasar Asia, atau pemasok tepercaya; periksa labelnya."
+      },
+      "preparation": {
+        "en": "Rinse dried peel and simmer or steep it as the recipe directs.",
+        "id": "Bilas kulit kering dan rebus perlahan atau seduh sesuai resep."
+      },
+      "amountPerServing": {
+        "en": "Add a small culinary amount as part of an ordinary recipe; no medicinal dose is provided.",
+        "id": "Tambahkan sedikit sebagai bagian dari resep biasa; takaran pengobatan tidak diberikan."
+      },
+      "substitutes": [],
+      "sources": [
+        "Food-grade culinary reference"
+      ],
+      "checkedOn": "",
+      "caution": {
+        "en": "Use only food-grade forms in ordinary cooking amounts. Avoid if allergic. If you have a persistent cough, are pregnant or breastfeeding, give it to children, take medicines, or manage a health condition, ask a doctor or pharmacist before using more than normal food amounts. Avoid using large amounts.",
+        "id": "Gunakan hanya bentuk layak pangan dalam takaran memasak biasa. Hindari jika alergi. Jika Anda batuk berkepanjangan, hamil atau menyusui, memberikannya kepada anak, minum obat, atau memiliki kondisi kesehatan, tanyakan kepada dokter atau apoteker sebelum menggunakan lebih dari takaran makanan biasa. Hindari penggunaan dalam jumlah besar."
+      },
+      "image": "/images/tangerine_peel.jpg"
     }
   ]
 }
