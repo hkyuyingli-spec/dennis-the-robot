@@ -5682,42 +5682,120 @@
     },
     {
       "id": "tamarind",
+      "tier": "A",
       "status": "published",
-      "name": {
+      "origin": "culinary_only",
+      "tcmHerbId": null,
+      "names": {
         "en": "Tamarind",
-        "id": "Asam Jawa"
+        "id": "Asam jawa",
+        "latin": "Tamarindus indica"
       },
-      "image": "/images/tamarind.jpg",
-      "description": {
-        "en": "Sour fruit pulp used for tangy flavors.",
-        "id": "Daging buah asam yang digunakan untuk rasa segar."
-      }
+      "look": {
+        "en": "Brown sticky fruit pulp, sold as a block, paste or concentrate.",
+        "id": "Daging buah cokelat lengket, dijual berupa blok, pasta, atau konsentrat."
+      },
+      "whereToBuy": {
+        "en": "Buy a food-grade product from a grocery, Asian market, or reputable food supplier; check its label.",
+        "id": "Pilih produk layak pangan dari toko, pasar Asia, atau pemasok tepercaya; periksa labelnya."
+      },
+      "preparation": {
+        "en": "Soak the pulp in warm water, mash, and strain; use the sour liquid as the recipe directs.",
+        "id": "Rendam daging buah di air hangat, remas, lalu saring; gunakan air asamnya sesuai resep."
+      },
+      "amountPerServing": {
+        "en": "Add a small culinary amount to taste as part of an ordinary recipe; no medicinal dose is provided.",
+        "id": "Tambahkan sedikit sesuai selera sebagai bagian dari resep biasa; takaran pengobatan tidak diberikan."
+      },
+      "substitutes": [],
+      "sources": [
+        "USDA FoodData Central",
+        "Food-grade culinary reference"
+      ],
+      "checkedOn": "",
+      "caution": {
+        "en": "Use only food-grade forms in ordinary cooking amounts. Avoid if allergic. If pregnant, breastfeeding, taking medicines, or managing a health condition, ask a doctor or pharmacist before using more than normal food amounts.",
+        "id": "Gunakan hanya bentuk layak pangan dalam takaran memasak biasa. Hindari jika alergi. Jika hamil, menyusui, minum obat, atau memiliki kondisi kesehatan, tanyakan kepada dokter atau apoteker sebelum menggunakan lebih dari takaran makanan biasa."
+      },
+      "image": "/images/tamarind.jpg"
     },
     {
       "id": "grass_jelly",
+      "tier": "A",
       "status": "published",
-      "name": {
-        "en": "Grass Jelly",
-        "id": "Cincau"
+      "origin": "culinary_only",
+      "tcmHerbId": null,
+      "names": {
+        "en": "Grass jelly",
+        "id": "Cincau",
+        "latin": "Mesona chinensis"
       },
-      "image": "/images/grass_jelly.jpg",
-      "description": {
-        "en": "Cooling herbal jelly made from plant leaves.",
-        "id": "Jeli herbal dingin yang terbuat dari daun tanaman."
-      }
+      "look": {
+        "en": "Dark, soft jelly sold in cans or blocks, or as dried leaves.",
+        "id": "Jeli gelap yang lembut, dijual dalam kaleng atau balok, atau berupa daun kering."
+      },
+      "whereToBuy": {
+        "en": "Buy a food-grade product from a grocery, Asian market, or reputable food supplier; check its label.",
+        "id": "Pilih produk layak pangan dari toko, pasar Asia, atau pemasok tepercaya; periksa labelnya."
+      },
+      "preparation": {
+        "en": "Cut canned or block jelly into cubes and rinse; serve chilled in drinks or desserts.",
+        "id": "Potong jeli kaleng atau balok menjadi dadu dan bilas; sajikan dingin dalam minuman atau hidangan penutup."
+      },
+      "amountPerServing": {
+        "en": "Add a small culinary amount to taste as part of an ordinary recipe; no medicinal dose is provided.",
+        "id": "Tambahkan sedikit sesuai selera sebagai bagian dari resep biasa; takaran pengobatan tidak diberikan."
+      },
+      "substitutes": [],
+      "sources": [
+        "USDA FoodData Central",
+        "Food-grade culinary reference"
+      ],
+      "checkedOn": "",
+      "caution": {
+        "en": "Use only food-grade forms in ordinary cooking amounts. Avoid if allergic. If pregnant, breastfeeding, taking medicines, or managing a health condition, ask a doctor or pharmacist before using more than normal food amounts.",
+        "id": "Gunakan hanya bentuk layak pangan dalam takaran memasak biasa. Hindari jika alergi. Jika hamil, menyusui, minum obat, atau memiliki kondisi kesehatan, tanyakan kepada dokter atau apoteker sebelum menggunakan lebih dari takaran makanan biasa."
+      },
+      "image": "/images/grass_jelly.jpg"
     },
     {
       "id": "palm_sugar",
+      "tier": "A",
       "status": "published",
-      "name": {
-        "en": "Palm Sugar",
-        "id": "Gula Aren"
+      "origin": "culinary_only",
+      "tcmHerbId": null,
+      "names": {
+        "en": "Palm sugar",
+        "id": "Gula aren",
+        "latin": "Arenga pinnata"
       },
-      "image": "/images/palm_sugar.jpg",
-      "description": {
-        "en": "Sweetener made from palm sap.",
-        "id": "Pemanis yang terbuat dari nira aren."
-      }
+      "look": {
+        "en": "Brown sugar sold as hard discs, cakes or soft blocks.",
+        "id": "Gula cokelat yang dijual berupa cakram keras, batang, atau balok lunak."
+      },
+      "whereToBuy": {
+        "en": "Buy a food-grade product from a grocery, Asian market, or reputable food supplier; check its label.",
+        "id": "Pilih produk layak pangan dari toko, pasar Asia, atau pemasok tepercaya; periksa labelnya."
+      },
+      "preparation": {
+        "en": "Chop or shave the sugar, or melt it gently in water, as the recipe directs.",
+        "id": "Cincang atau serut gula, atau lelehkan perlahan dalam air, sesuai resep."
+      },
+      "amountPerServing": {
+        "en": "Add a small culinary amount to taste as part of an ordinary recipe; no medicinal dose is provided.",
+        "id": "Tambahkan sedikit sesuai selera sebagai bagian dari resep biasa; takaran pengobatan tidak diberikan."
+      },
+      "substitutes": [],
+      "sources": [
+        "USDA FoodData Central",
+        "Food-grade culinary reference"
+      ],
+      "checkedOn": "",
+      "caution": {
+        "en": "It is still sugar. People managing blood sugar or diabetes should limit it and ask a doctor or dietitian. Avoid if allergic.",
+        "id": "Tetap berupa gula. Penderita diabetes atau yang mengatur gula darah perlu membatasi dan bertanya kepada dokter atau ahli gizi. Hindari jika alergi."
+      },
+      "image": "/images/palm_sugar.jpg"
     }
   ]
 }
