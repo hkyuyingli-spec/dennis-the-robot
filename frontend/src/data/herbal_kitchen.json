@@ -5687,7 +5687,7 @@
         "en": "Tamarind",
         "id": "Asam Jawa"
       },
-      "image": "tamarind.jpg",
+      "image": "/images/tamarind.jpg",
       "description": {
         "en": "Sour fruit pulp used for tangy flavors.",
         "id": "Daging buah asam yang digunakan untuk rasa segar."
@@ -5700,7 +5700,7 @@
         "en": "Grass Jelly",
         "id": "Cincau"
       },
-      "image": "grass_jelly.jpg",
+      "image": "/images/grass_jelly.jpg",
       "description": {
         "en": "Cooling herbal jelly made from plant leaves.",
         "id": "Jeli herbal dingin yang terbuat dari daun tanaman."
@@ -5713,7 +5713,7 @@
         "en": "Palm Sugar",
         "id": "Gula Aren"
       },
-      "image": "palm_sugar.jpg",
+      "image": "/images/palm_sugar.jpg",
       "description": {
         "en": "Sweetener made from palm sap.",
         "id": "Pemanis yang terbuat dari nira aren."
