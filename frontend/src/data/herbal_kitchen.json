@@ -6056,7 +6056,7 @@
         "id": "Gunakan hanya bentuk layak pangan dalam takaran memasak biasa. Hindari jika alergi. Jika hamil, menyusui, minum obat, atau memiliki kondisi kesehatan, tanyakan kepada dokter atau apoteker sebelum menggunakan lebih dari takaran makanan biasa.",
         "zh": "???????????????????????????????????????????????????????????????????"
       },
-      "image": "/images/ginger.jpg"
+      "image": "/images/ginger_red_date_tea.jpg"
     },
     {
       "id": "garlic",
@@ -6144,7 +6144,7 @@
         "id": "Gunakan hanya bentuk layak pangan dalam takaran memasak biasa. Hindari jika alergi. Jika hamil, menyusui, minum obat, atau memiliki kondisi kesehatan, tanyakan kepada dokter atau apoteker sebelum menggunakan lebih dari takaran makanan biasa.",
         "zh": "???????????????????????????????????????????????????????????????????"
       },
-      "image": "/images/turmeric.jpg"
+      "image": "/images/jamu_kunyit_asam.jpg"
     },
     {
       "id": "cinnamon",
@@ -6232,7 +6232,7 @@
         "id": "Gunakan hanya bentuk layak pangan dalam takaran memasak biasa. Hindari jika alergi. Jika hamil, menyusui, minum obat, atau memiliki kondisi kesehatan, tanyakan kepada dokter atau apoteker sebelum menggunakan lebih dari takaran makanan biasa.",
         "zh": "???????????????????????????????????????????????????????????????????"
       },
-      "image": "/images/mint.jpg"
+      "image": "/images/fresh_herb_salad.jpg"
     },
     {
       "id": "basil",
@@ -6456,7 +6456,7 @@
     },
     {
       "id": "coriander_seed",
-      "image": "/images/coriander_seed.jpg",
+      "image": "/images/ginger_garlic_stir_fry.jpg",
       "tier": "A",
       "status": "published",
       "origin": "culinary_only",
@@ -6588,7 +6588,7 @@
     },
     {
       "id": "clove",
-      "image": "/images/clove.jpg",
+      "image": "/images/wedang_uwuh.jpg",
       "tier": "A",
       "status": "published",
       "origin": "tcm_database",
@@ -6808,7 +6808,7 @@
     },
     {
       "id": "black_pepper",
-      "image": "/images/black_pepper.jpg",
+      "image": "/images/ginger_garlic_stir_fry.jpg",
       "tier": "A",
       "status": "published",
       "origin": "culinary_only",
@@ -7028,7 +7028,7 @@
     },
     {
       "id": "cilantro",
-      "image": "/images/cilantro.jpg",
+      "image": "/images/fresh_herb_salad.jpg",
       "tier": "A",
       "status": "published",
       "origin": "culinary_only",
@@ -7160,7 +7160,7 @@
     },
     {
       "id": "tarragon",
-      "image": "/images/tarragon.jpg",
+      "image": "/images/fresh_herb_salad.jpg",
       "tier": "A",
       "status": "published",
       "origin": "culinary_only",
@@ -7248,7 +7248,7 @@
     },
     {
       "id": "paprika",
-      "image": "/images/paprika.jpg",
+      "image": "/images/ginger_garlic_stir_fry.jpg",
       "tier": "A",
       "status": "published",
       "origin": "culinary_only",
@@ -7376,7 +7376,7 @@
         "id": "Gunakan hanya bentuk layak pangan dalam takaran memasak biasa. Hindari jika alergi. Jika hamil, menyusui, minum obat, atau memiliki kondisi kesehatan, tanyakan kepada dokter atau apoteker sebelum menggunakan lebih dari takaran makanan biasa.",
         "zh": "???????????????????????????????????????????????????????????????????"
       },
-      "image": "/images/makrut_lime_leaf.jpg"
+      "image": "/images/kaffir_lime_chicken.jpg"
     },
     {
       "id": "pandan",
@@ -7688,7 +7688,7 @@
     },
     {
       "id": "black_sesame",
-      "image": "/images/black_sesame.jpg",
+      "image": "/images/black_sesame_porridge.jpg",
       "tier": "A",
       "status": "published",
       "origin": "culinary_only",
@@ -7732,7 +7732,7 @@
     },
     {
       "id": "white_sesame",
-      "image": "/images/white_sesame.jpg",
+      "image": "/images/sesame_balls.jpg",
       "tier": "A",
       "status": "published",
       "origin": "culinary_only",
@@ -7904,7 +7904,7 @@
         "id": "Gunakan hanya bentuk layak pangan dalam takaran memasak biasa. Hindari jika alergi. Jika hamil, menyusui, minum obat, atau memiliki kondisi kesehatan, tanyakan kepada dokter atau apoteker sebelum menggunakan lebih dari takaran makanan biasa.",
         "zh": "???????????????????????????????????????????????????????????????????"
       },
-      "image": "/images/makrut_lime.jpg"
+      "image": "/images/kaffir_lime_chicken.jpg"
     },
     {
       "id": "turmeric_leaf",
@@ -7948,7 +7948,7 @@
         "id": "Gunakan hanya bentuk layak pangan dalam takaran memasak biasa. Hindari jika alergi. Jika hamil, menyusui, minum obat, atau memiliki kondisi kesehatan, tanyakan kepada dokter atau apoteker sebelum menggunakan lebih dari takaran makanan biasa.",
         "zh": "???????????????????????????????????????????????????????????????????"
       },
-      "image": "/images/turmeric_leaf.jpg"
+      "image": "/images/fresh_herb_salad.jpg"
     },
     {
       "id": "curry_leaf",
@@ -8036,11 +8036,11 @@
         "id": "Gunakan hanya bentuk layak pangan dalam takaran memasak biasa. Hindari jika alergi. Jika hamil, menyusui, minum obat, atau memiliki kondisi kesehatan, tanyakan kepada dokter atau apoteker sebelum menggunakan lebih dari takaran makanan biasa.",
         "zh": "???????????????????????????????????????????????????????????????????"
       },
-      "image": "/images/ginger_flower.jpg"
+      "image": "/images/fresh_herb_salad.jpg"
     },
     {
       "id": "fingerroot",
-      "image": "/images/fingerroot.jpg",
+      "image": "/images/ginger_garlic_stir_fry.jpg",
       "tier": "A",
       "status": "published",
       "origin": "culinary_only",
@@ -8607,7 +8607,7 @@
         "en": "Use only food-grade forms in ordinary cooking amounts. Avoid if allergic. If pregnant, breastfeeding, taking medicines, or managing a health condition, ask a doctor or pharmacist before using more than normal food amounts. The TCM entry says pregnancy and pediatric safety have not been assessed; consult a licensed practitioner before medicinal use.",
         "id": "Gunakan hanya bentuk layak pangan dalam takaran memasak biasa. Hindari jika alergi. Jika hamil, menyusui, minum obat, atau memiliki kondisi kesehatan, tanyakan kepada dokter atau apoteker sebelum menggunakan lebih dari takaran makanan biasa. Entri TCM menyatakan keamanan untuk kehamilan dan anak belum dinilai; konsultasikan dengan praktisi berlisensi sebelum penggunaan sebagai obat."
       },
-      "image": "/images/job_tears.jpg"
+      "image": "/images/job_tears_sweet_soup.jpg"
     },
     {
       "id": "smoked_plum",
@@ -8645,7 +8645,7 @@
         "en": "Use only food-grade forms in ordinary cooking amounts. Avoid if allergic. If pregnant, breastfeeding, taking medicines, or managing a health condition, ask a doctor or pharmacist before using more than normal food amounts. The TCM entry does not establish pregnancy or pediatric safety or modern drug interactions; consult a licensed practitioner before medicinal use.",
         "id": "Gunakan hanya bentuk layak pangan dalam takaran memasak biasa. Hindari jika alergi. Jika hamil, menyusui, minum obat, atau memiliki kondisi kesehatan, tanyakan kepada dokter atau apoteker sebelum menggunakan lebih dari takaran makanan biasa. Entri TCM belum memastikan keamanan untuk kehamilan atau anak maupun interaksi obat modern; konsultasikan dengan praktisi berlisensi sebelum penggunaan sebagai obat."
       },
-      "image": "/images/smoked_plum.jpg"
+      "image": "/images/suan_mei_tang.jpg"
     },
     {
       "id": "chinese_yam",
@@ -8683,7 +8683,7 @@
         "en": "Use only food-grade forms in ordinary cooking amounts. Avoid if allergic. If pregnant, breastfeeding, taking medicines, or managing a health condition, ask a doctor or pharmacist before using more than normal food amounts. The TCM entry says pregnancy and pediatric safety have not been assessed and drug interactions have not been comprehensively assessed; consult a licensed practitioner.",
         "id": "Gunakan hanya bentuk layak pangan dalam takaran memasak biasa. Hindari jika alergi. Jika hamil, menyusui, minum obat, atau memiliki kondisi kesehatan, tanyakan kepada dokter atau apoteker sebelum menggunakan lebih dari takaran makanan biasa. Entri TCM menyatakan keamanan untuk kehamilan dan anak belum dinilai serta interaksi obat belum dinilai secara menyeluruh; konsultasikan dengan praktisi berlisensi."
       },
-      "image": "/images/chinese_yam.jpg"
+      "image": "/images/chinese_yam_chicken_soup.jpg"
     },
     {
       "id": "solomons_seal",
@@ -8721,7 +8721,7 @@
         "en": "Use only food-grade forms in ordinary cooking amounts. Avoid if allergic. If pregnant, breastfeeding, taking medicines, or managing a health condition, ask a doctor or pharmacist before using more than normal food amounts. The cited TCM entry does not establish pregnancy or pediatric safety or modern drug interactions; consult a licensed practitioner before medicinal use.",
         "id": "Gunakan hanya bentuk layak pangan dalam takaran memasak biasa. Hindari jika alergi. Jika hamil, menyusui, minum obat, atau memiliki kondisi kesehatan, tanyakan kepada dokter atau apoteker sebelum menggunakan lebih dari takaran makanan biasa. Entri TCM yang dikutip belum memastikan keamanan untuk kehamilan atau anak maupun interaksi obat modern; konsultasikan dengan praktisi berlisensi sebelum penggunaan sebagai obat."
       },
-      "image": "/images/solomons_seal.jpg"
+      "image": "/images/solomons_seal_duck_soup.jpg"
     },
     {
       "id": "tangerine_peel",
@@ -8759,7 +8759,7 @@
         "en": "Use only food-grade forms in ordinary cooking amounts. Avoid if allergic. If you have a persistent cough, are pregnant or breastfeeding, give it to children, take medicines, or manage a health condition, ask a doctor or pharmacist before using more than normal food amounts. Avoid using large amounts.",
         "id": "Gunakan hanya bentuk layak pangan dalam takaran memasak biasa. Hindari jika alergi. Jika Anda batuk berkepanjangan, hamil atau menyusui, memberikannya kepada anak, minum obat, atau memiliki kondisi kesehatan, tanyakan kepada dokter atau apoteker sebelum menggunakan lebih dari takaran makanan biasa. Hindari penggunaan dalam jumlah besar."
       },
-      "image": "/images/tangerine_peel.jpg"
+      "image": "/images/tangerine_peel_ginger_tea.jpg"
     }
   ]
 }
