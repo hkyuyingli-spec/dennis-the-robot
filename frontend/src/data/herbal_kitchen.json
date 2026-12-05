@@ -4296,6 +4296,884 @@
         "Food-grade culinary reference"
       ],
       "checkedOn": ""
+    },
+    {
+      "id": "chinese_yam_chicken_soup",
+      "image": "/images/chinese_yam_chicken_soup.jpg",
+      "name": {
+        "en": "Chinese Yam Chicken Soup",
+        "id": "Sup Ayam Ubi Cina"
+      },
+      "type": "soup",
+      "status": "draft",
+      "diet": [
+        "no-pork",
+        "no-alcohol"
+      ],
+      "allergens": [],
+      "serves": 4,
+      "minutes": 75,
+      "intro": {
+        "en": "A clear, gently simmered chicken soup with Chinese yam, goji, ginger, and red dates.",
+        "id": "Sup ayam bening yang dimasak perlahan dengan ubi cina, goji, jahe, dan kurma merah."
+      },
+      "ingredients": [
+        {
+          "qty": 400,
+          "unit": "g",
+          "text": {
+            "en": "chicken pieces",
+            "id": "potongan ayam"
+          }
+        },
+        {
+          "qty": 200,
+          "unit": "g",
+          "text": {
+            "en": "fresh Chinese yam, peeled",
+            "id": "ubi cina segar, dikupas"
+          },
+          "herbId": "chinese_yam"
+        },
+        {
+          "qty": 10,
+          "unit": "g",
+          "text": {
+            "en": "goji berries",
+            "id": "buah goji"
+          },
+          "herbId": "goji"
+        },
+        {
+          "qty": 4,
+          "unit": "slices",
+          "text": {
+            "en": "fresh ginger, sliced",
+            "id": "jahe segar, diiris"
+          },
+          "herbId": "ginger"
+        },
+        {
+          "qty": 4,
+          "unit": "pieces",
+          "text": {
+            "en": "red dates",
+            "id": "kurma merah"
+          },
+          "herbId": "red_date"
+        },
+        {
+          "qty": 1500,
+          "unit": "ml",
+          "text": {
+            "en": "water",
+            "id": "air"
+          }
+        },
+        {
+          "qty": null,
+          "unit": null,
+          "text": {
+            "en": "salt to taste",
+            "id": "garam secukupnya"
+          }
+        }
+      ],
+      "steps": [
+        {
+          "en": "Rinse the chicken, goji, and red dates. Peel and cut the Chinese yam into even pieces.",
+          "id": "Bilas ayam, goji, dan kurma merah. Kupas dan potong ubi cina menjadi bagian yang seragam."
+        },
+        {
+          "en": "Put the chicken, yam, ginger, dates, and water in a pot. Bring to a boil, skim the surface, then simmer until the chicken is thoroughly cooked and the yam is tender.",
+          "id": "Masukkan ayam, ubi, jahe, kurma, dan air ke panci. Didihkan, buang buih di permukaan, lalu masak perlahan hingga ayam matang sempurna dan ubi lunak."
+        },
+        {
+          "en": "Add the goji near the end and simmer briefly. Season with salt and serve hot.",
+          "id": "Tambahkan goji menjelang akhir dan masak sebentar. Bumbui dengan garam dan sajikan panas."
+        }
+      ],
+      "tips": [
+        {
+          "en": "Cut the yam into similar-sized pieces so they cook evenly.",
+          "id": "Potong ubi dengan ukuran serupa agar matang merata."
+        }
+      ],
+      "variations": [
+        {
+          "en": "Add a little more water if you prefer a lighter broth.",
+          "id": "Tambahkan sedikit air bila menginginkan kuah yang lebih ringan."
+        }
+      ],
+      "storage": {
+        "en": "Cool promptly, cover, and refrigerate for up to 3 days. Reheat until steaming hot.",
+        "id": "Dinginkan segera, tutup, dan simpan di kulkas hingga 3 hari. Panaskan hingga mengepul."
+      },
+      "cookingSafety": {
+        "en": "Wash dried ingredients before use. Cook meat and poultry thoroughly. Handle hot liquids carefully and keep hands clear of steam.",
+        "id": "Cuci bahan kering sebelum digunakan. Masak daging dan unggas hingga matang sempurna. Tangani cairan panas dengan hati-hati dan jauhkan tangan dari uap."
+      },
+      "sources": [
+        "Food-grade culinary reference"
+      ],
+      "checkedOn": ""
+    },
+    {
+      "id": "job_tears_congee",
+      "image": "/images/job_tears_congee.jpg",
+      "name": {
+        "en": "Job's Tears Congee",
+        "id": "Bubur Jali"
+      },
+      "type": "rice",
+      "status": "draft",
+      "diet": [
+        "no-pork",
+        "no-alcohol",
+        "vegetarian",
+        "vegan"
+      ],
+      "allergens": [],
+      "serves": 4,
+      "minutes": 100,
+      "intro": {
+        "en": "A simple rice porridge cooked slowly with soaked Job's tears and a little salt.",
+        "id": "Bubur nasi sederhana yang dimasak perlahan dengan jali rendam dan sedikit garam."
+      },
+      "ingredients": [
+        {
+          "qty": 100,
+          "unit": "g",
+          "text": {
+            "en": "rice",
+            "id": "beras"
+          }
+        },
+        {
+          "qty": 60,
+          "unit": "g",
+          "text": {
+            "en": "Job's tears, soaked",
+            "id": "jali, direndam"
+          },
+          "herbId": "job_tears"
+        },
+        {
+          "qty": 1500,
+          "unit": "ml",
+          "text": {
+            "en": "water",
+            "id": "air"
+          }
+        },
+        {
+          "qty": null,
+          "unit": null,
+          "text": {
+            "en": "salt to taste",
+            "id": "garam secukupnya"
+          }
+        }
+      ],
+      "steps": [
+        {
+          "en": "Rinse the rice and soaked Job's tears, then drain.",
+          "id": "Bilas beras dan jali yang sudah direndam, lalu tiriskan."
+        },
+        {
+          "en": "Add them to a pot with the water. Bring to a boil, then lower the heat and simmer, stirring occasionally, until soft and porridge-like.",
+          "id": "Masukkan ke panci bersama air. Didihkan, lalu kecilkan api dan masak perlahan sambil sesekali diaduk hingga lunak dan menyerupai bubur."
+        },
+        {
+          "en": "Season with salt to taste and serve warm.",
+          "id": "Bumbui dengan garam sesuai selera dan sajikan hangat."
+        }
+      ],
+      "tips": [
+        {
+          "en": "Stir occasionally near the end of cooking to prevent the grains from sticking.",
+          "id": "Aduk sesekali menjelang akhir memasak agar biji-bijian tidak lengket."
+        }
+      ],
+      "variations": [
+        {
+          "en": "Add a little hot water to make the congee thinner.",
+          "id": "Tambahkan sedikit air panas agar bubur lebih encer."
+        }
+      ],
+      "storage": {
+        "en": "Cool, cover, and refrigerate for up to 3 days. Stir in water while reheating if needed.",
+        "id": "Dinginkan, tutup, dan simpan di kulkas hingga 3 hari. Tambahkan air saat dipanaskan bila perlu."
+      },
+      "cookingSafety": {
+        "en": "Wash dried ingredients before use. Cook meat and poultry thoroughly. Handle hot liquids carefully and keep hands clear of steam.",
+        "id": "Cuci bahan kering sebelum digunakan. Masak daging dan unggas hingga matang sempurna. Tangani cairan panas dengan hati-hati dan jauhkan tangan dari uap."
+      },
+      "sources": [
+        "Food-grade culinary reference"
+      ],
+      "checkedOn": ""
+    },
+    {
+      "id": "lotus_yam_congee",
+      "image": "/images/lotus_yam_congee.jpg",
+      "name": {
+        "en": "Lotus Yam Congee",
+        "id": "Bubur Teratai dan Ubi Cina"
+      },
+      "type": "rice",
+      "status": "draft",
+      "diet": [
+        "no-pork",
+        "no-alcohol",
+        "vegetarian",
+        "vegan"
+      ],
+      "allergens": [],
+      "serves": 4,
+      "minutes": 80,
+      "intro": {
+        "en": "A soft rice congee with tender lotus seeds and fresh Chinese yam.",
+        "id": "Bubur nasi lembut dengan biji teratai dan ubi cina segar yang lunak."
+      },
+      "ingredients": [
+        {
+          "qty": 100,
+          "unit": "g",
+          "text": {
+            "en": "rice",
+            "id": "beras"
+          }
+        },
+        {
+          "qty": 40,
+          "unit": "g",
+          "text": {
+            "en": "lotus seeds, cores removed",
+            "id": "biji teratai, bagian tengah dibuang"
+          },
+          "herbId": "lotus_seed"
+        },
+        {
+          "qty": 150,
+          "unit": "g",
+          "text": {
+            "en": "fresh Chinese yam, peeled",
+            "id": "ubi cina segar, dikupas"
+          },
+          "herbId": "chinese_yam"
+        },
+        {
+          "qty": 1500,
+          "unit": "ml",
+          "text": {
+            "en": "water",
+            "id": "air"
+          }
+        },
+        {
+          "qty": null,
+          "unit": null,
+          "text": {
+            "en": "salt to taste",
+            "id": "garam secukupnya"
+          }
+        }
+      ],
+      "steps": [
+        {
+          "en": "Rinse the rice and lotus seeds. Peel and cut the Chinese yam into bite-sized pieces.",
+          "id": "Bilas beras dan biji teratai. Kupas dan potong ubi cina menjadi ukuran sekali suap."
+        },
+        {
+          "en": "Add the rice, lotus seeds, yam, and water to a pot. Bring to a boil, then simmer gently, stirring occasionally, until the rice and seeds are tender.",
+          "id": "Masukkan beras, biji teratai, ubi, dan air ke panci. Didihkan, lalu masak perlahan sambil sesekali diaduk hingga beras dan biji lunak."
+        },
+        {
+          "en": "Season with salt to taste and serve warm.",
+          "id": "Bumbui dengan garam sesuai selera dan sajikan hangat."
+        }
+      ],
+      "tips": [
+        {
+          "en": "Cut the yam into even pieces for consistent cooking.",
+          "id": "Potong ubi dengan ukuran seragam agar matang merata."
+        }
+      ],
+      "variations": [
+        {
+          "en": "Adjust the water near the end for a thicker or thinner congee.",
+          "id": "Sesuaikan jumlah air menjelang akhir untuk bubur yang lebih kental atau encer."
+        }
+      ],
+      "storage": {
+        "en": "Cool, cover, and refrigerate for up to 3 days. Add water and reheat gently.",
+        "id": "Dinginkan, tutup, dan simpan di kulkas hingga 3 hari. Tambahkan air dan panaskan perlahan."
+      },
+      "cookingSafety": {
+        "en": "Wash dried ingredients before use. Cook meat and poultry thoroughly. Handle hot liquids carefully and keep hands clear of steam.",
+        "id": "Cuci bahan kering sebelum digunakan. Masak daging dan unggas hingga matang sempurna. Tangani cairan panas dengan hati-hati dan jauhkan tangan dari uap."
+      },
+      "sources": [
+        "Food-grade culinary reference"
+      ],
+      "checkedOn": ""
+    },
+    {
+      "id": "red_date_goji_chicken_soup",
+      "image": "/images/red_date_goji_chicken_soup.jpg",
+      "name": {
+        "en": "Red Date Goji Chicken Soup",
+        "id": "Sup Ayam Kurma Merah dan Goji"
+      },
+      "type": "soup",
+      "status": "draft",
+      "diet": [
+        "no-pork",
+        "no-alcohol"
+      ],
+      "allergens": [],
+      "serves": 4,
+      "minutes": 70,
+      "intro": {
+        "en": "A clear chicken soup with red dates, goji berries, and fresh ginger.",
+        "id": "Sup ayam bening dengan kurma merah, goji, dan jahe segar."
+      },
+      "ingredients": [
+        {
+          "qty": 500,
+          "unit": "g",
+          "text": {
+            "en": "chicken pieces",
+            "id": "potongan ayam"
+          }
+        },
+        {
+          "qty": 6,
+          "unit": "pieces",
+          "text": {
+            "en": "red dates",
+            "id": "kurma merah"
+          },
+          "herbId": "red_date"
+        },
+        {
+          "qty": 15,
+          "unit": "g",
+          "text": {
+            "en": "goji berries",
+            "id": "buah goji"
+          },
+          "herbId": "goji"
+        },
+        {
+          "qty": 4,
+          "unit": "slices",
+          "text": {
+            "en": "fresh ginger, sliced",
+            "id": "jahe segar, diiris"
+          },
+          "herbId": "ginger"
+        },
+        {
+          "qty": 1500,
+          "unit": "ml",
+          "text": {
+            "en": "water",
+            "id": "air"
+          }
+        },
+        {
+          "qty": null,
+          "unit": null,
+          "text": {
+            "en": "salt to taste",
+            "id": "garam secukupnya"
+          }
+        }
+      ],
+      "steps": [
+        {
+          "en": "Rinse the chicken, red dates, and goji berries.",
+          "id": "Bilas ayam, kurma merah, dan goji."
+        },
+        {
+          "en": "Put the chicken, dates, ginger, and water in a pot. Bring to a boil, skim the surface, then simmer until the chicken is thoroughly cooked.",
+          "id": "Masukkan ayam, kurma, jahe, dan air ke panci. Didihkan, buang buih di permukaan, lalu masak perlahan hingga ayam matang sempurna."
+        },
+        {
+          "en": "Add the goji near the end and simmer briefly. Season with salt and serve hot.",
+          "id": "Tambahkan goji menjelang akhir dan masak sebentar. Bumbui dengan garam dan sajikan panas."
+        }
+      ],
+      "tips": [
+        {
+          "en": "Skim the surface after the soup first comes to a boil for a clearer broth.",
+          "id": "Buang buih di permukaan setelah sup mulai mendidih agar kuah lebih jernih."
+        }
+      ],
+      "variations": [
+        {
+          "en": "Add a little more water if you prefer a lighter soup.",
+          "id": "Tambahkan sedikit air bila menginginkan sup yang lebih ringan."
+        }
+      ],
+      "storage": {
+        "en": "Cool promptly, cover, and refrigerate for up to 3 days. Reheat until steaming hot.",
+        "id": "Dinginkan segera, tutup, dan simpan di kulkas hingga 3 hari. Panaskan hingga mengepul."
+      },
+      "cookingSafety": {
+        "en": "Wash dried ingredients before use. Cook meat and poultry thoroughly. Handle hot liquids carefully and keep hands clear of steam.",
+        "id": "Cuci bahan kering sebelum digunakan. Masak daging dan unggas hingga matang sempurna. Tangani cairan panas dengan hati-hati dan jauhkan tangan dari uap."
+      },
+      "sources": [
+        "Food-grade culinary reference"
+      ],
+      "checkedOn": ""
+    },
+    {
+      "id": "lily_beef_soup",
+      "image": "/images/lily_beef_soup.jpg",
+      "name": {
+        "en": "Lily Beef Soup",
+        "id": "Sup Daging Sapi dan Bunga Lili"
+      },
+      "type": "soup",
+      "status": "draft",
+      "diet": [
+        "no-pork",
+        "no-alcohol"
+      ],
+      "allergens": [],
+      "serves": 4,
+      "minutes": 110,
+      "intro": {
+        "en": "A slow-simmered beef soup with dried lily bulb, red dates, and ginger.",
+        "id": "Sup daging sapi yang dimasak perlahan dengan umbi lili kering, kurma merah, dan jahe."
+      },
+      "ingredients": [
+        {
+          "qty": 300,
+          "unit": "g",
+          "text": {
+            "en": "beef, cubed",
+            "id": "daging sapi, dipotong dadu"
+          }
+        },
+        {
+          "qty": 20,
+          "unit": "g",
+          "text": {
+            "en": "dried lily bulb",
+            "id": "umbi lili kering"
+          },
+          "herbId": "lily_bulb"
+        },
+        {
+          "qty": 5,
+          "unit": "pieces",
+          "text": {
+            "en": "red dates",
+            "id": "kurma merah"
+          },
+          "herbId": "red_date"
+        },
+        {
+          "qty": 4,
+          "unit": "slices",
+          "text": {
+            "en": "fresh ginger, sliced",
+            "id": "jahe segar, diiris"
+          },
+          "herbId": "ginger"
+        },
+        {
+          "qty": 1500,
+          "unit": "ml",
+          "text": {
+            "en": "water",
+            "id": "air"
+          }
+        },
+        {
+          "qty": null,
+          "unit": null,
+          "text": {
+            "en": "salt to taste",
+            "id": "garam secukupnya"
+          }
+        }
+      ],
+      "steps": [
+        {
+          "en": "Rinse the dried lily bulb and red dates. Rinse the beef and cut it into even cubes.",
+          "id": "Bilas umbi lili kering dan kurma merah. Bilas daging sapi dan potong menjadi dadu seragam."
+        },
+        {
+          "en": "Add the beef, lily bulb, dates, ginger, and water to a pot. Bring to a boil, skim the surface, then simmer until the beef is thoroughly cooked and tender.",
+          "id": "Masukkan daging sapi, umbi lili, kurma, jahe, dan air ke panci. Didihkan, buang buih di permukaan, lalu masak perlahan hingga daging matang sempurna dan empuk."
+        },
+        {
+          "en": "Season with salt to taste and serve hot.",
+          "id": "Bumbui dengan garam sesuai selera dan sajikan panas."
+        }
+      ],
+      "tips": [
+        {
+          "en": "Keep the soup at a gentle simmer so the beef becomes tender.",
+          "id": "Jaga sup tetap mendidih perlahan agar daging sapi empuk."
+        }
+      ],
+      "variations": [
+        {
+          "en": "Add a little hot water if the broth reduces too much.",
+          "id": "Tambahkan sedikit air panas bila kuah terlalu menyusut."
+        }
+      ],
+      "storage": {
+        "en": "Cool promptly, cover, and refrigerate for up to 3 days. Reheat until steaming hot.",
+        "id": "Dinginkan segera, tutup, dan simpan di kulkas hingga 3 hari. Panaskan hingga mengepul."
+      },
+      "cookingSafety": {
+        "en": "Wash dried ingredients before use. Cook meat and poultry thoroughly. Handle hot liquids carefully and keep hands clear of steam.",
+        "id": "Cuci bahan kering sebelum digunakan. Masak daging dan unggas hingga matang sempurna. Tangani cairan panas dengan hati-hati dan jauhkan tangan dari uap."
+      },
+      "sources": [
+        "Food-grade culinary reference"
+      ],
+      "checkedOn": ""
+    },
+    {
+      "id": "walnut_red_date_congee",
+      "image": "/images/walnut_red_date_congee.jpg",
+      "name": {
+        "en": "Walnut Red Date Congee",
+        "id": "Bubur Kenari dan Kurma Merah"
+      },
+      "type": "rice",
+      "status": "draft",
+      "diet": [
+        "no-pork",
+        "no-alcohol",
+        "vegetarian",
+        "vegan"
+      ],
+      "allergens": [
+        "tree nuts"
+      ],
+      "serves": 4,
+      "minutes": 80,
+      "intro": {
+        "en": "A soft rice congee with walnuts and red dates, with optional rock sugar.",
+        "id": "Bubur nasi lembut dengan kenari dan kurma merah serta gula batu opsional."
+      },
+      "ingredients": [
+        {
+          "qty": 100,
+          "unit": "g",
+          "text": {
+            "en": "rice",
+            "id": "beras"
+          }
+        },
+        {
+          "qty": 40,
+          "unit": "g",
+          "text": {
+            "en": "walnuts",
+            "id": "kenari"
+          },
+          "herbId": "walnut"
+        },
+        {
+          "qty": 6,
+          "unit": "pieces",
+          "text": {
+            "en": "red dates",
+            "id": "kurma merah"
+          },
+          "herbId": "red_date"
+        },
+        {
+          "qty": 1500,
+          "unit": "ml",
+          "text": {
+            "en": "water",
+            "id": "air"
+          }
+        },
+        {
+          "qty": null,
+          "unit": null,
+          "text": {
+            "en": "rock sugar, optional",
+            "id": "gula batu, opsional"
+          }
+        }
+      ],
+      "steps": [
+        {
+          "en": "Rinse the rice and red dates. Break the walnuts into small pieces.",
+          "id": "Bilas beras dan kurma merah. Pecahkan kenari menjadi potongan kecil."
+        },
+        {
+          "en": "Add the rice, dates, and water to a pot. Bring to a boil, then simmer gently until the rice is soft.",
+          "id": "Masukkan beras, kurma, dan air ke panci. Didihkan, lalu masak perlahan hingga beras lunak."
+        },
+        {
+          "en": "Stir in the walnuts and optional rock sugar. Simmer briefly and serve warm.",
+          "id": "Masukkan kenari dan gula batu opsional. Masak sebentar dan sajikan hangat."
+        }
+      ],
+      "tips": [
+        {
+          "en": "Stir the congee occasionally as it thickens.",
+          "id": "Aduk bubur sesekali saat mengental."
+        }
+      ],
+      "variations": [
+        {
+          "en": "Adjust the sweetness with the optional rock sugar.",
+          "id": "Sesuaikan rasa manis dengan gula batu opsional."
+        }
+      ],
+      "storage": {
+        "en": "Cool, cover, and refrigerate for up to 3 days. Reheat gently with a little water.",
+        "id": "Dinginkan, tutup, dan simpan di kulkas hingga 3 hari. Panaskan perlahan dengan sedikit air."
+      },
+      "cookingSafety": {
+        "en": "Wash dried ingredients before use. Cook meat and poultry thoroughly. Handle hot liquids carefully and keep hands clear of steam.",
+        "id": "Cuci bahan kering sebelum digunakan. Masak daging dan unggas hingga matang sempurna. Tangani cairan panas dengan hati-hati dan jauhkan tangan dari uap."
+      },
+      "sources": [
+        "Food-grade culinary reference"
+      ],
+      "checkedOn": ""
+    },
+    {
+      "id": "solomons_seal_duck_soup",
+      "image": "/images/solomons_seal_duck_soup.jpg",
+      "name": {
+        "en": "Solomon's Seal Duck Soup",
+        "id": "Sup Bebek dan Solomon's Seal"
+      },
+      "type": "soup",
+      "status": "draft",
+      "diet": [
+        "no-pork",
+        "no-alcohol"
+      ],
+      "allergens": [],
+      "serves": 4,
+      "minutes": 120,
+      "intro": {
+        "en": "A slowly simmered duck soup with dried Solomon's seal, ginger, and red dates.",
+        "id": "Sup bebek yang dimasak perlahan dengan Solomon's seal kering, jahe, dan kurma merah."
+      },
+      "ingredients": [
+        {
+          "qty": 500,
+          "unit": "g",
+          "text": {
+            "en": "duck pieces",
+            "id": "potongan bebek"
+          }
+        },
+        {
+          "qty": 20,
+          "unit": "g",
+          "text": {
+            "en": "dried Solomon's seal",
+            "id": "Solomon's seal kering"
+          },
+          "herbId": "solomons_seal"
+        },
+        {
+          "qty": 4,
+          "unit": "slices",
+          "text": {
+            "en": "fresh ginger, sliced",
+            "id": "jahe segar, diiris"
+          },
+          "herbId": "ginger"
+        },
+        {
+          "qty": 4,
+          "unit": "pieces",
+          "text": {
+            "en": "red dates",
+            "id": "kurma merah"
+          },
+          "herbId": "red_date"
+        },
+        {
+          "qty": 1800,
+          "unit": "ml",
+          "text": {
+            "en": "water",
+            "id": "air"
+          }
+        },
+        {
+          "qty": null,
+          "unit": null,
+          "text": {
+            "en": "salt to taste",
+            "id": "garam secukupnya"
+          }
+        }
+      ],
+      "steps": [
+        {
+          "en": "Rinse the dried Solomon's seal and red dates. Rinse the duck pieces.",
+          "id": "Bilas Solomon's seal kering dan kurma merah. Bilas potongan bebek."
+        },
+        {
+          "en": "Put the duck, Solomon's seal, ginger, dates, and water in a pot. Bring to a boil, skim the surface, then simmer until the duck is thoroughly cooked and tender.",
+          "id": "Masukkan bebek, Solomon's seal, jahe, kurma, dan air ke panci. Didihkan, buang buih di permukaan, lalu masak perlahan hingga bebek matang sempurna dan empuk."
+        },
+        {
+          "en": "Season with salt to taste and serve hot.",
+          "id": "Bumbui dengan garam sesuai selera dan sajikan panas."
+        }
+      ],
+      "tips": [
+        {
+          "en": "Keep the soup at a gentle simmer for an even cook.",
+          "id": "Jaga sup tetap mendidih perlahan agar matang merata."
+        }
+      ],
+      "variations": [
+        {
+          "en": "Skim excess fat from the surface before serving if desired.",
+          "id": "Buang lemak berlebih di permukaan sebelum disajikan bila suka."
+        }
+      ],
+      "storage": {
+        "en": "Cool promptly, cover, and refrigerate for up to 3 days. Reheat until steaming hot.",
+        "id": "Dinginkan segera, tutup, dan simpan di kulkas hingga 3 hari. Panaskan hingga mengepul."
+      },
+      "cookingSafety": {
+        "en": "Wash dried ingredients before use. Cook meat and poultry thoroughly. Handle hot liquids carefully and keep hands clear of steam.",
+        "id": "Cuci bahan kering sebelum digunakan. Masak daging dan unggas hingga matang sempurna. Tangani cairan panas dengan hati-hati dan jauhkan tangan dari uap."
+      },
+      "sources": [
+        "Food-grade culinary reference"
+      ],
+      "checkedOn": ""
+    },
+    {
+      "id": "steamed_chicken_goji_ginger",
+      "image": "/images/steamed_chicken_goji_ginger.jpg",
+      "name": {
+        "en": "Steamed Chicken with Goji and Ginger",
+        "id": "Ayam Kukus dengan Goji dan Jahe"
+      },
+      "type": "main",
+      "status": "draft",
+      "diet": [
+        "no-pork",
+        "no-alcohol"
+      ],
+      "allergens": [
+        "soy"
+      ],
+      "serves": 4,
+      "minutes": 40,
+      "intro": {
+        "en": "Chicken thighs steamed with goji, shredded ginger, and a little light soy sauce.",
+        "id": "Paha ayam yang dikukus dengan goji, jahe parut, dan sedikit kecap asin."
+      },
+      "ingredients": [
+        {
+          "qty": 500,
+          "unit": "g",
+          "text": {
+            "en": "chicken thighs",
+            "id": "paha ayam"
+          }
+        },
+        {
+          "qty": 15,
+          "unit": "g",
+          "text": {
+            "en": "goji berries",
+            "id": "buah goji"
+          },
+          "herbId": "goji"
+        },
+        {
+          "qty": 20,
+          "unit": "g",
+          "text": {
+            "en": "fresh ginger, shredded",
+            "id": "jahe segar, diparut"
+          },
+          "herbId": "ginger"
+        },
+        {
+          "qty": null,
+          "unit": null,
+          "text": {
+            "en": "salt",
+            "id": "garam"
+          }
+        },
+        {
+          "qty": 1,
+          "unit": "tbsp",
+          "text": {
+            "en": "light soy sauce",
+            "id": "kecap asin"
+          }
+        },
+        {
+          "qty": 2,
+          "unit": "tbsp",
+          "text": {
+            "en": "water",
+            "id": "air"
+          }
+        }
+      ],
+      "steps": [
+        {
+          "en": "Rinse the goji berries. Arrange the chicken thighs in a heat-safe dish and scatter the ginger and goji over them.",
+          "id": "Bilas goji. Susun paha ayam di wadah tahan panas, lalu taburkan jahe dan goji di atasnya."
+        },
+        {
+          "en": "Mix the light soy sauce, water, and salt, then pour the mixture over the chicken.",
+          "id": "Campur kecap asin, air, dan garam, lalu tuangkan campuran ke atas ayam."
+        },
+        {
+          "en": "Steam until the chicken is thoroughly cooked. Serve hot.",
+          "id": "Kukus hingga ayam matang sempurna. Sajikan panas."
+        }
+      ],
+      "tips": [
+        {
+          "en": "Arrange the chicken in a single layer so it steams evenly.",
+          "id": "Susun ayam dalam satu lapisan agar matang merata saat dikukus."
+        }
+      ],
+      "variations": [
+        {
+          "en": "Use chicken pieces of similar size for more even steaming.",
+          "id": "Gunakan potongan ayam dengan ukuran serupa agar matang merata saat dikukus."
+        }
+      ],
+      "storage": {
+        "en": "Cool promptly, cover, and refrigerate for up to 3 days. Reheat until steaming hot.",
+        "id": "Dinginkan segera, tutup, dan simpan di kulkas hingga 3 hari. Panaskan hingga mengepul."
+      },
+      "cookingSafety": {
+        "en": "Wash dried ingredients before use. Cook meat and poultry thoroughly. Handle hot liquids carefully and keep hands clear of steam.",
+        "id": "Cuci bahan kering sebelum digunakan. Masak daging dan unggas hingga matang sempurna. Tangani cairan panas dengan hati-hati dan jauhkan tangan dari uap."
+      },
+      "sources": [
+        "Food-grade culinary reference"
+      ],
+      "checkedOn": ""
     }
   ],
   "herbs": [
@@ -6931,6 +7809,82 @@
         "id": "Gunakan hanya bentuk layak pangan dalam takaran memasak biasa. Hindari jika alergi. Jika hamil, menyusui, minum obat, atau memiliki kondisi kesehatan, tanyakan kepada dokter atau apoteker sebelum menggunakan lebih dari takaran makanan biasa. Entri TCM belum memastikan keamanan untuk kehamilan atau anak maupun interaksi obat modern; konsultasikan dengan praktisi berlisensi sebelum penggunaan sebagai obat."
       },
       "image": "/images/smoked_plum.jpg"
+    },
+    {
+      "id": "chinese_yam",
+      "tier": "A",
+      "status": "published",
+      "origin": "culinary_only",
+      "tcmHerbId": "shan_yao",
+      "names": {
+        "en": "Chinese yam",
+        "id": "Ubi cina / Dioscorea",
+        "latin": "Dioscorea polystachya"
+      },
+      "look": {
+        "en": "A firm, pale tuber, usually sold whole and fresh.",
+        "id": "Umbi padat berwarna pucat, biasanya dijual utuh dan segar."
+      },
+      "whereToBuy": {
+        "en": "Choose a food-grade tuber from a grocery, Asian market, or reputable food supplier.",
+        "id": "Pilih umbi layak pangan dari toko, pasar Asia, atau pemasok tepercaya."
+      },
+      "preparation": {
+        "en": "Rinse, peel, and cut into pieces as the recipe directs.",
+        "id": "Bilas, kupas, dan potong sesuai resep."
+      },
+      "amountPerServing": {
+        "en": "Add a small culinary amount as part of an ordinary recipe; no medicinal dose is provided.",
+        "id": "Tambahkan sedikit sebagai bagian dari resep biasa; takaran pengobatan tidak diberikan."
+      },
+      "substitutes": [],
+      "sources": [
+        "Food-grade culinary reference"
+      ],
+      "checkedOn": "",
+      "caution": {
+        "en": "Use only food-grade forms in ordinary cooking amounts. Avoid if allergic. If pregnant, breastfeeding, taking medicines, or managing a health condition, ask a doctor or pharmacist before using more than normal food amounts. The TCM entry says pregnancy and pediatric safety have not been assessed and drug interactions have not been comprehensively assessed; consult a licensed practitioner.",
+        "id": "Gunakan hanya bentuk layak pangan dalam takaran memasak biasa. Hindari jika alergi. Jika hamil, menyusui, minum obat, atau memiliki kondisi kesehatan, tanyakan kepada dokter atau apoteker sebelum menggunakan lebih dari takaran makanan biasa. Entri TCM menyatakan keamanan untuk kehamilan dan anak belum dinilai serta interaksi obat belum dinilai secara menyeluruh; konsultasikan dengan praktisi berlisensi."
+      },
+      "image": "/images/chinese_yam.jpg"
+    },
+    {
+      "id": "solomons_seal",
+      "tier": "A",
+      "status": "published",
+      "origin": "culinary_only",
+      "tcmHerbId": "yu_zhu",
+      "names": {
+        "en": "Solomon's seal",
+        "id": "Yu zhu / Polygonatum",
+        "latin": "Polygonatum odoratum"
+      },
+      "look": {
+        "en": "Pale, firm rhizome slices, commonly sold dried for cooking.",
+        "id": "Irisan rimpang padat berwarna pucat, umumnya dijual kering untuk dimasak."
+      },
+      "whereToBuy": {
+        "en": "Choose food-grade dried Solomon's seal from an Asian market or reputable food supplier; check the label.",
+        "id": "Pilih Solomon's seal kering layak pangan dari pasar Asia atau pemasok tepercaya; periksa labelnya."
+      },
+      "preparation": {
+        "en": "Rinse dried slices and simmer them as the recipe directs.",
+        "id": "Bilas irisan kering dan rebus perlahan sesuai resep."
+      },
+      "amountPerServing": {
+        "en": "Add a small culinary amount as part of an ordinary recipe; no medicinal dose is provided.",
+        "id": "Tambahkan sedikit sebagai bagian dari resep biasa; takaran pengobatan tidak diberikan."
+      },
+      "substitutes": [],
+      "sources": [
+        "Food-grade culinary reference"
+      ],
+      "checkedOn": "",
+      "caution": {
+        "en": "Use only food-grade forms in ordinary cooking amounts. Avoid if allergic. If pregnant, breastfeeding, taking medicines, or managing a health condition, ask a doctor or pharmacist before using more than normal food amounts. The cited TCM entry does not establish pregnancy or pediatric safety or modern drug interactions; consult a licensed practitioner before medicinal use.",
+        "id": "Gunakan hanya bentuk layak pangan dalam takaran memasak biasa. Hindari jika alergi. Jika hamil, menyusui, minum obat, atau memiliki kondisi kesehatan, tanyakan kepada dokter atau apoteker sebelum menggunakan lebih dari takaran makanan biasa. Entri TCM yang dikutip belum memastikan keamanan untuk kehamilan atau anak maupun interaksi obat modern; konsultasikan dengan praktisi berlisensi sebelum penggunaan sebagai obat."
+      },
+      "image": "/images/solomons_seal.jpg"
     }
   ]
 }
