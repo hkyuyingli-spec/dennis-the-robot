@@ -1494,7 +1494,6 @@ header_html = f"""<div class="nutribot-hero">
         <div class="nutribot-hero__title">NutriBot V2</div>
         <div class="nutribot-hero__tagline">Holistic Wellness Powered by AI</div>
         <div class="nutribot-hero__byline">A proprietary wellness platform by NutriBot Co. Ltd.</div>
-        <div class="nutribot-hero__status"><span class="nutribot-status-dot">●</span> Practitioner is Online</div>
     </div>
 </div>"""
 st.markdown(header_html, unsafe_allow_html=True)
