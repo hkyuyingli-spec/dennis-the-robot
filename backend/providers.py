@@ -26,6 +26,7 @@ logger = logging.getLogger("nutribot.providers")
 REQUEST_TIMEOUT_SECONDS = 30
 DEFAULT_DATABYTE_BASE_URL = "https://ai.databyte.co.id/gateway/v1"
 DEFAULT_DATABYTE_MODEL = "deepseek/deepseek-v4.1-flash-1017:cloudflare"
+DEFAULT_GROQ_FALLBACK_MODEL = "qwen/qwen3.8-27b"
 PROVIDERS = ("groq", "databyte")
 RETRYABLE_STATUSES = {429, 500, 502, 503, 504}
 NON_RETRYABLE_STATUSES = {400, 401, 403}
@@ -143,6 +144,15 @@ def _should_fallback(error: Exception) -> bool:
     return status in RETRYABLE_STATUSES or _is_quota_error(error)
 
 
+def _should_try_groq_fallback_model(error: Exception) -> bool:
+    status = _status_code(error)
+    return (
+        status in {404, 429}
+        or (status is not None and 500 <= status <= 599)
+        or isinstance(error, NETWORK_ERRORS)
+    )
+
+
 class ProviderRouter:
     """OpenAI-compatible completion facade with one primary and one fallback."""
 
@@ -159,8 +169,10 @@ class ProviderRouter:
         self.client_factory = client_factory or _new_provider_client
         self.clients = {}
         databyte_model = (os.getenv("DATABYTE_MODEL") or "").strip()
+        groq_fallback_model = (os.getenv("GROQ_MODEL_FALLBACK") or "").strip()
         self.models = {
             "groq": os.getenv("GROQ_MODEL", "openai/gpt-oss-20b"),
+            "groq_fallback": groq_fallback_model or DEFAULT_GROQ_FALLBACK_MODEL,
             "databyte": databyte_model or DEFAULT_DATABYTE_MODEL,
         }
 
@@ -216,8 +228,14 @@ class ProviderRouter:
             token_usage,
         )
 
-    def _attempt(self, provider: str, options: dict, fallback: bool):
-        model = self.models[provider]
+    def _attempt(
+        self,
+        provider: str,
+        options: dict,
+        fallback: bool,
+        model: str | None = None,
+    ):
+        model = model or self.models[provider]
         started = monotonic()
         try:
             if not model:
@@ -260,10 +278,59 @@ class ProviderRouter:
         primary = self.primary_provider
         try:
             return self._attempt(primary, options, fallback=False)
-        except PROVIDER_ERRORS as error:
-            alternate = "databyte" if primary == "groq" else "groq"
-            if not self.fallback_enabled or not _should_fallback(error):
+        except PROVIDER_ERRORS as primary_error:
+            if not self.fallback_enabled:
                 raise
+
+            if primary == "groq":
+                error = primary_error
+                fallback_model = self.models["groq_fallback"]
+                if (
+                    fallback_model != self.models["groq"]
+                    and _should_try_groq_fallback_model(error)
+                ):
+                    try:
+                        return self._attempt(
+                            "groq",
+                            options,
+                            fallback=True,
+                            model=fallback_model,
+                        )
+                    except PROVIDER_ERRORS as groq_fallback_error:
+                        error = groq_fallback_error
+
+                if not _should_fallback(error):
+                    raise error
+
+                alternate = "databyte"
+            else:
+                if not _should_fallback(primary_error):
+                    raise
+                alternate = "groq"
+                try:
+                    return self._attempt(alternate, options, fallback=True)
+                except ProviderConfigurationError as fallback_error:
+                    raise ProviderFallbackUnavailableError(
+                        "AI fallback provider is unavailable"
+                    ) from fallback_error
+                except PROVIDER_ERRORS as groq_error:
+                    fallback_model = self.models["groq_fallback"]
+                    if (
+                        fallback_model == self.models["groq"]
+                        or not _should_try_groq_fallback_model(groq_error)
+                    ):
+                        raise
+                    try:
+                        return self._attempt(
+                            "groq",
+                            options,
+                            fallback=True,
+                            model=fallback_model,
+                        )
+                    except ProviderConfigurationError as fallback_error:
+                        raise ProviderFallbackUnavailableError(
+                            "AI fallback provider is unavailable"
+                        ) from fallback_error
 
             self._log_telemetry(
                 provider=alternate,

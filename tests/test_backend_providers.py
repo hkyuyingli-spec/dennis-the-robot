@@ -22,6 +22,7 @@ from scripts import test_databyte
 @pytest.fixture(autouse=True)
 def configured_databyte_model(monkeypatch):
     monkeypatch.setenv("DATABYTE_MODEL", "your_databyte_model")
+    monkeypatch.setenv("GROQ_MODEL_FALLBACK", providers.DEFAULT_GROQ_FALLBACK_MODEL)
 
 
 def api_error(status: int, body=None) -> APIStatusError:
@@ -65,6 +66,72 @@ def test_primary_success_uses_configured_provider_model(monkeypatch):
     assert result == "answer"
     assert groq_create.call_args.kwargs["model"] == "groq-model"
     databyte_create.assert_not_called()
+
+
+def test_groq_fallback_model_is_tried_before_databyte(monkeypatch):
+    monkeypatch.setenv("GROQ_MODEL", "groq-main-model")
+    monkeypatch.setenv("GROQ_MODEL_FALLBACK", "groq-backup-model")
+    groq_create = Mock(side_effect=[api_error(404), "groq backup answer"])
+    databyte_create = Mock()
+    clients = {
+        "groq": provider_client(groq_create),
+        "databyte": provider_client(databyte_create),
+    }
+    router = ProviderRouter("groq", client_factory=clients.__getitem__)
+
+    result = router.chat.completions.create(model="ignored", messages=[])
+
+    assert result == "groq backup answer"
+    assert [call.kwargs["model"] for call in groq_create.call_args_list] == [
+        "groq-main-model",
+        "groq-backup-model",
+    ]
+    databyte_create.assert_not_called()
+
+
+def test_groq_fallback_model_failure_then_uses_databyte(monkeypatch):
+    monkeypatch.setenv("GROQ_MODEL", "groq-main-model")
+    monkeypatch.setenv("GROQ_MODEL_FALLBACK", "groq-backup-model")
+    groq_create = Mock(side_effect=[api_error(429), api_error(503)])
+    databyte_create = Mock(return_value="Databyte answer")
+    clients = {
+        "groq": provider_client(groq_create),
+        "databyte": provider_client(databyte_create),
+    }
+    router = ProviderRouter("groq", client_factory=clients.__getitem__)
+
+    result = router.chat.completions.create(model="ignored", messages=[])
+
+    assert result == "Databyte answer"
+    assert [call.kwargs["model"] for call in groq_create.call_args_list] == [
+        "groq-main-model",
+        "groq-backup-model",
+    ]
+    assert databyte_create.call_args.kwargs["model"] == "your_databyte_model"
+
+
+def test_groq_model_fallback_is_skipped_when_same_as_primary(monkeypatch):
+    monkeypatch.setenv("GROQ_MODEL", "same-model")
+    monkeypatch.setenv("GROQ_MODEL_FALLBACK", "same-model")
+    groq_create = Mock(side_effect=api_error(429))
+    databyte_create = Mock(return_value="Databyte answer")
+    clients = {
+        "groq": provider_client(groq_create),
+        "databyte": provider_client(databyte_create),
+    }
+    router = ProviderRouter("groq", client_factory=clients.__getitem__)
+
+    assert router.chat.completions.create(model="ignored", messages=[]) == "Databyte answer"
+    groq_create.assert_called_once()
+    databyte_create.assert_called_once()
+
+
+def test_groq_model_fallback_defaults_to_legacy_model(monkeypatch):
+    monkeypatch.delenv("GROQ_MODEL_FALLBACK", raising=False)
+
+    router = ProviderRouter("groq", client_factory=lambda _provider: object())
+
+    assert router.models["groq_fallback"] == "qwen/qwen3.8-27b"
 
 
 def test_success_telemetry_includes_model_latency_ttft_and_usage(caplog):
@@ -182,7 +249,11 @@ def test_retryable_status_falls_back_once_to_other_provider(status, caplog):
     router = ProviderRouter("groq", client_factory=clients.__getitem__)
 
     assert router.chat.completions.create(model="ignored", messages=[]) == "fallback answer"
-    groq_create.assert_called_once()
+    assert groq_create.call_count == 2
+    assert [call.kwargs["model"] for call in groq_create.call_args_list] == [
+        router.models["groq"],
+        router.models["groq_fallback"],
+    ]
     databyte_create.assert_called_once()
     assert databyte_create.call_args.kwargs["model"] == "your_databyte_model"
     assert "provider=groq" in caplog.text
@@ -210,7 +281,7 @@ def test_timeout_falls_back_once_to_other_provider():
     router = ProviderRouter("groq", client_factory=clients.__getitem__)
 
     assert router.chat.completions.create(model="ignored", messages=[]) == "fallback answer"
-    groq_create.assert_called_once()
+    assert groq_create.call_count == 2
     databyte_create.assert_called_once()
 
 
@@ -228,11 +299,11 @@ def test_network_failure_falls_back_once_to_other_provider():
     router = ProviderRouter("groq", client_factory=clients.__getitem__)
 
     assert router.chat.completions.create(model="ignored", messages=[]) == "fallback answer"
-    groq_create.assert_called_once()
+    assert groq_create.call_count == 2
     databyte_create.assert_called_once()
 
 
-@pytest.mark.parametrize("status", [400, 401, 403, 404])
+@pytest.mark.parametrize("status", [400, 401, 403])
 def test_non_retryable_statuses_do_not_fall_back(status):
     groq_create = Mock(side_effect=api_error(status))
     databyte_create = Mock()
@@ -247,6 +318,23 @@ def test_non_retryable_statuses_do_not_fall_back(status):
 
     groq_create.assert_called_once()
     databyte_create.assert_not_called()
+
+
+def test_groq_404_tries_different_fallback_model(monkeypatch):
+    monkeypatch.setenv("GROQ_MODEL", "groq-main-model")
+    monkeypatch.setenv("GROQ_MODEL_FALLBACK", "groq-backup-model")
+    groq_create = Mock(side_effect=[api_error(404), "backup answer"])
+    clients = {
+        "groq": provider_client(groq_create),
+        "databyte": provider_client(Mock()),
+    }
+    router = ProviderRouter("groq", client_factory=clients.__getitem__)
+
+    assert router.chat.completions.create(model="ignored", messages=[]) == "backup answer"
+    assert [call.kwargs["model"] for call in groq_create.call_args_list] == [
+        "groq-main-model",
+        "groq-backup-model",
+    ]
 
 
 @pytest.mark.parametrize("status", [400, 401, 403])
@@ -352,9 +440,10 @@ def test_both_provider_failures_return_generic_mobile_error(monkeypatch, caplog)
         "groq": provider_client(groq_create),
         "databyte": provider_client(databyte_create),
     }
+    router = ProviderRouter("groq", client_factory=clients.__getitem__)
     monkeypatch.setattr(
         "backend.main._get_ai_client",
-        lambda: ProviderRouter("groq", client_factory=clients.__getitem__),
+        lambda: router,
     )
 
     def invoke_provider(**options):
@@ -391,7 +480,11 @@ def test_both_provider_failures_return_generic_mobile_error(monkeypatch, caplog)
     assert "category=" not in caplog.text
     assert_utc_timestamp(caplog.text)
     assert any(record.levelname == "ERROR" for record in caplog.records)
-    assert groq_create.call_count == 1
+    assert groq_create.call_count == 2
+    assert [call.kwargs["model"] for call in groq_create.call_args_list] == [
+        router.models["groq"],
+        router.models["groq_fallback"],
+    ]
     assert databyte_create.call_count == 1
 
 
