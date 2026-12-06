@@ -3,7 +3,6 @@ from __future__ import annotations
 import logging
 import os
 from collections import defaultdict, deque
-from functools import lru_cache
 from threading import Lock
 from types import SimpleNamespace
 from time import monotonic
@@ -11,10 +10,14 @@ from time import monotonic
 from dotenv import load_dotenv
 from fastapi import FastAPI, HTTPException, Request
 from fastapi.middleware.cors import CORSMiddleware
-from groq import APIConnectionError, APIStatusError, APITimeoutError, Groq
 from pydantic import BaseModel, Field, model_validator
 
 from backend.chat import answer_chat
+from backend.providers import (
+    ProviderConfigurationError,
+    build_provider_router,
+    format_utc_timestamp,
+)
 from nutribot.safety import ADULT_WELLNESS_POLICY
 
 
@@ -53,15 +56,11 @@ class ChatResponse(BaseModel):
     classical_reference_used: bool = False
 
 
-@lru_cache(maxsize=1)
-def _get_groq_client() -> Groq:
-    api_key = os.getenv("GROQ_API_KEY")
-    if not api_key:
-        raise RuntimeError("GROQ_API_KEY is not configured on the backend")
-    return Groq(api_key=api_key)
+def _get_ai_client():
+    return build_provider_router()
 
 
-def _agent_client_with_policy(client: Groq, language: str):
+def _agent_client_with_policy(client, language: str):
     language_rules = {
         "en": "Reply in English.",
         "zh": "请使用中文回答。",
@@ -96,33 +95,11 @@ def _agent_client_with_policy(client: Groq, language: str):
             )
         else:
             safe_messages.insert(0, {"role": "system", "content": policy})
-        try:
-            return client.chat.completions.create(
-                model=model,
-                messages=safe_messages,
-                **options,
-            )
-        except (APIConnectionError, APITimeoutError, APIStatusError) as error:
-            status = getattr(error, "status_code", None)
-            retryable = (
-                status in (404, 429)
-                or (isinstance(status, int) and 500 <= status <= 599)
-                or isinstance(error, (APIConnectionError, APITimeoutError))
-            )
-            fallback_model = os.getenv(
-                "GROQ_MODEL_FALLBACK", "qwen/qwen3.8-27b"
-            )
-            if not retryable or fallback_model == model:
-                raise
-            logger.warning(
-                "Primary model request failed with status %s; retrying with configured fallback model",
-                status or "connection",
-            )
-            return client.chat.completions.create(
-                model=fallback_model,
-                messages=safe_messages,
-                **options,
-            )
+        return client.chat.completions.create(
+            model=model,
+            messages=safe_messages,
+            **options,
+        )
 
     return SimpleNamespace(
         chat=SimpleNamespace(
@@ -164,14 +141,27 @@ def _allow_request(client_ip: str, now: float | None = None) -> bool:
 def _configured_origins() -> list[str]:
     configured = os.getenv("NUTRIBOT_CORS_ORIGINS", "")
     if configured.strip():
-        return [origin.strip() for origin in configured.split(",") if origin.strip()]
-    return [
-        "http://localhost:5173",
-        "http://127.0.0.1:5173",
-        "capacitor://localhost",
-        "https://localhost",
-        "http://localhost",
-    ]
+        origins = [origin.strip() for origin in configured.split(",") if origin.strip()]
+    else:
+        origins = [
+            "http://localhost:5173",
+            "http://127.0.0.1:5173",
+            "capacitor://localhost",
+            "https://localhost",
+            "http://localhost",
+        ]
+    if "https://localhost" not in origins:
+        origins.append("https://localhost")
+    return origins
+
+
+def _log_chat_failure() -> None:
+    logger.error(
+        "timestamp=%s provider=unavailable model=unavailable status=unavailable "
+        "latency_ms=unavailable ttft_ms=unavailable fallback=false "
+        "token_usage=unavailable",
+        format_utc_timestamp(),
+    )
 
 
 app = FastAPI(title="NutriBot API", version="1.0.0")
@@ -199,23 +189,29 @@ def chat(payload: ChatRequest, request: Request) -> ChatResponse:
         response = answer_chat(
             messages=[message.model_dump() for message in payload.messages],
             language=payload.language,
-            get_client=_get_groq_client,
+            get_client=_get_ai_client,
             wrap_client=_agent_client_with_policy,
         )
+    except ProviderConfigurationError as error:
+        _log_chat_failure()
+        raise HTTPException(
+            status_code=503,
+            detail="The assistant is not configured yet. Please try again later.",
+        ) from error
     except RuntimeError as error:
         if str(error) == "GROQ_API_KEY is not configured on the backend":
-            logger.error("Chat request rejected because backend provider credentials are missing")
+            _log_chat_failure()
             raise HTTPException(
                 status_code=503,
                 detail="The assistant is not configured yet. Please try again later.",
             ) from error
-        logger.exception("NutriBot chat service is unavailable")
+        _log_chat_failure()
         raise HTTPException(
             status_code=502,
             detail="The assistant could not complete this request. Please try again.",
         ) from error
     except Exception as error:
-        logger.exception("NutriBot chat request failed")
+        _log_chat_failure()
         raise HTTPException(
             status_code=502,
             detail="The assistant could not complete this request. Please try again.",

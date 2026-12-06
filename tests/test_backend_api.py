@@ -1,8 +1,6 @@
 from types import SimpleNamespace
 
 from fastapi.testclient import TestClient
-from groq import APIStatusError
-from httpx import Request, Response
 
 from backend.main import _agent_client_with_policy, _allow_request, app
 
@@ -124,20 +122,12 @@ def test_per_ip_rate_limit_resets_after_its_window():
     assert _allow_request(ip, now=60) is True
 
 
-def test_provider_policy_and_fallback_are_applied(monkeypatch):
-    monkeypatch.setenv("GROQ_MODEL_FALLBACK", "configured/fallback")
-    failed_response = Response(
-        429,
-        request=Request("POST", "https://api.groq.com/openai/v1/chat/completions"),
-    )
-    rate_limit = APIStatusError("rate limited", response=failed_response, body=None)
+def test_provider_policy_is_applied_without_changing_request_model():
     calls = []
 
     def create_completion(**options):
         calls.append(options)
-        if len(calls) == 1:
-            raise rate_limit
-        return "fallback response"
+        return "provider response"
 
     client = SimpleNamespace(
         chat=SimpleNamespace(
@@ -154,9 +144,6 @@ def test_provider_policy_and_fallback_are_applied(monkeypatch):
         ],
     )
 
-    assert result == "fallback response"
-    assert [call["model"] for call in calls] == [
-        "configured/primary",
-        "configured/fallback",
-    ]
+    assert result == "provider response"
+    assert [call["model"] for call in calls] == ["configured/primary"]
     assert "educational wellness assistant" in calls[0]["messages"][0]["content"]
