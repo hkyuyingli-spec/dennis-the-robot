@@ -29,11 +29,6 @@ load_dotenv(os.path.join(PROJECT_ROOT, ".env"))
 logging.basicConfig(level=os.getenv("LOG_LEVEL", "INFO"))
 logger = logging.getLogger("nutribot.api")
 
-try:
-    initialize_usage_store()
-except Exception as error:
-    logger.error("usage_store_initialization_failed error=%s", type(error).__name__)
-
 
 class ChatMessage(BaseModel):
     role: str
@@ -49,7 +44,9 @@ class ChatMessage(BaseModel):
 class ChatRequest(BaseModel):
     messages: list[ChatMessage] = Field(min_length=1, max_length=12)
     language: str = "en"
-    install_id: str | None = None
+    install_id: object | None = None
+    platform: object | None = None
+    app_version: object | None = None
 
     @model_validator(mode="after")
     def validate_conversation(self) -> "ChatRequest":
@@ -57,9 +54,18 @@ class ChatRequest(BaseModel):
             raise ValueError("language must be en, zh, or id")
         if self.messages[-1].role != "user":
             raise ValueError("the final message must be from the user")
-        install_id = self.install_id or ""
+        install_id = self.install_id if isinstance(self.install_id, str) else ""
         if not re.fullmatch(r"[A-Za-z0-9-]{16,64}", install_id):
             self.install_id = "anonymous"
+        if install_id == "anonymous" or self.install_id == "anonymous":
+            self.platform = "unknown"
+        elif not isinstance(self.platform, str) or self.platform not in {"web", "android", "ios"}:
+            self.platform = "unknown"
+        app_version = self.app_version if isinstance(self.app_version, str) else ""
+        app_version = app_version[:20]
+        if not re.fullmatch(r"[A-Za-z0-9._-]*", app_version):
+            app_version = "unknown"
+        self.app_version = app_version or "unknown"
         return self
 
 
@@ -245,6 +251,8 @@ def chat(payload: ChatRequest, request: Request) -> ChatResponse:
                     provider_calls=request_usage.provider_calls,
                     input_tokens=request_usage.input_tokens,
                     output_tokens=request_usage.output_tokens,
+                    platform=payload.platform or "unknown",
+                    app_version=payload.app_version or "unknown",
                 )
             except Exception as error:
                 logger.error(

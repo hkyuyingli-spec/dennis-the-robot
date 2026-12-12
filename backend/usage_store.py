@@ -46,7 +46,10 @@ def initialize_usage_store() -> None:
                 install_id TEXT PRIMARY KEY,
                 premium INTEGER NOT NULL DEFAULT 0,
                 created_at TEXT NOT NULL,
-                last_seen TEXT NOT NULL
+                last_seen TEXT NOT NULL,
+                platform TEXT NOT NULL DEFAULT 'unknown',
+                app_version TEXT NOT NULL DEFAULT 'unknown',
+                first_platform TEXT NOT NULL DEFAULT 'unknown'
             );
             CREATE TABLE IF NOT EXISTS usage_daily(
                 install_id TEXT,
@@ -55,6 +58,7 @@ def initialize_usage_store() -> None:
                 provider_calls INTEGER,
                 input_tokens INTEGER,
                 output_tokens INTEGER,
+                platform TEXT NOT NULL DEFAULT 'unknown',
                 PRIMARY KEY(install_id, day)
             );
             CREATE TABLE IF NOT EXISTS global_daily(
@@ -70,6 +74,29 @@ def initialize_usage_store() -> None:
             );
             """
         )
+        install_columns = {
+            row[1] for row in connection.execute("PRAGMA table_info(installs)").fetchall()
+        }
+        if "platform" not in install_columns:
+            connection.execute(
+                "ALTER TABLE installs ADD COLUMN platform TEXT NOT NULL DEFAULT 'unknown'"
+            )
+        if "app_version" not in install_columns:
+            connection.execute(
+                "ALTER TABLE installs ADD COLUMN app_version TEXT NOT NULL DEFAULT 'unknown'"
+            )
+        if "first_platform" not in install_columns:
+            connection.execute(
+                "ALTER TABLE installs ADD COLUMN first_platform TEXT NOT NULL DEFAULT 'unknown'"
+            )
+        usage_columns = {
+            row[1]
+            for row in connection.execute("PRAGMA table_info(usage_daily)").fetchall()
+        }
+        if "platform" not in usage_columns:
+            connection.execute(
+                "ALTER TABLE usage_daily ADD COLUMN platform TEXT NOT NULL DEFAULT 'unknown'"
+            )
 
 
 def record_usage(
@@ -79,31 +106,48 @@ def record_usage(
     provider_calls: int,
     input_tokens: int,
     output_tokens: int,
+    platform: str = "unknown",
+    app_version: str = "unknown",
     day: str | None = None,
 ) -> None:
     day = day or utc_day()
     now = utc_now()
+    initialize_usage_store()
     with connect() as connection:
         connection.execute("BEGIN IMMEDIATE")
         try:
             connection.execute(
                 """
-                INSERT INTO installs(install_id, premium, created_at, last_seen)
-                VALUES (?, 0, ?, ?)
-                ON CONFLICT(install_id) DO UPDATE SET last_seen=excluded.last_seen
+                INSERT INTO installs(
+                    install_id, premium, created_at, last_seen,
+                    platform, app_version, first_platform
+                )
+                VALUES (?, 0, ?, ?, ?, ?, ?)
+                ON CONFLICT(install_id) DO UPDATE SET
+                    last_seen=excluded.last_seen,
+                    platform=excluded.platform,
+                    app_version=excluded.app_version
                 """,
-                (install_id, now, now),
+                (
+                    install_id,
+                    now,
+                    now,
+                    platform,
+                    app_version,
+                    platform,
+                ),
             )
             connection.execute(
                 """
                 INSERT INTO usage_daily(
-                    install_id, day, messages, provider_calls, input_tokens, output_tokens
-                ) VALUES (?, ?, ?, ?, ?, ?)
+                    install_id, day, messages, provider_calls, input_tokens, output_tokens, platform
+                ) VALUES (?, ?, ?, ?, ?, ?, ?)
                 ON CONFLICT(install_id, day) DO UPDATE SET
                     messages=messages+excluded.messages,
                     provider_calls=provider_calls+excluded.provider_calls,
                     input_tokens=input_tokens+excluded.input_tokens,
-                    output_tokens=output_tokens+excluded.output_tokens
+                    output_tokens=output_tokens+excluded.output_tokens,
+                    platform=excluded.platform
                 """,
                 (
                     install_id,
@@ -112,6 +156,7 @@ def record_usage(
                     provider_calls,
                     input_tokens,
                     output_tokens,
+                    platform,
                 ),
             )
             connection.execute(

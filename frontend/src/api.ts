@@ -1,4 +1,5 @@
 import { ChatApiError, chatApiErrorKind } from "./apiErrors";
+import { Capacitor } from "@capacitor/core";
 
 export type ChatRole = "user" | "assistant";
 export type Language = "en" | "zh" | "id";
@@ -16,6 +17,37 @@ interface ChatResponse {
 const apiBase = (
   import.meta.env.VITE_API_URL || "http://localhost:8000"
 ).replace(/\/+$/, "");
+
+function detectPlatform(): "android" | "ios" | "web" {
+  try {
+    const platform = Capacitor.getPlatform();
+    if (platform === "android" || platform === "ios") return platform;
+  } catch {
+    // Fall through to web.
+  }
+
+  try {
+    const capacitor = (
+      window as typeof window & {
+        Capacitor?: { getPlatform?: () => string };
+      }
+    ).Capacitor;
+    const platform = capacitor?.getPlatform?.();
+    if (platform === "android" || platform === "ios") return platform;
+  } catch {
+    // Fall through to web.
+  }
+  return "web";
+}
+
+const platform = detectPlatform();
+const appVersion = (() => {
+  const configured =
+    (import.meta.env.VITE_APP_VERSION as string | undefined) ||
+    __APP_VERSION__ ||
+    "1.0.0";
+  return configured.slice(0, 20);
+})();
 
 function createInstallId(): string {
   try {
@@ -64,7 +96,13 @@ export async function sendChat(
     response = await fetch(`${apiBase}/api/v1/chat`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ messages, language, install_id: installId }),
+      body: JSON.stringify({
+        messages,
+        language,
+        install_id: installId,
+        platform,
+        app_version: appVersion,
+      }),
       signal
     });
   } catch (error) {

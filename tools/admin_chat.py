@@ -30,6 +30,28 @@ def status(db: sqlite3.Connection) -> None:
         f"input_tokens={totals[2]}, output_tokens={totals[3]}, "
         f"distinct_installs={totals[4]}"
     )
+    print("Today by platform:")
+    platform_rows = db.execute(
+        """
+        SELECT platform,
+               SUM(messages), SUM(provider_calls),
+               SUM(input_tokens), SUM(output_tokens),
+               COUNT(DISTINCT install_id)
+        FROM usage_daily
+        WHERE day = ?
+        GROUP BY platform
+        ORDER BY platform
+        """,
+        (day,),
+    ).fetchall()
+    if not platform_rows:
+        print("  no usage")
+    for row in platform_rows:
+        print(
+            f"  {row[0]} messages={row[1]} provider_calls={row[2]} "
+            f"input_tokens={row[3]} output_tokens={row[4]} "
+            f"distinct_installs={row[5]}"
+        )
 
     print("Last 7 days:")
     rows = db.execute(
@@ -50,6 +72,41 @@ def status(db: sqlite3.Connection) -> None:
             f"  {row[0]} messages={row[1]} provider_calls={row[2]} "
             f"input_tokens={row[3]} output_tokens={row[4]}"
         )
+        day_platform_rows = db.execute(
+            """
+            SELECT platform,
+                   SUM(messages), SUM(provider_calls),
+                   SUM(input_tokens), SUM(output_tokens),
+                   COUNT(DISTINCT install_id)
+            FROM usage_daily
+            WHERE day = ?
+            GROUP BY platform
+            ORDER BY platform
+            """,
+            (row[0],),
+        ).fetchall()
+        for platform_row in day_platform_rows:
+            print(
+                f"    {platform_row[0]} messages={platform_row[1]} "
+                f"provider_calls={platform_row[2]} "
+                f"input_tokens={platform_row[3]} "
+                f"output_tokens={platform_row[4]} "
+                f"distinct_installs={platform_row[5]}"
+            )
+
+    print("Installs by app version:")
+    version_rows = db.execute(
+        """
+        SELECT app_version, COUNT(*)
+        FROM installs
+        GROUP BY app_version
+        ORDER BY app_version
+        """
+    ).fetchall()
+    if not version_rows:
+        print("  no installs")
+    for version, count in version_rows:
+        print(f"  {version} installs={count}")
 
     print("Top 10 installs today:")
     top = db.execute(
