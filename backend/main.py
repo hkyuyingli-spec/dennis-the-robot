@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import logging
 import os
+import re
 from collections import defaultdict, deque
 from threading import Lock
 from types import SimpleNamespace
@@ -17,7 +18,9 @@ from backend.providers import (
     ProviderConfigurationError,
     build_provider_router,
     format_utc_timestamp,
+    track_request_usage,
 )
+from backend.usage_store import initialize_usage_store, record_usage, utc_day
 from nutribot.safety import ADULT_WELLNESS_POLICY
 
 
@@ -25,6 +28,11 @@ PROJECT_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 load_dotenv(os.path.join(PROJECT_ROOT, ".env"))
 logging.basicConfig(level=os.getenv("LOG_LEVEL", "INFO"))
 logger = logging.getLogger("nutribot.api")
+
+try:
+    initialize_usage_store()
+except Exception as error:
+    logger.error("usage_store_initialization_failed error=%s", type(error).__name__)
 
 
 class ChatMessage(BaseModel):
@@ -41,6 +49,7 @@ class ChatMessage(BaseModel):
 class ChatRequest(BaseModel):
     messages: list[ChatMessage] = Field(min_length=1, max_length=12)
     language: str = "en"
+    install_id: str | None = None
 
     @model_validator(mode="after")
     def validate_conversation(self) -> "ChatRequest":
@@ -48,6 +57,9 @@ class ChatRequest(BaseModel):
             raise ValueError("language must be en, zh, or id")
         if self.messages[-1].role != "user":
             raise ValueError("the final message must be from the user")
+        install_id = self.install_id or ""
+        if not re.fullmatch(r"[A-Za-z0-9-]{16,64}", install_id):
+            self.install_id = "anonymous"
         return self
 
 
@@ -185,36 +197,73 @@ def chat(payload: ChatRequest, request: Request) -> ChatResponse:
     if not _allow_request(client_ip):
         raise HTTPException(status_code=429, detail="Too many requests. Please try again shortly.")
 
-    try:
-        response = answer_chat(
-            messages=[message.model_dump() for message in payload.messages],
-            language=payload.language,
-            get_client=_get_ai_client,
-            wrap_client=_agent_client_with_policy,
-        )
-    except ProviderConfigurationError as error:
-        _log_chat_failure()
-        raise HTTPException(
-            status_code=503,
-            detail="The assistant is not configured yet. Please try again later.",
-        ) from error
-    except RuntimeError as error:
-        if str(error) == "GROQ_API_KEY is not configured on the backend":
+    install_id = payload.install_id or "anonymous"
+    status = "ok"
+    answered = False
+    with track_request_usage() as request_usage:
+        try:
+            response = answer_chat(
+                messages=[message.model_dump() for message in payload.messages],
+                language=payload.language,
+                get_client=_get_ai_client,
+                wrap_client=_agent_client_with_policy,
+            )
+            answered = True
+        except ProviderConfigurationError as error:
+            status = "503"
             _log_chat_failure()
             raise HTTPException(
                 status_code=503,
                 detail="The assistant is not configured yet. Please try again later.",
             ) from error
-        _log_chat_failure()
-        raise HTTPException(
-            status_code=502,
-            detail="The assistant could not complete this request. Please try again.",
-        ) from error
-    except Exception as error:
-        _log_chat_failure()
-        raise HTTPException(
-            status_code=502,
-            detail="The assistant could not complete this request. Please try again.",
-        ) from error
+        except RuntimeError as error:
+            if str(error) == "GROQ_API_KEY is not configured on the backend":
+                status = "503"
+                _log_chat_failure()
+                raise HTTPException(
+                    status_code=503,
+                    detail="The assistant is not configured yet. Please try again later.",
+                ) from error
+            status = "502"
+            _log_chat_failure()
+            raise HTTPException(
+                status_code=502,
+                detail="The assistant could not complete this request. Please try again.",
+            ) from error
+        except Exception as error:
+            status = "502"
+            _log_chat_failure()
+            raise HTTPException(
+                status_code=502,
+                detail="The assistant could not complete this request. Please try again.",
+            ) from error
+        finally:
+            try:
+                record_usage(
+                    install_id,
+                    messages=1 if answered else 0,
+                    provider_calls=request_usage.provider_calls,
+                    input_tokens=request_usage.input_tokens,
+                    output_tokens=request_usage.output_tokens,
+                )
+            except Exception as error:
+                logger.error(
+                    "usage_record_failed install_id_prefix=%s error=%s",
+                    install_id[:6],
+                    type(error).__name__,
+                )
+
+            providers = ",".join(request_usage.providers) or "none"
+            logger.info(
+                "chat_usage day=%s install_id_prefix=%s providers=%s "
+                "provider_calls=%d input_tokens=%d output_tokens=%d status=%s",
+                utc_day(),
+                install_id[:6],
+                providers,
+                request_usage.provider_calls,
+                request_usage.input_tokens,
+                request_usage.output_tokens,
+                status,
+            )
 
     return ChatResponse(**response)

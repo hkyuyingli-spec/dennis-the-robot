@@ -43,6 +43,11 @@ __pycache__/
 *.pyc
 .pytest_cache/
 
+# Local usage database
+data/nutribot_usage.sqlite3
+data/nutribot_usage.sqlite3-wal
+data/nutribot_usage.sqlite3-shm
+
 # React/Vite and Capacitor generated output
 frontend/node_modules/
 frontend/dist/

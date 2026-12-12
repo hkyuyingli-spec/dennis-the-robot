@@ -17,6 +17,43 @@ const apiBase = (
   import.meta.env.VITE_API_URL || "http://localhost:8000"
 ).replace(/\/+$/, "");
 
+function createInstallId(): string {
+  try {
+    if (typeof crypto !== "undefined" && typeof crypto.randomUUID === "function") {
+      return crypto.randomUUID();
+    }
+  } catch {
+    // Fall through to a session-only fallback.
+  }
+
+  if (typeof crypto !== "undefined" && typeof crypto.getRandomValues === "function") {
+    const bytes = new Uint8Array(16);
+    crypto.getRandomValues(bytes);
+    return Array.from(bytes, (byte) => byte.toString(16).padStart(2, "0")).join("");
+  }
+
+  return `fallback-${Date.now().toString(36)}-${Math.random().toString(36).slice(2)}`;
+}
+
+function readInstallId(): string {
+  try {
+    const stored = localStorage.getItem("nutribot-install-id");
+    if (stored) return stored;
+  } catch {
+    // localStorage may be unavailable; use an in-memory ID below.
+  }
+
+  const installId = createInstallId();
+  try {
+    localStorage.setItem("nutribot-install-id", installId);
+  } catch {
+    // Keep the module-level ID in memory for this session.
+  }
+  return installId;
+}
+
+const installId = readInstallId();
+
 export async function sendChat(
   messages: ChatMessage[],
   language: Language,
@@ -27,7 +64,7 @@ export async function sendChat(
     response = await fetch(`${apiBase}/api/v1/chat`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ messages, language }),
+      body: JSON.stringify({ messages, language, install_id: installId }),
       signal
     });
   } catch (error) {

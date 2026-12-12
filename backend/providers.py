@@ -4,6 +4,8 @@ import json
 import logging
 import os
 import random
+from contextlib import contextmanager
+from contextvars import ContextVar
 from datetime import datetime, timezone
 from time import monotonic
 from typing import Callable
@@ -46,6 +48,38 @@ QUOTA_MARKERS = (
     "credit balance",
     "usage limit",
 )
+
+
+class RequestUsage:
+    def __init__(self) -> None:
+        self.provider_calls = 0
+        self.input_tokens = 0
+        self.output_tokens = 0
+        self.providers: list[str] = []
+
+
+_request_usage: ContextVar[RequestUsage | None] = ContextVar(
+    "nutribot_request_usage",
+    default=None,
+)
+
+
+@contextmanager
+def track_request_usage():
+    usage = RequestUsage()
+    token = _request_usage.set(usage)
+    try:
+        yield usage
+    finally:
+        _request_usage.reset(token)
+
+
+def current_request_usage() -> RequestUsage:
+    usage = _request_usage.get()
+    if usage is None:
+        usage = RequestUsage()
+        _request_usage.set(usage)
+    return usage
 
 
 class ProviderConfigurationError(RuntimeError):
@@ -237,6 +271,10 @@ class ProviderRouter:
     ):
         model = model or self.models[provider]
         started = monotonic()
+        usage = current_request_usage()
+        usage.provider_calls += 1
+        if provider not in usage.providers:
+            usage.providers.append(provider)
         try:
             if not model:
                 raise ProviderConfigurationError("Provider model is not configured")
@@ -264,6 +302,13 @@ class ProviderRouter:
             )
             raise
         usage = getattr(response, "usage", None)
+        input_tokens = self._usage_count(usage, "prompt_tokens", "input_tokens")
+        output_tokens = self._usage_count(usage, "completion_tokens", "output_tokens")
+        request_usage = current_request_usage()
+        if isinstance(input_tokens, int):
+            request_usage.input_tokens += input_tokens
+        if isinstance(output_tokens, int):
+            request_usage.output_tokens += output_tokens
         self._log_telemetry(
             provider=provider,
             model=model,
