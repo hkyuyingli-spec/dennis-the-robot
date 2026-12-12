@@ -55,6 +55,10 @@ const text = {
     configurationError: "NutriBot is not configured correctly right now. Please try again later or contact support.",
     providerError: "NutriBot's AI service could not complete your request. Please try again shortly.",
     rateLimitError: "There have been too many requests. Please wait a moment and try again.",
+    dailyLimitError: "You've reached today's message limit. Please come back tomorrow.",
+    globalLimitError: "NutriBot has reached today's global message limit. Please try again later.",
+    servicePausedError: "Chat is temporarily unavailable. Please try again later.",
+    messageTooLongError: "Your message is too long. Please shorten it and try again.",
     serverError: "NutriBot returned an unexpected server error. Please try again.",
     genericError: "NutriBot could not answer. Please try again.",
     topicsTitle: "Explore wellness topics",
@@ -104,6 +108,10 @@ const text = {
     configurationError: "NutriBot 服务配置暂不可用。请稍后重试或联系支持人员。",
     providerError: "NutriBot 的 AI 服务暂时无法完成请求，请稍后重试。",
     rateLimitError: "请求次数过多，请稍等片刻后重试。",
+    dailyLimitError: "您已达到今日消息限制，请明天再试。",
+    globalLimitError: "NutriBot 已达到今日全局消息限制，请稍后再试。",
+    servicePausedError: "聊天服务暂时不可用，请稍后再试。",
+    messageTooLongError: "您的消息太长，请缩短后再试。",
     serverError: "NutriBot 服务器发生错误，请重试。",
     genericError: "NutriBot 无法回答，请重试。",
     topicsTitle: "探索健康主题",
@@ -153,6 +161,10 @@ const text = {
     configurationError: "Konfigurasi layanan NutriBot belum tersedia. Coba lagi nanti atau hubungi dukungan.",
     providerError: "Layanan AI NutriBot tidak dapat menyelesaikan permintaan. Silakan coba lagi nanti.",
     rateLimitError: "Terlalu banyak permintaan. Tunggu sebentar lalu coba lagi.",
+    dailyLimitError: "Anda telah mencapai batas pesan hari ini. Silakan kembali besok.",
+    globalLimitError: "NutriBot telah mencapai batas pesan global hari ini. Silakan coba lagi nanti.",
+    servicePausedError: "Obrolan untuk sementara tidak tersedia. Silakan coba lagi nanti.",
+    messageTooLongError: "Pesan Anda terlalu panjang. Mohon singkatkan lalu coba lagi.",
     serverError: "Server NutriBot mengalami kesalahan. Silakan coba lagi.",
     genericError: "NutriBot tidak dapat menjawab. Silakan coba lagi.",
     topicsTitle: "Jelajahi topik kesehatan",
@@ -428,6 +440,14 @@ export default function App() {
       if (controller.signal.aborted) return;
       if (caught instanceof ChatApiError && caught.kind === "connection") {
         setError(copy.connectionError);
+      } else if (caught instanceof ChatApiError && caught.kind === "daily_limit") {
+        setError(copy.dailyLimitError);
+      } else if (caught instanceof ChatApiError && caught.kind === "global_limit") {
+        setError(copy.globalLimitError);
+      } else if (caught instanceof ChatApiError && caught.kind === "service_paused") {
+        setError(copy.servicePausedError);
+      } else if (caught instanceof ChatApiError && caught.kind === "message_too_long") {
+        setError(copy.messageTooLongError);
       } else if (caught instanceof ChatApiError && caught.kind === "rate_limit") {
         setError(copy.rateLimitError);
       } else if (caught instanceof ChatApiError && caught.kind === "backend_configuration") {

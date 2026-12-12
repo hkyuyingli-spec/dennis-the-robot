@@ -1,4 +1,8 @@
-import { ChatApiError, chatApiErrorKind } from "./apiErrors";
+import {
+  ChatApiError,
+  chatApiErrorKind,
+  chatApiErrorCodeKind,
+} from "./apiErrors";
 import { Capacitor } from "@capacitor/core";
 
 export type ChatRole = "user" | "assistant";
@@ -115,12 +119,20 @@ export async function sendChat(
 
   if (!response.ok) {
     const payload = (await response.json().catch(() => null)) as
-      | { detail?: string }
+      | { detail?: string | { code?: string; message?: string } }
       | null;
+    const detail = payload?.detail;
+    const code = typeof detail === "object" ? detail.code : undefined;
+    const message =
+      typeof detail === "string"
+        ? detail
+        : detail?.message || "NutriBot could not answer. Please try again.";
+    const kind = chatApiErrorCodeKind(code) || chatApiErrorKind(response.status);
     throw new ChatApiError(
-      chatApiErrorKind(response.status),
-      payload?.detail || "NutriBot could not answer. Please try again.",
-      response.status
+      kind,
+      message,
+      response.status,
+      code
     );
   }
 

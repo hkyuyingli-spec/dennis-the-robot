@@ -227,7 +227,8 @@ def answer_chat(
 
     client = wrap_client(get_client(), language)
     reply = AgentOrchestrator(
-        client, model=os.getenv("GROQ_MODEL", "openai/gpt-oss-20b")
+        client,
+        model=os.getenv("GROQ_MODEL", "openai/gpt-oss-20b"),
     ).respond(prompt, context=context)
     return {
         "reply": reply,

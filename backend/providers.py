@@ -23,6 +23,8 @@ from openai import (
     OpenAI,
 )
 
+from backend.usage_store import get_setting_bool, get_setting_int
+
 
 logger = logging.getLogger("nutribot.providers")
 REQUEST_TIMEOUT_SECONDS = 30
@@ -55,7 +57,9 @@ class RequestUsage:
         self.provider_calls = 0
         self.input_tokens = 0
         self.output_tokens = 0
+        self.truncated_replies = 0
         self.providers: list[str] = []
+        self.install_id_prefix = "unknown"
 
 
 _request_usage: ContextVar[RequestUsage | None] = ContextVar(
@@ -65,8 +69,9 @@ _request_usage: ContextVar[RequestUsage | None] = ContextVar(
 
 
 @contextmanager
-def track_request_usage():
+def track_request_usage(install_id: str = "anonymous"):
     usage = RequestUsage()
+    usage.install_id_prefix = install_id[:6]
     token = _request_usage.set(usage)
     try:
         yield usage
@@ -113,10 +118,12 @@ def _traffic_percent() -> float:
     return percent
 
 
-def select_primary_provider() -> str:
+def select_primary_provider(platform: str | None = None) -> str:
     configured_primary = (os.getenv("AI_PRIMARY_PROVIDER") or "").strip().lower() or "groq"
     if configured_primary not in PROVIDERS:
         raise ProviderConfigurationError("Invalid provider configuration")
+    if platform in {"web", "unknown", ""}:
+        return "groq"
 
     percent = _traffic_percent()
     if configured_primary == "groq" and percent and random.random() * 100 < percent:
@@ -195,12 +202,14 @@ class ProviderRouter:
         primary_provider: str,
         fallback_enabled: bool = True,
         client_factory: Callable[[str], object] | None = None,
+        platform: str = "android",
     ):
         if primary_provider not in PROVIDERS:
             raise ProviderConfigurationError("Invalid provider configuration")
         self.primary_provider = primary_provider
         self.fallback_enabled = fallback_enabled
         self.client_factory = client_factory or _new_provider_client
+        self.platform = platform if platform in {"web", "android", "ios"} else "web"
         self.clients = {}
         databyte_model = (os.getenv("DATABYTE_MODEL") or "").strip()
         groq_fallback_model = (os.getenv("GROQ_MODEL_FALLBACK") or "").strip()
@@ -212,7 +221,18 @@ class ProviderRouter:
 
     def _client(self, provider: str):
         if provider not in self.clients:
-            self.clients[provider] = self.client_factory(provider)
+            if provider == "groq" and self.platform == "web":
+                web_key = (os.getenv("GROQ_API_KEY_WEB") or "").strip()
+                if web_key:
+                    self.clients[provider] = Groq(
+                        api_key=web_key,
+                        timeout=REQUEST_TIMEOUT_SECONDS,
+                        max_retries=0,
+                    )
+                else:
+                    self.clients[provider] = self.client_factory(provider)
+            else:
+                self.clients[provider] = self.client_factory(provider)
         return self.clients[provider]
 
     @staticmethod
@@ -280,6 +300,17 @@ class ProviderRouter:
                 raise ProviderConfigurationError("Provider model is not configured")
             request_options = dict(options)
             request_options["model"] = model
+            max_output = get_setting_int("CHAT_MAX_OUTPUT_TOKENS")
+            if provider == "groq":
+                if "max_tokens" in request_options:
+                    request_options["max_completion_tokens"] = request_options.pop("max_tokens")
+                elif "max_completion_tokens" not in request_options:
+                    request_options["max_completion_tokens"] = max_output
+            else:
+                if "max_completion_tokens" in request_options:
+                    request_options["max_tokens"] = request_options.pop("max_completion_tokens")
+                elif "max_tokens" not in request_options:
+                    request_options["max_tokens"] = max_output
             response = self._client(provider).chat.completions.create(**request_options)
         except ProviderConfigurationError:
             self._log_telemetry(
@@ -309,6 +340,17 @@ class ProviderRouter:
             request_usage.input_tokens += input_tokens
         if isinstance(output_tokens, int):
             request_usage.output_tokens += output_tokens
+        choices = getattr(response, "choices", None)
+        if isinstance(choices, (list, tuple)):
+            finish_reason = getattr(choices[0], "finish_reason", None)
+            if finish_reason == "length":
+                request_usage.truncated_replies += 1
+                logger.warning(
+                    "truncated_reply provider=%s model=%s install_id_prefix=%s",
+                    provider,
+                    model,
+                    request_usage.install_id_prefix,
+                )
         self._log_telemetry(
             provider=provider,
             model=model,
@@ -321,6 +363,9 @@ class ProviderRouter:
 
     def _create_completion(self, **options):
         primary = self.primary_provider
+        if self.platform == "web":
+            primary = "groq"
+        options.setdefault("max_completion_tokens", get_setting_int("CHAT_MAX_OUTPUT_TOKENS"))
         try:
             return self._attempt(primary, options, fallback=False)
         except PROVIDER_ERRORS as primary_error:
@@ -345,6 +390,9 @@ class ProviderRouter:
                         error = groq_fallback_error
 
                 if not _should_fallback(error):
+                    raise error
+
+                if self.platform == "web" and not get_setting_bool("FALLBACK_ALLOWED_WEB"):
                     raise error
 
                 alternate = "databyte"
@@ -406,7 +454,8 @@ class _CompletionsNamespace:
         self.create = router._create_completion
 
 
-def build_provider_router() -> ProviderRouter:
-    primary = select_primary_provider()
+def build_provider_router(platform: str = "web") -> ProviderRouter:
+    normalized = platform if platform in {"android", "ios"} else "web"
+    primary = select_primary_provider(normalized)
     fallback_enabled = _read_bool("AI_FALLBACK_ENABLED", True)
-    return ProviderRouter(primary, fallback_enabled=fallback_enabled)
+    return ProviderRouter(primary, fallback_enabled=fallback_enabled, platform=normalized)

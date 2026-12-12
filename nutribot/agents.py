@@ -60,20 +60,29 @@ COORDINATOR_PROMPT = (
 class AgentOrchestrator:
     """Call relevant specialist agents, then coordinate their drafts."""
 
-    def __init__(self, client, model: str = "openai/gpt-oss-20b"):
+    def __init__(
+        self,
+        client,
+        model: str = "openai/gpt-oss-20b",
+        max_output_tokens: int | None = None,
+    ):
         if client is None:
             raise ValueError("A configured Groq client is required")
         self.client = client
         self.model = model
+        self.max_output_tokens = max_output_tokens
 
     def _complete(self, system_prompt: str, user_message: str) -> str:
-        response = self.client.chat.completions.create(
-            model=self.model,
-            messages=[
+        options = {
+            "model": self.model,
+            "messages": [
                 {"role": "system", "content": system_prompt},
                 {"role": "user", "content": user_message},
             ],
-        )
+        }
+        if self.max_output_tokens is not None:
+            options["max_completion_tokens"] = self.max_output_tokens
+        response = self.client.chat.completions.create(**options)
         try:
             content = response.choices[0].message.content
         except (AttributeError, IndexError, TypeError) as error:
